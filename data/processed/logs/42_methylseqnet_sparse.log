@@ -1,0 +1,174 @@
+Blood-B-Mem: 2 methylation donors, ATAC ['Memory_B']
+Blood-NK: 3 methylation donors, ATAC ['Natural_Killer_T']
+Liver-Hepatocytes: 6 methylation donors, ATAC ['Hepatocyte']
+Pancreas-Acinar: 4 methylation donors, ATAC ['Acinar']
+Colon-Left-Epithelial: 3 methylation donors, ATAC ['Colon_Epithelial_1', 'Colon_Epithelial_2', 'Colon_Epithelial_3']
+Oligodendrocytes: 4 methylation donors, ATAC ['Oligodendrocyte']
+probe sites used: 394356
+EPIC probe sites: 862875
+6888 fold3 regions; kept 1000 non-overlapping windows (1022 overlapping and 0 off-chromosome or >50% N skipped before reaching 1000)
+load_state_dict: <All keys matched successfully>
+ATAC channels: [11, 44, 28, 0, 36, 48] | cell-type indices: [8, 28, 19, 0, 23, 30]
+check, chr22:23396352: max abs diff 1.21e-04, r 1.000000 (reference pred max 17.36)
+check, chr22:35192832: max abs diff 3.62e-04, r 1.000000 (reference pred max 43.41)
+check, chr22:46989312: max abs diff 1.61e-04, r 1.000000 (reference pred max 2.08)
+window 1/1000 chr5:31644026  7 s
+window 2/1000 chr13:82645283  8 s
+window 3/1000 chr9:136791705  9 s
+window 50/1000 chr2:76221817  41 s
+window 100/1000 chr9:126860321  76 s
+window 150/1000 chr9:105765104  110 s
+window 200/1000 chr5:99460909  145 s
+window 250/1000 chr6:132057507  179 s
+window 300/1000 chr9:117812489  214 s
+window 350/1000 chr19:6747424  248 s
+window 400/1000 chr13:46947442  282 s
+window 450/1000 chrX:38908546  320 s
+window 500/1000 chr7:70058175  353 s
+window 550/1000 chr8:24634764  387 s
+window 600/1000 chr6:147350310  426 s
+window 650/1000 chr9:120320312  467 s
+window 700/1000 chr13:100267284  502 s
+window 750/1000 chr5:33266735  536 s
+window 800/1000 chr11:29522033  573 s
+window 850/1000 chr9:105224201  613 s
+window 900/1000 chr13:78809789  652 s
+window 950/1000 chr6:159250176  692 s
+window 1000/1000 chr9:84424022  731 s
+peak VRAM allocated 3.61 GB
+
+1000 windows, 1536000 bins per cell type, 6 cell types
+CpG sites in the output spans: 1874841; probe sites kept: 21170 (1.13% of CpG sites); probes not at a reference CpG (dropped): 7 of 21177; windows with no probe site: 137
+probe sites per window: median 11, min 0, max 275
+EPIC sites kept: 50582 (2.70% of CpG sites); per window: median 36, min 0, max 424
+bins by distance to nearest probe: {'all': '1.000', 'contains probe': '0.011', '<1 kb': '0.083', '1-4 kb': '0.143', '>4 kb': '0.762', 'contains EPIC probe': '0.028'}
+target: bins == 0: 0.524, soft-clipped (> 32): 0.00109, max over cell types > 15: 0.00847
+
+mean over cell types (per_locus: median over bins), all bins, with 95% CI:
+            condition       metric      r  ci_lo  ci_hi  n_bins
+                dense          raw  0.830  0.822  0.839 1536000
+                dense differential  0.645  0.635  0.654 1536000
+                dense    per_locus  0.915    NaN    NaN   13005
+      array_uncovered          raw  0.713  0.700  0.726 1536000
+      array_uncovered differential  0.270  0.258  0.281 1536000
+      array_uncovered    per_locus  0.625    NaN    NaN   13005
+         array_interp          raw  0.731  0.718  0.746 1536000
+         array_interp differential  0.394  0.380  0.409 1536000
+         array_interp    per_locus  0.791    NaN    NaN   13005
+     random_uncovered          raw  0.709  0.696  0.722 1536000
+     random_uncovered differential  0.253  0.241  0.264 1536000
+     random_uncovered    per_locus  0.614    NaN    NaN   13005
+        random_interp          raw  0.733  0.719  0.747 1536000
+        random_interp differential  0.399  0.383  0.413 1536000
+        random_interp    per_locus  0.754    NaN    NaN   13005
+                 none          raw  0.708  0.694  0.721 1536000
+                 none differential  0.248  0.237  0.259 1536000
+                 none    per_locus  0.607    NaN    NaN   13005
+      wrong_cell_type          raw  0.742  0.728  0.757 1536000
+      wrong_cell_type differential  0.223  0.208  0.239 1536000
+      wrong_cell_type    per_locus  0.374    NaN    NaN   13005
+              imputed          raw  0.774  0.762  0.786 1536000
+              imputed differential  0.496  0.483  0.507 1536000
+              imputed    per_locus  0.806    NaN    NaN   13005
+       epic_uncovered          raw  0.718  0.705  0.731 1536000
+       epic_uncovered differential  0.293  0.281  0.304 1536000
+       epic_uncovered    per_locus  0.653    NaN    NaN   13005
+          epic_interp          raw  0.784  0.773  0.795 1536000
+          epic_interp differential  0.514  0.502  0.525 1536000
+          epic_interp    per_locus  0.848    NaN    NaN   13005
+random_epic_uncovered          raw  0.710  0.697  0.724 1536000
+random_epic_uncovered differential  0.259  0.247  0.270 1536000
+random_epic_uncovered    per_locus  0.620    NaN    NaN   13005
+   random_epic_interp          raw  0.760  0.747  0.773 1536000
+   random_epic_interp differential  0.459  0.446  0.473 1536000
+   random_epic_interp    per_locus  0.804    NaN    NaN   13005
+     shuffled_control          raw -0.000 -0.001  0.001 1536000
+     shuffled_control differential  0.000 -0.001  0.001 1536000
+     shuffled_control    per_locus -0.130    NaN    NaN   13005
+
+raw r by distance to the nearest probe:
+bins                     all  contains probe  <1 kb  1-4 kb  >4 kb  contains EPIC probe
+condition                                                                              
+dense                  0.830           0.902  0.853   0.727  0.653                0.893
+array_uncovered        0.713           0.827  0.738   0.467  0.420                0.806
+array_interp           0.731           0.896  0.809   0.329  0.254                0.864
+random_uncovered       0.709           0.819  0.736   0.468  0.422                0.800
+random_interp          0.733           0.851  0.771   0.439  0.390                0.830
+none                   0.708           0.818  0.735   0.467  0.420                0.799
+wrong_cell_type        0.742           0.877  0.778   0.412  0.388                0.849
+imputed                0.774           0.878  0.803   0.569  0.515                0.860
+epic_uncovered         0.718           0.829  0.742   0.486  0.437                0.812
+epic_interp            0.784           0.897  0.823   0.553  0.480                0.886
+random_epic_uncovered  0.710           0.820  0.737   0.475  0.425                0.801
+random_epic_interp     0.760           0.872  0.794   0.535  0.464                0.851
+shuffled_control      -0.000          -0.006 -0.000   0.000 -0.000               -0.005
+
+differential r by distance to the nearest probe:
+bins                     all  contains probe  <1 kb  1-4 kb  >4 kb  contains EPIC probe
+condition                                                                              
+dense                  0.645           0.639  0.666   0.682  0.615                0.669
+array_uncovered        0.270           0.269  0.270   0.387  0.360                0.270
+array_interp           0.394           0.606  0.537   0.285  0.221                0.541
+random_uncovered       0.253           0.223  0.264   0.389  0.363                0.236
+random_interp          0.399           0.455  0.447   0.381  0.348                0.447
+none                   0.248           0.219  0.260   0.387  0.360                0.232
+wrong_cell_type        0.223           0.374  0.245   0.108  0.171                0.310
+imputed                0.496           0.545  0.526   0.488  0.452                0.546
+epic_uncovered         0.293           0.279  0.288   0.407  0.380                0.319
+epic_interp            0.514           0.608  0.575   0.487  0.426                0.637
+random_epic_uncovered  0.259           0.227  0.269   0.397  0.367                0.241
+random_epic_interp     0.459           0.515  0.492   0.471  0.413                0.510
+shuffled_control       0.000           0.002 -0.002   0.003 -0.000               -0.000
+
+per_locus r by distance to the nearest probe:
+bins                     all  contains probe  <1 kb  1-4 kb  >4 kb  contains EPIC probe
+condition                                                                              
+dense                  0.915           0.803  0.869   0.970  0.974                0.846
+array_uncovered        0.625           0.514  0.561   0.758  0.783                0.554
+array_interp           0.791           0.780  0.796   0.771  0.804                0.782
+random_uncovered       0.614           0.455  0.555   0.769  0.786                0.519
+random_interp          0.754           0.687  0.727   0.835  0.839                0.710
+none                   0.607           0.451  0.547   0.756  0.783                0.514
+wrong_cell_type        0.374           0.624  0.427   0.061  0.192                0.559
+imputed                0.806           0.745  0.767   0.873  0.897                0.766
+epic_uncovered         0.653           0.523  0.581   0.787  0.810                0.598
+epic_interp            0.848           0.784  0.822   0.911  0.917                0.826
+random_epic_uncovered  0.620           0.460  0.560   0.766  0.793                0.523
+random_epic_interp     0.804           0.727  0.768   0.878  0.885                0.758
+shuffled_control      -0.130          -0.117 -0.131  -0.135 -0.136               -0.111
+
+n bins per_locus: {'all': 13005, 'contains probe': 2856, '<1 kb': 4550, '1-4 kb': 1792, '>4 kb': 3807, 'contains EPIC probe': 4191}
+
+raw r per cell type, all bins:
+cell_type              Blood-B-Mem  Blood-NK  Liver-Hepatocytes  Pancreas-Acinar  Colon-Left-Epithelial  Oligodendrocytes
+condition                                                                                                                
+dense                        0.816     0.833              0.823            0.878                  0.837             0.794
+array_uncovered              0.731     0.742              0.721            0.702                  0.722             0.660
+array_interp                 0.763     0.747              0.706            0.747                  0.742             0.682
+random_uncovered             0.730     0.739              0.718            0.695                  0.719             0.653
+random_interp                0.756     0.761              0.713            0.748                  0.743             0.677
+none                         0.730     0.738              0.717            0.693                  0.718             0.652
+wrong_cell_type              0.758     0.761              0.721            0.758                  0.741             0.716
+imputed                      0.777     0.793              0.760            0.785                  0.783             0.745
+epic_uncovered               0.734     0.746              0.723            0.710                  0.729             0.667
+epic_interp                  0.791     0.803              0.768            0.809                  0.784             0.750
+random_epic_uncovered        0.731     0.740              0.719            0.697                  0.720             0.655
+random_epic_interp           0.768     0.780              0.746            0.784                  0.761             0.720
+
+differential r per cell type, all bins:
+cell_type              Blood-B-Mem  Blood-NK  Liver-Hepatocytes  Pancreas-Acinar  Colon-Left-Epithelial  Oligodendrocytes
+condition                                                                                                                
+dense                        0.597     0.619              0.678            0.707                  0.642             0.628
+array_uncovered              0.187     0.267              0.464            0.089                  0.385             0.226
+array_interp                 0.351     0.378              0.502            0.364                  0.392             0.376
+random_uncovered             0.174     0.253              0.457            0.053                  0.376             0.205
+random_interp                0.343     0.384              0.520            0.358                  0.415             0.371
+none                         0.171     0.250              0.454            0.042                  0.370             0.202
+wrong_cell_type              0.194     0.135              0.388            0.082                  0.240             0.300
+imputed                      0.479     0.494              0.566            0.425                  0.504             0.505
+epic_uncovered               0.203     0.287              0.479            0.138                  0.402             0.251
+epic_interp                  0.486     0.509              0.584            0.497                  0.502             0.507
+random_epic_uncovered        0.178     0.257              0.461            0.066                  0.380             0.212
+random_epic_interp           0.421     0.439              0.551            0.441                  0.462             0.443
+
+wrote data/processed/methylseqnet/sparse_results.tsv, figures/methylseqnet_sparse.pdf/.png; total 763 s

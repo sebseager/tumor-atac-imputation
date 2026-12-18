@@ -1,0 +1,106 @@
+ATAC columns: 404 unique: 404 example: TCGA-DJ-A13X-01A
+450K columns: 9664 unique: 9639 example: TCGA-OR-A5J1-01
+450K barcode lengths: {15: 9664}
+ATAC sample type codes: {'01': 390, '06': 10, '02': 3, '05': 1}
+ATAC unique sample15: 404 unique patients: 404
+mapping file: samples with >1 cancer type: 0
+ATAC columns without cancer type in mapping file: 0
+450K sample15 with >1 column: 25
+purity rows: 10786 duplicated array ids: 0
+
+--- dropout ---
+ATAC columns: 404
+not primary tumor (type != 01): 14 ['TCGA-D9-A1JW-06A', 'TCGA-2G-AAKG-05A', 'TCGA-DU-6407-02B', 'TCGA-EB-A5KH-06A', 'TCGA-D3-A8GP-06A', 'TCGA-DU-6395-02A', 'TCGA-EB-A5SH-06A', 'TCGA-KU-A6H7-06A', 'TCGA-D9-A6EC-06A', 'TCGA-DA-A95W-06A', 'TCGA-DU-5870-02A', 'TCGA-D3-A8GM-06A', 'TCGA-D9-A6EA-06A', 'TCGA-DA-A95Y-06A']
+primary tumor: 390
+primary tumor without 450K: 58
+  by cancer type: {'BRCA': 31, 'COAD': 15, 'UCEC': 8, 'CHOL': 3, 'KIRC': 1}
+  of those, patient has 450K under another sample15: 1
+primary tumor with 450K: 332
+duplicated sample15 in cohort (e.g. 01A and 01B): 0
+cohort samples: 332 patients: 332
+with purity: 317 missing purity: 15
+
+samples per cancer type:
+ cancer_type
+ACC      9
+BLCA    10
+BRCA    43
+CESC     2
+CHOL     2
+COAD    23
+ESCA    18
+GBM      9
+HNSC     8
+KIRC    15
+KIRP    34
+LGG     10
+LIHC    17
+LUAD    22
+LUSC    16
+MESO     7
+PCPG     9
+PRAD    26
+SKCM     4
+STAD    21
+TGCT     8
+THCA    14
+UCEC     5
+
+samples per fold: {0: 67, 1: 67, 2: 66, 3: 66, 4: 66}
+cancer type x fold:
+ fold         0  1  2  3  4
+cancer_type               
+ACC          2  2  2  2  1
+BLCA         2  2  2  2  2
+BRCA         9  9  8  8  9
+CESC         0  0  1  1  0
+CHOL         1  0  0  0  1
+COAD         4  5  5  5  4
+ESCA         4  4  3  3  4
+GBM          2  1  2  2  2
+HNSC         1  2  2  2  1
+KIRC         3  3  3  3  3
+KIRP         7  7  7  6  7
+LGG          2  2  2  2  2
+LIHC         3  3  3  4  4
+LUAD         5  5  4  4  4
+LUSC         3  3  4  3  3
+MESO         1  1  1  2  2
+PCPG         2  2  2  2  1
+PRAD         5  5  5  5  6
+SKCM         1  1  1  1  0
+STAD         4  4  4  4  5
+TGCT         2  2  2  1  1
+THCA         3  3  2  3  3
+UCEC         1  1  1  1  1
+meth rows read: 20000 8s
+meth rows read: 40000 14s
+meth rows read: 60000 22s
+meth rows read: 80000 29s
+meth rows read: 100000 36s
+meth rows read: 120000 43s
+meth rows read: 140000 51s
+meth rows read: 160000 58s
+meth rows read: 180000 66s
+meth rows read: 200000 72s
+meth rows read: 220000 80s
+meth rows read: 240000 87s
+meth rows read: 260000 95s
+meth rows read: 280000 102s
+meth rows read: 300000 109s
+meth rows read: 320000 117s
+meth rows read: 340000 125s
+meth rows read: 360000 132s
+meth rows read: 380000 140s
+meth rows read: 396065 145s
+meth shape (probes x samples): (396065, 332) unique probe ids: 396065
+overall NaN fraction: 0.001156946217450312
+probes all-NaN: 0  probes with any NaN: 19825  probes with >20% NaN: 418
+per-probe NaN fraction: median 0.0000 mean 0.0012 max 0.5572
+per-sample NaN fraction: min 0.0000 median 0.0006 max 0.0154
+beta min/median/max: 0.0 0.461292 1.0
+src/02_cohort.py:121: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  meth.reset_index().to_parquet(OUT + "meth.parquet", index=False)
+wrote meth.parquet 167s
+atac shape (peaks x samples): (562709, 332) NaN count: 0
+wrote atac.parquet 201s

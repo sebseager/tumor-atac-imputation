@@ -1,0 +1,36 @@
+split fold | autosomal test peaks 36224 | with a probe inside 6648 | of those, with a probe 1 kb or farther 5127 | with a probe inside but none among the 10 stored that is 1 kb or farther 1362 | with 3 or more inside 2045
+done M1
+done M1pc
+model                                      peak_set  n_peaks                 probes_used                      r                      gain
+   M1   A. probe inside and a probe 1 kb or farther     5127                  all probes 0.253 (0.224 to 0.280) +0.212 (+0.189 to +0.231)
+   M1   A. probe inside and a probe 1 kb or farther     5127 only probes 1 kb or farther 0.136 (0.109 to 0.157) +0.094 (+0.080 to +0.100)
+   M1   A. probe inside and a probe 1 kb or farther     5127                   no probes 0.041 (0.018 to 0.068)                          
+   M1 A. nearest probe 1 to 4 kb away (as they are)     6943                  all probes 0.083 (0.071 to 0.098) +0.061 (+0.055 to +0.067)
+   M1 A. nearest probe 1 to 4 kb away (as they are)     6943                   no probes 0.023 (0.010 to 0.037)                          
+   M1                    B. 3 or more probes inside     2045                  all probes 0.258 (0.220 to 0.292) +0.193 (+0.173 to +0.217)
+   M1                    B. 3 or more probes inside     2045             3 inside probes 0.219 (0.181 to 0.257) +0.155 (+0.136 to +0.176)
+   M1                    B. 3 or more probes inside     2045             2 inside probes 0.209 (0.168 to 0.247) +0.144 (+0.127 to +0.165)
+   M1                    B. 3 or more probes inside     2045              1 inside probe 0.189 (0.148 to 0.228) +0.124 (+0.107 to +0.143)
+   M1                    B. 3 or more probes inside     2045                   no probes 0.065 (0.030 to 0.096)                          
+ M1pc   A. probe inside and a probe 1 kb or farther     5127                  all probes 0.293 (0.270 to 0.320) +0.109 (+0.100 to +0.126)
+ M1pc   A. probe inside and a probe 1 kb or farther     5127 only probes 1 kb or farther 0.217 (0.189 to 0.240) +0.033 (+0.026 to +0.039)
+ M1pc   A. probe inside and a probe 1 kb or farther     5127                   no probes 0.184 (0.154 to 0.210)                          
+ M1pc A. nearest probe 1 to 4 kb away (as they are)     6943                  all probes 0.179 (0.154 to 0.199) +0.025 (+0.021 to +0.029)
+ M1pc A. nearest probe 1 to 4 kb away (as they are)     6943                   no probes 0.154 (0.129 to 0.175)                          
+ M1pc                    B. 3 or more probes inside     2045                  all probes 0.300 (0.271 to 0.332) +0.098 (+0.091 to +0.116)
+ M1pc                    B. 3 or more probes inside     2045             3 inside probes 0.273 (0.244 to 0.307) +0.071 (+0.067 to +0.087)
+ M1pc                    B. 3 or more probes inside     2045             2 inside probes 0.266 (0.237 to 0.300) +0.064 (+0.060 to +0.079)
+ M1pc                    B. 3 or more probes inside     2045              1 inside probe 0.253 (0.222 to 0.286) +0.052 (+0.047 to +0.063)
+ M1pc                    B. 3 or more probes inside     2045                   no probes 0.202 (0.166 to 0.231)                          
+
+paired contrasts:
+  M1    A. gain with distant probes only, as a share of the gain with all probes: +0.444 (+0.406 to +0.459)
+  M1    A. gain with distant probes only minus one third of the gain with all probes: +0.024 (+0.015 to +0.026)
+  M1    B. second inside probe: +0.020 (+0.016 to +0.026)
+  M1    B. third inside probe: +0.011 (+0.007 to +0.014)
+  M1    B. all probes over 3 inside probes: +0.039 (+0.030 to +0.050)
+  M1pc  A. gain with distant probes only, as a share of the gain with all probes: +0.300 (+0.255 to +0.325)
+  M1pc  A. gain with distant probes only minus one third of the gain with all probes: -0.004 (-0.008 to -0.001)
+  M1pc  B. second inside probe: +0.013 (+0.010 to +0.018)
+  M1pc  B. third inside probe: +0.007 (+0.004 to +0.010)
+  M1pc  B. all probes over 3 inside probes: +0.027 (+0.020 to +0.033)

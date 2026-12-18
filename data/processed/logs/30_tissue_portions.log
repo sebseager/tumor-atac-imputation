@@ -1,0 +1,26 @@
+cohort tumors: 332 | with a listed aliquot: methylation 332, RNA-seq 319, copy number 327
+methylation and RNA-seq from one portion: 319 of 319 tumors with both
+methylation and copy number from one portion: 327 of 327 tumors with both
+ATAC-seq on a portion that no methylation aliquot used: 330 of 332 tumors with a methylation aliquot
+most common pairs (ATAC-seq portion | methylation portion): {'01A-31 | 01A-11': 179, '01A-22 | 01A-11': 31, '01A-31 | 01A-21': 21, '01A-11 | 01A-31': 17}
+autosomal test peaks: 36224 | libraries: 796
+neighbors within 1 Mb: median 504, peaks with fewer than 5: 0
+donors with more than one portion: ['TCGA-A2-A0T4', 'TCGA-AA-A010', 'TCGA-AA-A024', 'TCGA-EA-A3HT']
+TCGA-A2-A0T4 BRCA | reference types: [np.str_('BRCA')] | other donors in the reference: 73 | libraries: ['01A-11', '01A-41', '01A-41']
+TCGA-AA-A010 COAD | reference types: [np.str_('COAD')] | other donors in the reference: 37 | libraries: ['01A-61', '01A-61', '01A-41', '01A-41', '01A-22', '01A-22']
+TCGA-AA-A024 COAD | reference types: [np.str_('COAD')] | other donors in the reference: 37 | libraries: ['01A-41', '01A-41', '01A-51', '01A-51']
+TCGA-EA-A3HT CESC | reference types: ['ACC', 'BLCA', 'CESC', 'ESCA', 'HNSC', 'LUSC', 'UCEC'] | other donors in the reference: 76 | libraries: ['01A-31', '01A-31', '01A-21', '01A-41', '01A-41']
+
+       donor cancer_type    level  n_portion_pairs  n_technical_pairs  cov_portion  cov_technical  cov_unrelated  ratio  r_portion  r_technical  r_unrelated
+TCGA-A2-A0T4        BRCA      raw                2                  1       -0.010          0.205          0.005 -0.051     -0.026        0.409        0.010
+TCGA-A2-A0T4        BRCA    local                2                  1       -0.018          0.173          0.006 -0.105     -0.048        0.367        0.012
+TCGA-A2-A0T4        BRCA local_gc                2                  1       -0.017          0.161          0.005 -0.105     -0.047        0.353        0.012
+TCGA-AA-A010        COAD      raw               12                  3        0.237          0.256         -0.011  0.926      0.660        0.709       -0.033
+TCGA-AA-A010        COAD    local               12                  3        0.213          0.230         -0.010  0.926      0.639        0.687       -0.032
+TCGA-AA-A010        COAD local_gc               12                  3        0.213          0.228         -0.009  0.932      0.641        0.686       -0.029
+TCGA-AA-A024        COAD      raw                4                  2        0.064          0.137          0.006  0.468      0.284        0.607        0.025
+TCGA-AA-A024        COAD    local                4                  2        0.053          0.116          0.005  0.458      0.260        0.567        0.022
+TCGA-AA-A024        COAD local_gc                4                  2        0.053          0.115          0.004  0.467      0.264        0.564        0.019
+TCGA-EA-A3HT        CESC      raw                8                  2        0.247          0.327          0.019  0.756      0.432        0.589        0.026
+TCGA-EA-A3HT        CESC    local                8                  2        0.217          0.282          0.019  0.771      0.407        0.552        0.028
+TCGA-EA-A3HT        CESC local_gc                8                  2        0.213          0.276          0.017  0.771      0.404        0.547        0.026

@@ -1,0 +1,17 @@
+split fold | M1 penalty 1.0 | test peaks 40426 | validation peaks used for the weights 5000
+probes in K_meth: 374993 | genes in K_rna: 17428 | tumors with RNA-seq: 321
+dual solver matches common.peak_ridge on 300 peaks, with and without copy number
+Km: validation MSE by (w_meth, w_rna): {'(0.3, 0)': 0.36729, '(1, 0)': 0.36047, '(3, 0)': 0.36044, '(10, 0)': 0.367}
+Km: validation MSE by theta_cis: {0: np.float64(0.36044), 0.03: np.float64(0.35912), 0.1: np.float64(0.35808), 0.3: np.float64(0.35805), 1: np.float64(0.36126)} -> {'w_meth': 3, 'w_rna': 0, 'theta_cis': 0.3} | no kernels: 0.38504  [39 s]
+Kmcn: validation MSE by (w_meth, w_rna): {'(0.3, 0)': 0.35242, '(1, 0)': 0.34634, '(3, 0)': 0.34707, '(10, 0)': 0.35484}
+Kmcn: validation MSE by theta_cis: {0: np.float64(0.34634), 0.03: np.float64(0.34441), 0.1: np.float64(0.34361), 0.3: np.float64(0.34473), 1: np.float64(0.35005)} -> {'w_meth': 1, 'w_rna': 0, 'theta_cis': 0.1} | no kernels: 0.36910  [59 s]
+Kmr: validation MSE by (w_meth, w_rna): {'(0.3, 0.3)': 0.35757, '(0.3, 1)': 0.3526, '(0.3, 3)': 0.35405, '(1, 0.3)': 0.35574, '(1, 1)': 0.3529, '(1, 3)': 0.35422, '(3, 0.3)': 0.35809, '(3, 1)': 0.35628, '(3, 3)': 0.3564, '(10, 0.3)': 0.36568, '(10, 1)': 0.36412, '(10, 3)': 0.36255}
+Kmr: validation MSE by theta_cis: {0: np.float64(0.3526), 0.03: np.float64(0.35081), 0.1: np.float64(0.35003), 0.3: np.float64(0.35101), 1: np.float64(0.35599)} -> {'w_meth': 0.3, 'w_rna': 1, 'theta_cis': 0.1} | no kernels: 0.38504  [89 s]
+Kmrcn: validation MSE by (w_meth, w_rna): {'(0.3, 0.3)': 0.34366, '(0.3, 1)': 0.33982, '(0.3, 3)': 0.34256, '(1, 0.3)': 0.34217, '(1, 1)': 0.34018, '(1, 3)': 0.34269, '(3, 0.3)': 0.34501, '(3, 1)': 0.34374, '(3, 3)': 0.34487, '(10, 0.3)': 0.35367, '(10, 1)': 0.35243, '(10, 3)': 0.3516}
+Kmrcn: validation MSE by theta_cis: {0: np.float64(0.33982), 0.03: np.float64(0.33816), 0.1: np.float64(0.33762), 0.3: np.float64(0.33891), 1: np.float64(0.34423)} -> {'w_meth': 0.3, 'w_rna': 1, 'theta_cis': 0.1} | no kernels: 0.36910  [121 s]
+validation peaks, median within-cancer-type r: {'Km': 0.2828, 'Kmr': 0.2998, 'no kernels': 0.0751}
+validation peaks, median within-cancer-type r: {'Kmcn': 0.3449, 'Kmrcn': 0.3626, 'no kernels, with copy number': 0.2266}
+Km done, prediction range -3.16 to 7.04 (truth -2.08 to 6.99)  [171 s]
+Kmr done, prediction range -2.87 to 7.01 (truth -2.08 to 6.99)  [171 s]
+Kmcn done, prediction range -4.66 to 7.44 (truth -2.08 to 6.99)  [222 s]
+Kmrcn done, prediction range -5.07 to 7.40 (truth -2.08 to 6.99)  [222 s]

@@ -1,0 +1,70 @@
+peaks for the cancer-cell fraction (autosomal, not Enformer-test, expected slope >= 0.8): 120239
+tumors: 332 | with ABSOLUTE segments: 318 | with at least two copy-number levels: 283 | fitted (at least 10% of peaks off the most common level): 230
+not fitted despite segments: 88 tumors, median share of peaks off the most common level 0.023 (fitted: 0.337) | by cancer type: {'PRAD': 18, 'THCA': 13, 'KIRP': 6, 'LGG': 6, 'KIRC': 6, 'STAD': 5}
+fitted tumors: ATAC-seq fraction median 0.60 (5th to 95th percentile 0.01 to 0.89) | array purity median 0.63 | fit R^2 median 0.990
+ATAC-seq fraction / array purity: median 0.93 | below 0.6: 40 tumors | below 0.25: 21 | above 1.65: 15
+no positive response (fraction 0): 12 tumors | fraction at most 0.1: 19 | no response on odd chromosomes 12, on even 10, on both 7
+reliability            ATAC-seq cancer fraction, odd against even chromosomes                         +0.83 (+0.77 to +0.88), n = 213
+reliability            ATAC-seq cancer fraction, odd against even chromosomes, without the no-response class +0.78 (+0.69 to +0.84), n = 202
+reliability            ATAC-seq cancer fraction, odd against even chromosomes, fraction above 0.1     +0.73 (+0.63 to +0.81), n = 196
+code check             array log ratio through the same fit against ABSOLUTE purity (circular: not a reliability) +0.91 (+0.86 to +0.94), n = 229
+across samples         cancer fraction: ATAC-seq fit against ABSOLUTE purity                          +0.36 (+0.26 to +0.45), n = 229
+across samples         cancer fraction: ATAC-seq fit against ABSOLUTE purity, without the no-response class +0.33 (+0.23 to +0.44), n = 217
+across samples         cancer fraction: ATAC-seq fit against the array's own fit                      +0.40 (+0.27 to +0.52), n = 229
+
+variants of the estimate:
+   copy-neutral reference (main)                      fitted 230 | median 0.60 | fraction 0: 12 | at most 0.1: 19 | ratio below 0.6: 40, 0.8 to 1.2:  88 | odd/even 0.83, without fraction 0 0.78 | with array purity +0.36 | with the main estimate +1.00
+   copy-neutral reference, log ratio below 0.05       fitted 224 | median 0.60 | fraction 0: 12 | at most 0.1: 19 | ratio below 0.6: 36, 0.8 to 1.2:  87 | odd/even 0.80, without fraction 0 0.73 | with array purity +0.38 | with the main estimate +0.99
+   copy-neutral reference, log ratio below 0.2        fitted 234 | median 0.56 | fraction 0: 12 | at most 0.1: 20 | ratio below 0.6: 45, 0.8 to 1.2:  86 | odd/even 0.82, without fraction 0 0.77 | with array purity +0.35 | with the main estimate +1.00
+   copy-neutral reference, at least 3 neutral tumors  fitted 217 | median 0.59 | fraction 0: 12 | at most 0.1: 17 | ratio below 0.6: 38, 0.8 to 1.2:  82 | odd/even 0.83, without fraction 0 0.77 | with array purity +0.38 | with the main estimate +1.00
+   mean of the other tumors, add-back 0               fitted 234 | median 0.43 | fraction 0: 24 | at most 0.1: 31 | ratio below 0.6: 95, 0.8 to 1.2:  65 | odd/even 0.77, without fraction 0 0.65 | with array purity +0.40 | with the main estimate +0.96
+   mean of the other tumors, add-back 0.8             fitted 234 | median 0.58 | fraction 0: 11 | at most 0.1: 19 | ratio below 0.6: 42, 0.8 to 1.2:  94 | odd/even 0.84, without fraction 0 0.80 | with array purity +0.38 | with the main estimate +0.99
+   mean of the other tumors, add-back 1               fitted 234 | median 0.62 | fraction 0:  7 | at most 0.1: 18 | ratio below 0.6: 32, 0.8 to 1.2:  96 | odd/even 0.84, without fraction 0 0.82 | with array purity +0.37 | with the main estimate +0.99
+   expected slope >= 0.6                              fitted 232 | median 0.52 | fraction 0: 10 | at most 0.1: 21 | ratio below 0.6: 55, 0.8 to 1.2:  81 | odd/even 0.83, without fraction 0 0.79 | with array purity +0.33 | with the main estimate +0.96
+   expected slope >= 0.9                              fitted 231 | median 0.63 | fraction 0: 13 | at most 0.1: 20 | ratio below 0.6: 37, 0.8 to 1.2:  97 | odd/even 0.83, without fraction 0 0.77 | with array purity +0.41 | with the main estimate +0.97
+   peaks rising with array purity (top third)         fitted 230 | median 0.62 | fraction 0: 10 | at most 0.1: 17 | ratio below 0.6: 36, 0.8 to 1.2:  74 | odd/even 0.74, without fraction 0 0.68 | with array purity +0.30 | with the main estimate +0.97
+   peaks falling with array purity (bottom third)     fitted 233 | median 0.51 | fraction 0:  9 | at most 0.1: 21 | ratio below 0.6: 61, 0.8 to 1.2:  74 | odd/even 0.75, without fraction 0 0.72 | with array purity +0.34 | with the main estimate +0.96
+variant                ATAC-seq fraction from rising peaks against falling peaks                      +0.91 (+0.87 to +0.94), n = 219
+
+immune: 39 promoter peaks of 21 genes in ATAC-seq, 25 genes in RNA-seq
+
+stromal: 42 promoter peaks of 19 genes in ATAC-seq, 20 genes in RNA-seq
+portions (30_tissue_portions.py): methylation and RNA-seq from the same portion in 319 of 332 tumors, methylation and the copy-number array in 327, ATAC-seq and methylation in 2
+
+reliability            ATAC-seq immune score, two halves of the genes                                 +0.90 (+0.87 to +0.92), n = 328
+reliability            ATAC-seq stromal score, two halves of the genes                                +0.78 (+0.71 to +0.84), n = 328
+same sample            array sample: leukocyte fraction (methylation) against immune score (RNA-seq)  +0.81 (+0.76 to +0.85), n = 317
+same sample            array sample: purity against leukocyte fraction (methylation)                  -0.74 (-0.80 to -0.68), n = 313
+same sample            array sample: purity against immune score (RNA-seq)                            -0.60 (-0.67 to -0.52), n = 303
+same sample            array sample: purity against stromal score (RNA-seq)                           -0.33 (-0.43 to -0.22), n = 303
+same sample            ATAC-seq sample: cancer fraction against immune score                          -0.47 (-0.56 to -0.37), n = 229
+same sample            ATAC-seq sample: cancer fraction against stromal score                         -0.25 (-0.40 to -0.10), n = 229
+across samples         immune: ATAC-seq score against leukocyte fraction (methylation)                +0.52 (+0.43 to +0.61), n = 328
+across samples         immune: ATAC-seq score against RNA-seq score                                   +0.50 (+0.41 to +0.59), n = 317
+across samples         stromal: ATAC-seq score against RNA-seq score                                  +0.32 (+0.21 to +0.42), n = 317
+across, other trait    ATAC-seq cancer fraction against array leukocyte fraction                      -0.16 (-0.29 to -0.00), n = 229
+across, other trait    ATAC-seq cancer fraction against array immune score (RNA-seq)                  -0.13 (-0.26 to -0.00), n = 219
+across, other trait    ATAC-seq immune score against array purity                                     -0.42 (-0.51 to -0.33), n = 313
+
+immune agreement across samples by how alike the two cancer fractions are (thirds of |log ratio|):
+   fractions most alike   |log ratio| 0.00 to 0.17: against leukocyte fraction (methylation)   +0.63 (+0.48 to +0.75), n = 70
+   fractions most alike   |log ratio| 0.00 to 0.17: against immune score (RNA-seq)             +0.64 (+0.49 to +0.76), n = 65
+   middle                 |log ratio| 0.17 to 0.39: against leukocyte fraction (methylation)   +0.68 (+0.51 to +0.79), n = 66
+   middle                 |log ratio| 0.17 to 0.39: against immune score (RNA-seq)             +0.61 (+0.43 to +0.74), n = 66
+   fractions least alike  |log ratio| 0.39 to 2.77: against leukocyte fraction (methylation)   +0.27 (+0.03 to +0.47), n = 65
+   fractions least alike  |log ratio| 0.39 to 2.77: against immune score (RNA-seq)             +0.15 (-0.11 to +0.41), n = 62
+consistency            log ratio of cancer fractions (ATAC-seq / array) against immune difference (ATAC-seq - array) -0.40 (-0.53 to -0.26), n = 229
+Spearman over all tumors  array sample: leukocyte fraction (methylation) against immune score (RNA-seq)      +0.83, n = 321
+Spearman over all tumors  across samples: ATAC-seq immune score against leukocyte fraction (methylation)     +0.64, n = 332
+Spearman over all tumors  across samples: ATAC-seq immune score against immune score (RNA-seq)               +0.64, n = 321
+
+fitted tumors by ATAC-seq fraction / array purity:
+                tumors  genome_doubled  ploidy_median  purity_array_median  called  fit_r2_median  atac_immune  atac_stromal  leukocyte_meth  rna_immune
+ratio_group                                                                                                                                             
+(-0.001, 0.25]      21            0.43           2.19                 0.55    1.00           0.00         0.55          0.17            0.23        0.05
+(0.25, 0.6]         19            0.47           2.36                 0.76    1.00           0.99         0.22          0.23            0.15       -0.11
+(0.6, 0.8]          46            0.46           2.23                 0.81    0.98           0.99        -0.20          0.14            0.11       -0.48
+(0.8, 1.2]          86            0.44           2.23                 0.70    0.99           0.99        -0.08         -0.06            0.18        0.02
+(1.2, 1.65]         43            0.56           2.36                 0.47    1.00           0.98         0.21         -0.05            0.28        0.31
+(1.65, 99.0]        15            0.67           2.84                 0.30    1.00           0.96         0.37          0.01            0.41        0.92
+tumors with an ATAC-seq fraction of at most 0.1: 19, array purity 0.19 to 0.80 (median 0.55), cancer types {'BRCA': 5, 'COAD': 3, 'LUSC': 3, 'STAD': 2, 'PRAD': 2, 'MESO': 1, 'LIHC': 1, 'LUAD': 1, 'SKCM': 1}

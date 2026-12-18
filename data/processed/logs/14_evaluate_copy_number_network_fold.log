@@ -1,0 +1,62 @@
+split fold | test peaks 40426 | models: ['CN', 'dosage term', 'fullcn', 'fullcnseen', 'full', 'noprobe', 'M1pc', 'M1pccn']
+scored CN
+scored dosage term
+scored fullcn
+scored fullcnseen
+scored full
+scored noprobe
+scored M1pc
+scored M1pccn
+
+all test peaks (n=40426):
+ metric                across_peak_r   across_peak_meansub_r          across_tumor_r           within_type_r        within_type_cn_r
+model                                                                                                                              
+CN                              NaN                     NaN  0.196 (0.179 to 0.216)  0.233 (0.210 to 0.255)                     NaN
+dosage term                     NaN                     NaN  0.195 (0.178 to 0.215)  0.233 (0.210 to 0.255)                     NaN
+fullcn       0.821 (0.815 to 0.825)  0.502 (0.489 to 0.528)  0.467 (0.448 to 0.483)  0.282 (0.257 to 0.308)  0.143 (0.126 to 0.163)
+fullcnseen   0.830 (0.826 to 0.834)  0.513 (0.497 to 0.539)  0.476 (0.456 to 0.492)  0.283 (0.258 to 0.310)  0.146 (0.129 to 0.167)
+full         0.811 (0.808 to 0.815)  0.466 (0.445 to 0.488)  0.395 (0.372 to 0.414)  0.144 (0.128 to 0.164)  0.145 (0.127 to 0.165)
+noprobe      0.800 (0.796 to 0.803)  0.441 (0.423 to 0.464)  0.374 (0.350 to 0.394)  0.124 (0.109 to 0.142)  0.124 (0.107 to 0.144)
+M1pc         0.906 (0.899 to 0.913)  0.693 (0.667 to 0.714)  0.587 (0.556 to 0.610)  0.197 (0.173 to 0.219)  0.188 (0.166 to 0.210)
+M1pccn       0.911 (0.905 to 0.917)  0.706 (0.691 to 0.731)  0.624 (0.598 to 0.645)  0.313 (0.287 to 0.339)  0.172 (0.151 to 0.195)
+
+autosomes test peaks (n=36224):
+ metric                across_peak_r   across_peak_meansub_r          across_tumor_r           within_type_r        within_type_cn_r
+model                                                                                                                              
+CN                              NaN                     NaN  0.207 (0.190 to 0.229)  0.245 (0.221 to 0.270)                     NaN
+dosage term                     NaN                     NaN  0.206 (0.189 to 0.228)  0.244 (0.221 to 0.270)                     NaN
+fullcn       0.825 (0.820 to 0.830)  0.510 (0.494 to 0.531)  0.472 (0.452 to 0.488)  0.292 (0.266 to 0.319)  0.143 (0.127 to 0.165)
+fullcnseen   0.835 (0.831 to 0.840)  0.522 (0.507 to 0.544)  0.481 (0.460 to 0.497)  0.294 (0.268 to 0.321)  0.147 (0.129 to 0.169)
+full         0.815 (0.811 to 0.821)  0.468 (0.447 to 0.492)  0.394 (0.372 to 0.413)  0.146 (0.130 to 0.167)  0.146 (0.129 to 0.168)
+noprobe      0.803 (0.799 to 0.808)  0.441 (0.422 to 0.462)  0.372 (0.348 to 0.392)  0.123 (0.108 to 0.142)  0.123 (0.106 to 0.144)
+M1pc         0.906 (0.900 to 0.913)  0.692 (0.666 to 0.714)  0.584 (0.552 to 0.607)  0.190 (0.165 to 0.212)  0.180 (0.158 to 0.201)
+M1pccn       0.911 (0.906 to 0.917)  0.705 (0.691 to 0.728)  0.625 (0.599 to 0.646)  0.318 (0.290 to 0.346)  0.164 (0.142 to 0.188)
+
+within-cancer-type r by distance to the nearest probe (autosomes):
+ peak_set                  autosomes       autosomes, 1-4 kb        autosomes, <1 kb  autosomes, inside peak autosomes, none within 4 kb
+model                                                                                                                                  
+CN           0.245 (0.221 to 0.270)  0.241 (0.216 to 0.266)  0.268 (0.239 to 0.294)  0.317 (0.284 to 0.351)      0.215 (0.194 to 0.239)
+dosage term  0.244 (0.221 to 0.270)  0.241 (0.216 to 0.266)  0.268 (0.239 to 0.294)  0.316 (0.283 to 0.350)      0.215 (0.193 to 0.238)
+fullcn       0.292 (0.266 to 0.319)  0.273 (0.249 to 0.299)  0.317 (0.287 to 0.344)  0.430 (0.398 to 0.460)      0.248 (0.221 to 0.271)
+fullcnseen   0.294 (0.268 to 0.321)  0.274 (0.248 to 0.300)  0.321 (0.291 to 0.348)  0.435 (0.401 to 0.466)      0.248 (0.221 to 0.272)
+full         0.146 (0.130 to 0.167)  0.134 (0.116 to 0.155)  0.162 (0.143 to 0.189)  0.238 (0.214 to 0.260)      0.119 (0.103 to 0.138)
+noprobe      0.123 (0.108 to 0.142)  0.128 (0.111 to 0.150)  0.123 (0.103 to 0.147)  0.122 (0.099 to 0.145)      0.122 (0.106 to 0.140)
+M1pc         0.190 (0.165 to 0.212)  0.179 (0.154 to 0.199)  0.227 (0.203 to 0.251)  0.296 (0.272 to 0.323)      0.144 (0.119 to 0.163)
+M1pccn       0.318 (0.290 to 0.346)  0.303 (0.273 to 0.327)  0.356 (0.324 to 0.386)  0.471 (0.434 to 0.501)      0.266 (0.237 to 0.290)
+
+paired differences:
+ metric                           across_tumor_r              within_type_r             across_tumor_r              within_type_r
+peak_set                                    all                        all                  autosomes                  autosomes
+pair                                                                                                                            
+fullcn - CN           +0.271 (+0.245 to +0.288)  +0.049 (+0.034 to +0.063)  +0.264 (+0.237 to +0.281)  +0.047 (+0.031 to +0.061)
+fullcn - M1pc         -0.120 (-0.139 to -0.099)  +0.085 (+0.063 to +0.109)  -0.112 (-0.132 to -0.090)  +0.102 (+0.081 to +0.127)
+fullcn - M1pccn       -0.157 (-0.171 to -0.142)  -0.031 (-0.043 to -0.019)  -0.153 (-0.167 to -0.137)  -0.026 (-0.038 to -0.014)
+fullcn - dosage term  +0.272 (+0.245 to +0.288)  +0.049 (+0.034 to +0.064)  +0.265 (+0.238 to +0.282)  +0.048 (+0.032 to +0.061)
+fullcn - full         +0.073 (+0.060 to +0.085)  +0.138 (+0.116 to +0.155)  +0.077 (+0.064 to +0.091)  +0.146 (+0.123 to +0.165)
+fullcnseen - M1pccn   -0.149 (-0.163 to -0.133)  -0.030 (-0.041 to -0.018)  -0.144 (-0.158 to -0.128)  -0.025 (-0.037 to -0.012)
+fullcnseen - fullcn   +0.008 (+0.007 to +0.010)  +0.001 (-0.001 to +0.004)  +0.009 (+0.007 to +0.010)  +0.002 (-0.001 to +0.004)
+
+learned copy-number slope (mean over folds): median 0.588, 5th to 95th percentile 0.396 to 0.914, negative at 0.0% of test peaks
+expected under pure dosage: median 0.705 | Pearson r between learned and expected over test peaks: 0.775 | median learned / expected: 0.852
+
+within-cancer-type r of fold 0 alone, autosomal test peaks, by seed: {0: 0.3116, 1: 0.324, 2: 0.3235} | range 0.0124

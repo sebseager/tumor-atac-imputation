@@ -1,0 +1,281 @@
+peak_set	model_a	model_b	metric	diff	ci_lo	ci_hi
+all	fullcn	full	across_peak_r	0.0095	0.0060	0.0128
+all	fullcn	full	across_peak_meansub_r	0.0366	0.0260	0.0530
+all	fullcn	full	across_tumor_r	0.0726	0.0598	0.0850
+all	fullcn	full	within_type_r	0.1378	0.1162	0.1552
+all	fullcn	full	within_type_cn_r	-0.0021	-0.0045	0.0003
+all	fullcn	CN	across_peak_r	NaN	NaN	NaN
+all	fullcn	CN	across_peak_meansub_r	NaN	NaN	NaN
+all	fullcn	CN	across_tumor_r	0.2714	0.2449	0.2877
+all	fullcn	CN	within_type_r	0.0490	0.0337	0.0634
+all	fullcn	CN	within_type_cn_r	NaN	NaN	NaN
+all	fullcn	M1pc	across_peak_r	-0.0851	-0.0937	-0.0777
+all	fullcn	M1pc	across_peak_meansub_r	-0.1908	-0.2064	-0.1636
+all	fullcn	M1pc	across_tumor_r	-0.1197	-0.1390	-0.0986
+all	fullcn	M1pc	within_type_r	0.0850	0.0634	0.1086
+all	fullcn	M1pc	within_type_cn_r	-0.0455	-0.0584	-0.0283
+all	fullcn	M1pccn	across_peak_r	-0.0906	-0.0976	-0.0836
+all	fullcn	M1pccn	across_peak_meansub_r	-0.2039	-0.2195	-0.1848
+all	fullcn	M1pccn	across_tumor_r	-0.1570	-0.1715	-0.1416
+all	fullcn	M1pccn	within_type_r	-0.0310	-0.0432	-0.0193
+all	fullcn	M1pccn	within_type_cn_r	-0.0298	-0.0445	-0.0126
+all	fullcn	dosage term	across_peak_r	NaN	NaN	NaN
+all	fullcn	dosage term	across_peak_meansub_r	NaN	NaN	NaN
+all	fullcn	dosage term	across_tumor_r	0.2720	0.2455	0.2882
+all	fullcn	dosage term	within_type_r	0.0493	0.0341	0.0637
+all	fullcn	dosage term	within_type_cn_r	NaN	NaN	NaN
+all	fullcnseen	fullcn	across_peak_r	0.0097	0.0082	0.0118
+all	fullcnseen	fullcn	across_peak_meansub_r	0.0109	0.0048	0.0159
+all	fullcnseen	fullcn	across_tumor_r	0.0083	0.0065	0.0101
+all	fullcnseen	fullcn	within_type_r	0.0015	-0.0006	0.0038
+all	fullcnseen	fullcn	within_type_cn_r	0.0033	0.0002	0.0060
+all	fullcnseen	M1pccn	across_peak_r	-0.0809	-0.0874	-0.0743
+all	fullcnseen	M1pccn	across_peak_meansub_r	-0.1930	-0.2084	-0.1724
+all	fullcnseen	M1pccn	across_tumor_r	-0.1488	-0.1626	-0.1330
+all	fullcnseen	M1pccn	within_type_r	-0.0295	-0.0413	-0.0175
+all	fullcnseen	M1pccn	within_type_cn_r	-0.0265	-0.0414	-0.0091
+autosomes	fullcn	full	across_peak_r	0.0104	0.0071	0.0140
+autosomes	fullcn	full	across_peak_meansub_r	0.0423	0.0293	0.0572
+autosomes	fullcn	full	across_tumor_r	0.0772	0.0642	0.0907
+autosomes	fullcn	full	within_type_r	0.1460	0.1227	0.1652
+autosomes	fullcn	full	within_type_cn_r	-0.0029	-0.0050	-0.0001
+autosomes	fullcn	CN	across_peak_r	NaN	NaN	NaN
+autosomes	fullcn	CN	across_peak_meansub_r	NaN	NaN	NaN
+autosomes	fullcn	CN	across_tumor_r	0.2645	0.2369	0.2807
+autosomes	fullcn	CN	within_type_r	0.0473	0.0314	0.0607
+autosomes	fullcn	CN	within_type_cn_r	NaN	NaN	NaN
+autosomes	fullcn	M1pc	across_peak_r	-0.0808	-0.0883	-0.0730
+autosomes	fullcn	M1pc	across_peak_meansub_r	-0.1822	-0.1991	-0.1578
+autosomes	fullcn	M1pc	across_tumor_r	-0.1119	-0.1319	-0.0903
+autosomes	fullcn	M1pc	within_type_r	0.1022	0.0810	0.1267
+autosomes	fullcn	M1pc	within_type_cn_r	-0.0360	-0.0486	-0.0172
+autosomes	fullcn	M1pccn	across_peak_r	-0.0852	-0.0925	-0.0788
+autosomes	fullcn	M1pccn	across_peak_meansub_r	-0.1949	-0.2123	-0.1816
+autosomes	fullcn	M1pccn	across_tumor_r	-0.1530	-0.1672	-0.1371
+autosomes	fullcn	M1pccn	within_type_r	-0.0264	-0.0381	-0.0136
+autosomes	fullcn	M1pccn	within_type_cn_r	-0.0207	-0.0349	-0.0021
+autosomes	fullcn	dosage term	across_peak_r	NaN	NaN	NaN
+autosomes	fullcn	dosage term	across_peak_meansub_r	NaN	NaN	NaN
+autosomes	fullcn	dosage term	across_tumor_r	0.2653	0.2382	0.2816
+autosomes	fullcn	dosage term	within_type_r	0.0476	0.0319	0.0610
+autosomes	fullcn	dosage term	within_type_cn_r	NaN	NaN	NaN
+autosomes	fullcnseen	fullcn	across_peak_r	0.0093	0.0078	0.0114
+autosomes	fullcnseen	fullcn	across_peak_meansub_r	0.0117	0.0057	0.0163
+autosomes	fullcnseen	fullcn	across_tumor_r	0.0088	0.0069	0.0102
+autosomes	fullcnseen	fullcn	within_type_r	0.0018	-0.0007	0.0038
+autosomes	fullcnseen	fullcn	within_type_cn_r	0.0032	-0.0003	0.0061
+autosomes	fullcnseen	M1pccn	across_peak_r	-0.0759	-0.0825	-0.0697
+autosomes	fullcnseen	M1pccn	across_peak_meansub_r	-0.1832	-0.1995	-0.1686
+autosomes	fullcnseen	M1pccn	across_tumor_r	-0.1442	-0.1583	-0.1285
+autosomes	fullcnseen	M1pccn	within_type_r	-0.0247	-0.0368	-0.0121
+autosomes	fullcnseen	M1pccn	within_type_cn_r	-0.0174	-0.0319	0.0012
+promoter	fullcn	full	across_peak_r	0.0048	0.0029	0.0070
+promoter	fullcn	full	across_peak_meansub_r	0.0548	0.0397	0.0759
+promoter	fullcn	full	across_tumor_r	0.1541	0.1294	0.1791
+promoter	fullcn	full	within_type_r	0.2204	0.1849	0.2506
+promoter	fullcn	full	within_type_cn_r	-0.0015	-0.0073	0.0036
+promoter	fullcn	CN	across_peak_r	NaN	NaN	NaN
+promoter	fullcn	CN	across_peak_meansub_r	NaN	NaN	NaN
+promoter	fullcn	CN	across_tumor_r	0.2508	0.2229	0.2701
+promoter	fullcn	CN	within_type_r	0.0790	0.0562	0.0985
+promoter	fullcn	CN	within_type_cn_r	NaN	NaN	NaN
+promoter	fullcn	M1pc	across_peak_r	-0.0555	-0.0590	-0.0513
+promoter	fullcn	M1pc	across_peak_meansub_r	-0.1549	-0.1806	-0.1298
+promoter	fullcn	M1pc	across_tumor_r	-0.0369	-0.0613	-0.0064
+promoter	fullcn	M1pc	within_type_r	0.1385	0.1077	0.1666
+promoter	fullcn	M1pc	within_type_cn_r	-0.0611	-0.0779	-0.0366
+promoter	fullcn	M1pccn	across_peak_r	-0.0592	-0.0626	-0.0555
+promoter	fullcn	M1pccn	across_peak_meansub_r	-0.1913	-0.2087	-0.1736
+promoter	fullcn	M1pccn	across_tumor_r	-0.1264	-0.1401	-0.1132
+promoter	fullcn	M1pccn	within_type_r	-0.0456	-0.0602	-0.0337
+promoter	fullcn	M1pccn	within_type_cn_r	-0.0536	-0.0710	-0.0298
+promoter	fullcn	dosage term	across_peak_r	NaN	NaN	NaN
+promoter	fullcn	dosage term	across_peak_meansub_r	NaN	NaN	NaN
+promoter	fullcn	dosage term	across_tumor_r	0.2533	0.2242	0.2722
+promoter	fullcn	dosage term	within_type_r	0.0801	0.0566	0.0994
+promoter	fullcn	dosage term	within_type_cn_r	NaN	NaN	NaN
+promoter	fullcnseen	fullcn	across_peak_r	0.0119	0.0099	0.0131
+promoter	fullcnseen	fullcn	across_peak_meansub_r	0.0100	0.0034	0.0169
+promoter	fullcnseen	fullcn	across_tumor_r	0.0095	0.0061	0.0127
+promoter	fullcnseen	fullcn	within_type_r	0.0039	-0.0007	0.0081
+promoter	fullcnseen	fullcn	within_type_cn_r	0.0067	-0.0010	0.0117
+promoter	fullcnseen	M1pccn	across_peak_r	-0.0473	-0.0512	-0.0441
+promoter	fullcnseen	M1pccn	across_peak_meansub_r	-0.1812	-0.2011	-0.1621
+promoter	fullcnseen	M1pccn	across_tumor_r	-0.1170	-0.1308	-0.1032
+promoter	fullcnseen	M1pccn	within_type_r	-0.0417	-0.0563	-0.0304
+promoter	fullcnseen	M1pccn	within_type_cn_r	-0.0470	-0.0651	-0.0247
+distal	fullcn	full	across_peak_r	0.0126	0.0084	0.0174
+distal	fullcn	full	across_peak_meansub_r	0.0367	0.0243	0.0483
+distal	fullcn	full	across_tumor_r	0.0623	0.0505	0.0742
+distal	fullcn	full	within_type_r	0.1316	0.1099	0.1477
+distal	fullcn	full	within_type_cn_r	-0.0018	-0.0045	0.0003
+distal	fullcn	CN	across_peak_r	NaN	NaN	NaN
+distal	fullcn	CN	across_peak_meansub_r	NaN	NaN	NaN
+distal	fullcn	CN	across_tumor_r	0.2705	0.2440	0.2865
+distal	fullcn	CN	within_type_r	0.0469	0.0310	0.0600
+distal	fullcn	CN	within_type_cn_r	NaN	NaN	NaN
+distal	fullcn	M1pc	across_peak_r	-0.1144	-0.1239	-0.1028
+distal	fullcn	M1pc	across_peak_meansub_r	-0.1933	-0.2098	-0.1686
+distal	fullcn	M1pc	across_tumor_r	-0.1297	-0.1492	-0.1093
+distal	fullcn	M1pc	within_type_r	0.0814	0.0602	0.1046
+distal	fullcn	M1pc	within_type_cn_r	-0.0446	-0.0568	-0.0266
+distal	fullcn	M1pccn	across_peak_r	-0.1213	-0.1296	-0.1114
+distal	fullcn	M1pccn	across_peak_meansub_r	-0.2052	-0.2222	-0.1869
+distal	fullcn	M1pccn	across_tumor_r	-0.1601	-0.1754	-0.1440
+distal	fullcn	M1pccn	within_type_r	-0.0296	-0.0419	-0.0181
+distal	fullcn	M1pccn	within_type_cn_r	-0.0278	-0.0424	-0.0101
+distal	fullcn	dosage term	across_peak_r	NaN	NaN	NaN
+distal	fullcn	dosage term	across_peak_meansub_r	NaN	NaN	NaN
+distal	fullcn	dosage term	across_tumor_r	0.2710	0.2444	0.2873
+distal	fullcn	dosage term	within_type_r	0.0472	0.0313	0.0606
+distal	fullcn	dosage term	within_type_cn_r	NaN	NaN	NaN
+distal	fullcnseen	fullcn	across_peak_r	0.0124	0.0102	0.0136
+distal	fullcnseen	fullcn	across_peak_meansub_r	0.0130	0.0063	0.0162
+distal	fullcnseen	fullcn	across_tumor_r	0.0083	0.0067	0.0100
+distal	fullcnseen	fullcn	within_type_r	0.0016	-0.0007	0.0036
+distal	fullcnseen	fullcn	within_type_cn_r	0.0028	-0.0000	0.0060
+distal	fullcnseen	M1pccn	across_peak_r	-0.1089	-0.1182	-0.0993
+distal	fullcnseen	M1pccn	across_peak_meansub_r	-0.1922	-0.2100	-0.1761
+distal	fullcnseen	M1pccn	across_tumor_r	-0.1518	-0.1664	-0.1355
+distal	fullcnseen	M1pccn	within_type_r	-0.0280	-0.0399	-0.0165
+distal	fullcnseen	M1pccn	within_type_cn_r	-0.0250	-0.0395	-0.0068
+autosomes, inside peak	fullcn	full	across_peak_r	0.0039	0.0028	0.0066
+autosomes, inside peak	fullcn	full	across_peak_meansub_r	0.0543	0.0377	0.0702
+autosomes, inside peak	fullcn	full	across_tumor_r	0.1234	0.1022	0.1447
+autosomes, inside peak	fullcn	full	within_type_r	0.1915	0.1668	0.2201
+autosomes, inside peak	fullcn	full	within_type_cn_r	-0.0014	-0.0057	0.0035
+autosomes, inside peak	fullcn	CN	across_peak_r	NaN	NaN	NaN
+autosomes, inside peak	fullcn	CN	across_peak_meansub_r	NaN	NaN	NaN
+autosomes, inside peak	fullcn	CN	across_tumor_r	0.2813	0.2519	0.3020
+autosomes, inside peak	fullcn	CN	within_type_r	0.1132	0.0901	0.1325
+autosomes, inside peak	fullcn	CN	within_type_cn_r	NaN	NaN	NaN
+autosomes, inside peak	fullcn	M1pc	across_peak_r	-0.0611	-0.0642	-0.0570
+autosomes, inside peak	fullcn	M1pc	across_peak_meansub_r	-0.1212	-0.1429	-0.1027
+autosomes, inside peak	fullcn	M1pc	across_tumor_r	-0.0368	-0.0608	-0.0106
+autosomes, inside peak	fullcn	M1pc	within_type_r	0.1333	0.1079	0.1551
+autosomes, inside peak	fullcn	M1pc	within_type_cn_r	-0.0439	-0.0626	-0.0259
+autosomes, inside peak	fullcn	M1pccn	across_peak_r	-0.0646	-0.0677	-0.0621
+autosomes, inside peak	fullcn	M1pccn	across_peak_meansub_r	-0.1596	-0.1751	-0.1425
+autosomes, inside peak	fullcn	M1pccn	across_tumor_r	-0.1140	-0.1265	-0.1010
+autosomes, inside peak	fullcn	M1pccn	within_type_r	-0.0410	-0.0513	-0.0276
+autosomes, inside peak	fullcn	M1pccn	within_type_cn_r	-0.0411	-0.0587	-0.0214
+autosomes, inside peak	fullcn	dosage term	across_peak_r	NaN	NaN	NaN
+autosomes, inside peak	fullcn	dosage term	across_peak_meansub_r	NaN	NaN	NaN
+autosomes, inside peak	fullcn	dosage term	across_tumor_r	0.2828	0.2534	0.3045
+autosomes, inside peak	fullcn	dosage term	within_type_r	0.1138	0.0907	0.1331
+autosomes, inside peak	fullcn	dosage term	within_type_cn_r	NaN	NaN	NaN
+autosomes, inside peak	fullcnseen	fullcn	across_peak_r	0.0141	0.0131	0.0155
+autosomes, inside peak	fullcnseen	fullcn	across_peak_meansub_r	0.0237	0.0134	0.0286
+autosomes, inside peak	fullcnseen	fullcn	across_tumor_r	0.0101	0.0086	0.0141
+autosomes, inside peak	fullcnseen	fullcn	within_type_r	0.0052	0.0018	0.0091
+autosomes, inside peak	fullcnseen	fullcn	within_type_cn_r	0.0060	0.0012	0.0125
+autosomes, inside peak	fullcnseen	M1pccn	across_peak_r	-0.0504	-0.0536	-0.0474
+autosomes, inside peak	fullcnseen	M1pccn	across_peak_meansub_r	-0.1359	-0.1579	-0.1209
+autosomes, inside peak	fullcnseen	M1pccn	across_tumor_r	-0.1039	-0.1150	-0.0895
+autosomes, inside peak	fullcnseen	M1pccn	within_type_r	-0.0358	-0.0459	-0.0233
+autosomes, inside peak	fullcnseen	M1pccn	within_type_cn_r	-0.0350	-0.0506	-0.0169
+autosomes, <1 kb	fullcn	full	across_peak_r	0.0142	0.0094	0.0213
+autosomes, <1 kb	fullcn	full	across_peak_meansub_r	0.0547	0.0382	0.0669
+autosomes, <1 kb	fullcn	full	across_tumor_r	0.0776	0.0622	0.0925
+autosomes, <1 kb	fullcn	full	within_type_r	0.1551	0.1257	0.1735
+autosomes, <1 kb	fullcn	full	within_type_cn_r	-0.0031	-0.0069	0.0003
+autosomes, <1 kb	fullcn	CN	across_peak_r	NaN	NaN	NaN
+autosomes, <1 kb	fullcn	CN	across_peak_meansub_r	NaN	NaN	NaN
+autosomes, <1 kb	fullcn	CN	across_tumor_r	0.2530	0.2263	0.2742
+autosomes, <1 kb	fullcn	CN	within_type_r	0.0492	0.0304	0.0656
+autosomes, <1 kb	fullcn	CN	within_type_cn_r	NaN	NaN	NaN
+autosomes, <1 kb	fullcn	M1pc	across_peak_r	-0.1159	-0.1237	-0.1049
+autosomes, <1 kb	fullcn	M1pc	across_peak_meansub_r	-0.1731	-0.1929	-0.1438
+autosomes, <1 kb	fullcn	M1pc	across_tumor_r	-0.1168	-0.1385	-0.0925
+autosomes, <1 kb	fullcn	M1pc	within_type_r	0.0901	0.0660	0.1129
+autosomes, <1 kb	fullcn	M1pc	within_type_cn_r	-0.0540	-0.0716	-0.0333
+autosomes, <1 kb	fullcn	M1pccn	across_peak_r	-0.1224	-0.1306	-0.1142
+autosomes, <1 kb	fullcn	M1pccn	across_peak_meansub_r	-0.1913	-0.2120	-0.1745
+autosomes, <1 kb	fullcn	M1pccn	across_tumor_r	-0.1535	-0.1702	-0.1348
+autosomes, <1 kb	fullcn	M1pccn	within_type_r	-0.0388	-0.0538	-0.0260
+autosomes, <1 kb	fullcn	M1pccn	within_type_cn_r	-0.0415	-0.0592	-0.0215
+autosomes, <1 kb	fullcn	dosage term	across_peak_r	NaN	NaN	NaN
+autosomes, <1 kb	fullcn	dosage term	across_peak_meansub_r	NaN	NaN	NaN
+autosomes, <1 kb	fullcn	dosage term	across_tumor_r	0.2545	0.2272	0.2758
+autosomes, <1 kb	fullcn	dosage term	within_type_r	0.0499	0.0313	0.0659
+autosomes, <1 kb	fullcn	dosage term	within_type_cn_r	NaN	NaN	NaN
+autosomes, <1 kb	fullcnseen	fullcn	across_peak_r	0.0138	0.0113	0.0156
+autosomes, <1 kb	fullcnseen	fullcn	across_peak_meansub_r	0.0112	0.0056	0.0181
+autosomes, <1 kb	fullcnseen	fullcn	across_tumor_r	0.0098	0.0073	0.0126
+autosomes, <1 kb	fullcnseen	fullcn	within_type_r	0.0038	0.0003	0.0073
+autosomes, <1 kb	fullcnseen	fullcn	within_type_cn_r	0.0050	0.0005	0.0102
+autosomes, <1 kb	fullcnseen	M1pccn	across_peak_r	-0.1087	-0.1170	-0.1012
+autosomes, <1 kb	fullcnseen	M1pccn	across_peak_meansub_r	-0.1801	-0.1982	-0.1645
+autosomes, <1 kb	fullcnseen	M1pccn	across_tumor_r	-0.1437	-0.1600	-0.1248
+autosomes, <1 kb	fullcnseen	M1pccn	within_type_r	-0.0350	-0.0505	-0.0215
+autosomes, <1 kb	fullcnseen	M1pccn	within_type_cn_r	-0.0365	-0.0534	-0.0154
+autosomes, 1-4 kb	fullcn	full	across_peak_r	0.0182	0.0105	0.0272
+autosomes, 1-4 kb	fullcn	full	across_peak_meansub_r	0.0391	0.0272	0.0515
+autosomes, 1-4 kb	fullcn	full	across_tumor_r	0.0634	0.0512	0.0785
+autosomes, 1-4 kb	fullcn	full	within_type_r	0.1395	0.1167	0.1607
+autosomes, 1-4 kb	fullcn	full	within_type_cn_r	-0.0022	-0.0059	0.0006
+autosomes, 1-4 kb	fullcn	CN	across_peak_r	NaN	NaN	NaN
+autosomes, 1-4 kb	fullcn	CN	across_peak_meansub_r	NaN	NaN	NaN
+autosomes, 1-4 kb	fullcn	CN	across_tumor_r	0.2462	0.2228	0.2666
+autosomes, 1-4 kb	fullcn	CN	within_type_r	0.0318	0.0171	0.0469
+autosomes, 1-4 kb	fullcn	CN	within_type_cn_r	NaN	NaN	NaN
+autosomes, 1-4 kb	fullcn	M1pc	across_peak_r	-0.1546	-0.1698	-0.1405
+autosomes, 1-4 kb	fullcn	M1pc	across_peak_meansub_r	-0.2071	-0.2263	-0.1843
+autosomes, 1-4 kb	fullcn	M1pc	across_tumor_r	-0.1368	-0.1560	-0.1132
+autosomes, 1-4 kb	fullcn	M1pc	within_type_r	0.0946	0.0731	0.1202
+autosomes, 1-4 kb	fullcn	M1pc	within_type_cn_r	-0.0386	-0.0529	-0.0199
+autosomes, 1-4 kb	fullcn	M1pccn	across_peak_r	-0.1657	-0.1768	-0.1521
+autosomes, 1-4 kb	fullcn	M1pccn	across_peak_meansub_r	-0.2181	-0.2392	-0.2014
+autosomes, 1-4 kb	fullcn	M1pccn	across_tumor_r	-0.1672	-0.1833	-0.1481
+autosomes, 1-4 kb	fullcn	M1pccn	within_type_r	-0.0293	-0.0395	-0.0145
+autosomes, 1-4 kb	fullcn	M1pccn	within_type_cn_r	-0.0235	-0.0386	-0.0050
+autosomes, 1-4 kb	fullcn	dosage term	across_peak_r	NaN	NaN	NaN
+autosomes, 1-4 kb	fullcn	dosage term	across_peak_meansub_r	NaN	NaN	NaN
+autosomes, 1-4 kb	fullcn	dosage term	across_tumor_r	0.2472	0.2233	0.2672
+autosomes, 1-4 kb	fullcn	dosage term	within_type_r	0.0320	0.0176	0.0468
+autosomes, 1-4 kb	fullcn	dosage term	within_type_cn_r	NaN	NaN	NaN
+autosomes, 1-4 kb	fullcnseen	fullcn	across_peak_r	0.0141	0.0107	0.0159
+autosomes, 1-4 kb	fullcnseen	fullcn	across_peak_meansub_r	0.0112	0.0055	0.0152
+autosomes, 1-4 kb	fullcnseen	fullcn	across_tumor_r	0.0089	0.0052	0.0101
+autosomes, 1-4 kb	fullcnseen	fullcn	within_type_r	0.0003	-0.0025	0.0035
+autosomes, 1-4 kb	fullcnseen	fullcn	within_type_cn_r	0.0004	-0.0030	0.0058
+autosomes, 1-4 kb	fullcnseen	M1pccn	across_peak_r	-0.1516	-0.1632	-0.1393
+autosomes, 1-4 kb	fullcnseen	M1pccn	across_peak_meansub_r	-0.2068	-0.2279	-0.1916
+autosomes, 1-4 kb	fullcnseen	M1pccn	across_tumor_r	-0.1583	-0.1751	-0.1406
+autosomes, 1-4 kb	fullcnseen	M1pccn	within_type_r	-0.0291	-0.0395	-0.0138
+autosomes, 1-4 kb	fullcnseen	M1pccn	within_type_cn_r	-0.0230	-0.0380	-0.0026
+autosomes, none within 4 kb	fullcn	full	across_peak_r	0.0166	0.0095	0.0231
+autosomes, none within 4 kb	fullcn	full	across_peak_meansub_r	0.0329	0.0236	0.0435
+autosomes, none within 4 kb	fullcn	full	across_tumor_r	0.0555	0.0445	0.0673
+autosomes, none within 4 kb	fullcn	full	within_type_r	0.1292	0.1083	0.1452
+autosomes, none within 4 kb	fullcn	full	within_type_cn_r	-0.0032	-0.0061	-0.0000
+autosomes, none within 4 kb	fullcn	CN	across_peak_r	NaN	NaN	NaN
+autosomes, none within 4 kb	fullcn	CN	across_peak_meansub_r	NaN	NaN	NaN
+autosomes, none within 4 kb	fullcn	CN	across_tumor_r	0.2516	0.2252	0.2670
+autosomes, none within 4 kb	fullcn	CN	within_type_r	0.0324	0.0151	0.0424
+autosomes, none within 4 kb	fullcn	CN	within_type_cn_r	NaN	NaN	NaN
+autosomes, none within 4 kb	fullcn	M1pc	across_peak_r	-0.1564	-0.1717	-0.1399
+autosomes, none within 4 kb	fullcn	M1pc	across_peak_meansub_r	-0.1995	-0.2178	-0.1725
+autosomes, none within 4 kb	fullcn	M1pc	across_tumor_r	-0.1377	-0.1572	-0.1158
+autosomes, none within 4 kb	fullcn	M1pc	within_type_r	0.1036	0.0809	0.1287
+autosomes, none within 4 kb	fullcn	M1pc	within_type_cn_r	-0.0257	-0.0379	-0.0054
+autosomes, none within 4 kb	fullcn	M1pccn	across_peak_r	-0.1639	-0.1790	-0.1517
+autosomes, none within 4 kb	fullcn	M1pccn	across_peak_meansub_r	-0.2074	-0.2264	-0.1914
+autosomes, none within 4 kb	fullcn	M1pccn	across_tumor_r	-0.1651	-0.1812	-0.1478
+autosomes, none within 4 kb	fullcn	M1pccn	within_type_r	-0.0184	-0.0299	-0.0056
+autosomes, none within 4 kb	fullcn	M1pccn	within_type_cn_r	-0.0045	-0.0197	0.0144
+autosomes, none within 4 kb	fullcn	dosage term	across_peak_r	NaN	NaN	NaN
+autosomes, none within 4 kb	fullcn	dosage term	across_peak_meansub_r	NaN	NaN	NaN
+autosomes, none within 4 kb	fullcn	dosage term	across_tumor_r	0.2525	0.2257	0.2676
+autosomes, none within 4 kb	fullcn	dosage term	within_type_r	0.0329	0.0154	0.0429
+autosomes, none within 4 kb	fullcn	dosage term	within_type_cn_r	NaN	NaN	NaN
+autosomes, none within 4 kb	fullcnseen	fullcn	across_peak_r	0.0128	0.0096	0.0151
+autosomes, none within 4 kb	fullcnseen	fullcn	across_peak_meansub_r	0.0074	0.0018	0.0128
+autosomes, none within 4 kb	fullcnseen	fullcn	across_tumor_r	0.0078	0.0051	0.0091
+autosomes, none within 4 kb	fullcnseen	fullcn	within_type_r	0.0005	-0.0019	0.0029
+autosomes, none within 4 kb	fullcnseen	fullcn	within_type_cn_r	0.0024	-0.0017	0.0047
+autosomes, none within 4 kb	fullcnseen	M1pccn	across_peak_r	-0.1511	-0.1668	-0.1394
+autosomes, none within 4 kb	fullcnseen	M1pccn	across_peak_meansub_r	-0.1999	-0.2177	-0.1826
+autosomes, none within 4 kb	fullcnseen	M1pccn	across_tumor_r	-0.1573	-0.1732	-0.1403
+autosomes, none within 4 kb	fullcnseen	M1pccn	within_type_r	-0.0179	-0.0302	-0.0044
+autosomes, none within 4 kb	fullcnseen	M1pccn	within_type_cn_r	-0.0022	-0.0189	0.0175

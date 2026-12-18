@@ -1,0 +1,16 @@
+quantity	estimate	lo	hi
+high-copy side, 0 to 10 kb	0.4870	0.4238	0.5556
+high-copy side, 0 to 50 kb	0.5154	0.4572	0.5772
+high-copy side, 200 kb to 1 Mb	0.5445	0.4876	0.6091
+low-copy side, 0 to 10 kb	0.0680	0.0261	0.1048
+low-copy side, 0 to 50 kb	0.0514	0.0306	0.0716
+ratio: high side 0 to 50 kb / high side 200 kb to 1 Mb	0.9465	0.9053	0.9872
+ratio: high side 0 to 10 kb / high side 200 kb to 1 Mb	0.8944	0.8303	0.9453
+observed / expected from dosage, high side 0 to 1 Mb	0.7908	0.7101	0.8828
+observed / expected from dosage, gains, high side 0 to 1 Mb	1.0571	0.8710	1.2449
+observed / expected from dosage, losses, high side 0 to 1 Mb	0.6362	0.5241	0.7535
+placebo (other tumor of the type), high side 0 to 1 Mb	-0.0103	-0.0217	0.0002
+breakpoints	4841.0000	NaN	NaN
+tumors with a breakpoint	270.0000	NaN	NaN
+breakpoints that are gains	1016.0000	NaN	NaN
+breakpoints that are losses	1306.0000	NaN	NaN

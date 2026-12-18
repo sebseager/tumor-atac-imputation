@@ -1,0 +1,12 @@
+autosomal test peaks 36224 | autosomal validation peaks 34332 | tumors 321
+M1rpc validation MSE by RNA PC alpha: {1: np.float64(0.38564), 10: np.float64(0.37609), 100: np.float64(0.37533), 1000: np.float64(0.38541), 10000: np.float64(0.38937), 100000: np.float64(0.38988)} -> alpha 100 (inside grid)
+     quantity  n_peaks  n_tumors  within_type_r   ci_lo  ci_hi
+           M1    36224       321         0.0805  0.0681 0.1004
+         M1pc    36224       321         0.1872  0.1607 0.2109
+        M1rpc    36224       321         0.1881  0.1587 0.2112
+        M1pcr    36224       321         0.2091  0.1800 0.2322
+    M1pc - M1    36224       321         0.1067  0.0811 0.1232
+   M1rpc - M1    36224       321         0.1076  0.0780 0.1231
+ M1rpc - M1pc    36224       321         0.0008 -0.0119 0.0102
+ M1pcr - M1pc    36224       321         0.0219  0.0133 0.0269
+M1pcr - M1rpc    36224       321         0.0211  0.0139 0.0283

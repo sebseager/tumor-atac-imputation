@@ -1,0 +1,89 @@
+data/raw/methylseqnet/Memory_B.bw: 128 chroms, 24 shared with hg38.fa.fai, 0 length mismatches
+data/raw/methylseqnet/GSE186458/GSM5652319_Blood-B-Mem-Z0000041J.hg38.bigwig: 25 chroms, 25 shared with hg38.fa.fai, 0 length mismatches
+data/raw/methylseqnet/GSE186458/GSM5652320_Blood-B-Mem-Z0000041K.hg38.bigwig: 25 chroms, 25 shared with hg38.fa.fai, 0 length mismatches
+load_state_dict: <All keys matched successfully>
+checkpoint epoch 18, global_step 5947, true_conditioning_state_weight 1.0
+ absolute_channel  absolute_cell_type data_type                                                                              methylation_files                                                                                      label_files
+                0                   0  ATAC-seq                                                                            ['Pancreas-Acinar']                                                                                       ['Acinar']
+                1                   1  ATAC-seq                                                                                 ['Adipocytes']                                                                                    ['Adipocyte']
+                2                   1  CAGE-seq                                                                                 ['Adipocytes']                                                                       ['CNhs12494', 'CNhs11371']
+                3                   2  ATAC-seq                                                                             ['Pancreas-Alpha']                                                                           ['Alpha 1', 'Alpha 2']
+                4                   3  ATAC-seq                                                                     ['Lung-Alveolar-Endothel']                                                                            ['Alveolar Cap Endo']
+                5                   4  ATAC-seq                                                                      ['Lung-Alveolar-Epithel']                                                           ['Alveolar Type 1', 'Alveolar Type 2']
+                6                   4  CAGE-seq                                                                      ['Lung-Alveolar-Epithel']                                                                       ['CNhs11325', 'CNhs12084']
+                7                   5  ATAC-seq                                                                  ['Lung-Alveolar-Macrophages']                                                                        ['Macrophage Gen or Alv']
+                8                   5  CAGE-seq                                                                  ['Lung-Alveolar-Macrophages']                                                          ['CNhs10861', 'CNhs11899', 'CNhs12003']
+                9                   6  ATAC-seq                                                              ['Coronary-Artery-Smooth-Muscle']                                                         ['Vasc Sm Muscle 1', 'Vasc Sm Muscle 2']
+               10                   7  CAGE-seq                                                                                    ['Blood-B']                                                          ['CNhs12343', 'CNhs12352', 'CNhs12354']
+               11                   8  ATAC-seq                                                                                ['Blood-B-Mem']                                                                                     ['Memory B']
+               12                   9  ATAC-seq                                                                       ['Breast-Basal-Epithel']                                                                            ['Mammary Basal Epi']
+               13                   9  CAGE-seq                                                                       ['Breast-Basal-Epithel']                                                                                    ['CNhs11382']
+               14                  10  ATAC-seq                                                                              ['Pancreas-Beta']                                                                             ['Beta 1', 'Beta 2']
+               15                  11  ATAC-seq                                                                      ['Lung-Bronchus-Epithel']                                                                                    ['Cilliated']
+               16                  11  CAGE-seq                                                                      ['Lung-Bronchus-Epithel']                                                                                    ['CNhs11327']
+               17                  12  ATAC-seq                                                                     ['Bronchus-Smooth-Muscle']                                                                                ['Sm Ms General']
+               18                  12  CAGE-seq                                                                     ['Bronchus-Smooth-Muscle']                                                                       ['CNhs11328', 'CNhs12348']
+               19                  13  ATAC-seq                                                                        ['Heart-Cardiomyocyte']                                                           ['V Cardiomyocyte', 'A Cardiomyocyte']
+               20                  13  CAGE-seq                                                                        ['Heart-Cardiomyocyte']                                                                       ['CNhs12341', 'CNhs12350']
+               21                  14  ATAC-seq                                                                             ['Pancreas-Delta']                                                                                  ['Delta Gamma']
+               22                  15  ATAC-seq                                                                              ['Pancreas-Duct']                                                                                       ['Ductal']
+               23                  16  ATAC-seq                                                                             ['Aorta-Endothel']                      ['Endothelial General 1', 'Endothelial General 2', 'Endothelial General 3']
+               24                  16  CAGE-seq                                                                             ['Aorta-Endothel']                                             ['CNhs10838', 'CNhs11085', 'CNhs11305', 'CNhs11309']
+               25                  17  ATAC-seq                                                                          ['Heart-Fibroblasts']                                                                           ['Cardiac Fibroblast']
+               26                  17  CAGE-seq                                                                          ['Heart-Fibroblasts']                                                                                    ['CNhs12498']
+               27                  18  CAGE-seq                                                                 ['Kidney-Glomerular-Endothel']                                                          ['CNhs12074', 'CNhs12086', 'CNhs12624']
+               28                  19  ATAC-seq                                                                          ['Liver-Hepatocytes']                                                                                   ['Hepatocyte']
+               29                  19  CAGE-seq                                                                          ['Liver-Hepatocytes']                                                          ['CNhs12340', 'CNhs12349', 'CNhs12626']
+               30                  20  ATAC-seq                                                              ['Lung-Interstitial-Macrophages']                                                                           ['Macrophage General']
+               31                  20  CAGE-seq                                                              ['Lung-Interstitial-Macrophages']                                                          ['CNhs10861', 'CNhs11899', 'CNhs12003']
+               32                  21  ATAC-seq                                                                    ['Pancreas-Islet-Endothel']                      ['Endothelial General 1', 'Endothelial General 2', 'Endothelial General 3']
+               33                  21  CAGE-seq                                                                    ['Pancreas-Islet-Endothel']                                                                                    ['CNhs10877']
+               34                  22  ATAC-seq                                                                    ['Epidermal-Keratinocytes']                                                             ['Keratinocyte 1', 'Keratinocyte 2']
+               35                  22  CAGE-seq                                                                    ['Epidermal-Keratinocytes']                                                                       ['CNhs10879', 'CNhs11064']
+               36                  23  ATAC-seq                                                                      ['Colon-Left-Epithelial']                               ['Colon Epithelial 1', 'Colon Epithelial 2', 'Colon Epithelial 3']
+               37                  24  ATAC-seq                                                                     ['Breast-Luminal-Epithel']                                               ['Mammary Luminal Epi 1', 'Mammary Luminal Epi 2']
+               38                  24  CAGE-seq                                                                     ['Breast-Luminal-Epithel']                                                                                    ['CNhs11382']
+               39                  25  ATAC-seq                                                                          ['Liver-Macrophages']                                                                           ['Macrophage General']
+               40                  25  CAGE-seq                                                                          ['Liver-Macrophages']                                                          ['CNhs10861', 'CNhs11899', 'CNhs12003']
+               41                  26  CAGE-seq                                                                            ['Blood-Monocytes']                                ['CNhs13224', 'CNhs13541', 'CNhs13216', 'CNhs13207', 'CNhs13208']
+               42                  27  ATAC-seq                                                                            ['Skeletal-Muscle']                                          ['Type I Skeletal Myocyte', 'Type II Skeletal Myocyte']
+               43                  27  CAGE-seq                                                                            ['Skeletal-Muscle']                                                                                    ['CNhs10869']
+               44                  28  ATAC-seq                                                                                   ['Blood-NK']                                                                             ['Natural Killer T']
+               45                  28  CAGE-seq                                                                                   ['Blood-NK']                                                                                    ['CNhs10859']
+               46                  29  ATAC-seq                                                                                     ['Neuron']                                                           ['GABA 1', 'GABA 2', 'Enteric Neuron']
+               47                  29  CAGE-seq                                                                                     ['Neuron']                                                          ['CNhs12338', 'CNhs12726', 'CNhs13815']
+               48                  30  ATAC-seq                                                                           ['Oligodendrocytes']                                                                              ['Oligodendrocyte']
+               49                  31  CAGE-seq                                                                           ['Bone-Osteoblasts']                                                                       ['CNhs11078', 'CNhs11311']
+               50                  32  ATAC-seq                                                                                ['Lung-Pleura']                                                                                  ['Mesothelial']
+               51                  33  ATAC-seq                                                                     ['Prostate-Smooth-Muscle']                                                                                ['Sm Ms General']
+               52                  34  CAGE-seq                                                                                ['Blood-T-CD4']                                                                       ['CNhs10853', 'CNhs11955']
+               53                  35  CAGE-seq                                                                                ['Blood-T-CD8']                                                                       ['CNhs10854', 'CNhs11956']
+               54                  36  ATAC-seq                                                                          ['Blood-T-Naive-CD4']                                                                                      ['Naive T']
+               55                  36  CAGE-seq                                                                          ['Blood-T-Naive-CD4']                                                          ['CNhs13223', 'CNhs13202', 'CNhs13512']
+               56                  37  ATAC-seq                                                                          ['Blood-T-Naive-CD8']                                                                                      ['Naive T']
+               57                  38  CAGE-seq                                                                     ['Kidney-Tubular-Epithel']                                                          ['CNhs11330', 'CNhs12087', 'CNhs12120']
+               58                  39  ATAC-seq                                                                    ['Saphenous-Vein-Endothel']                                                                         ['Endothelial Exocrine']
+               59                  39  CAGE-seq                                                                    ['Saphenous-Vein-Endothel']                                                                                    ['CNhs12497']
+               60                  40  ATAC-seq                                                                   ['Gastric-antrum-Endocrine']                                                                                        ['Chief']
+               61                  41  ATAC-seq                                                                          ['Small-int-Epithel']                                                                      ['Enterocyte', 'SI Goblet']
+               62                  41  CAGE-seq                                                                          ['Small-int-Epithel']                                                                                    ['CNhs10875']
+               63                  42 Fiber-seq ('GM12878_WGS.pg_cpg_tools.model.hg38.hap1.bw', 'GM12878_WGS.pg_cpg_tools.model.hg38.hap2.bw')                                                                   ('hap1.acc.bw', 'hap2.acc.bw')
+               64                  42   RNA-seq ('GM12878_WGS.pg_cpg_tools.model.hg38.hap1.bw', 'GM12878_WGS.pg_cpg_tools.model.hg38.hap2.bw') ('GM12878.kinnex.HP2.no5exon.tss.counts.bed.gz', 'GM12878.kinnex.HP1.no5exon.tss.counts.bed.gz')
+dataset_key  data_type
+atlas        ATAC-seq     35
+             CAGE-seq     28
+longread     Fiber-seq     1
+             RNA-seq       1
+dtype: int64
+memory B ATAC channel: 11
+199 windows predicted, 59 skipped (>50% N in output span), last 93604 bp of chr22 not covered
+peak VRAM allocated 3.57 GB
+target: raw max 115.2, bins soft-clipped (raw > 32): 499, bins == 0: 251280; pred min/mean/max 0.000/0.431/47.777; target mean 0.374
+Pearson r, all bins (n=305664): 0.8695   (vs raw unclipped target: 0.8584)
+  train n= 245570  r=0.8772
+  valid n=  14981  r=0.7416
+  both  n=      0
+  test  n=      0
+  none  n=  45113  r=0.7746
+control, predicted bins shuffled (seed 0): r=-0.0007
+wrote data/processed/methylseqnet/chr22_memoryB.npz; total 76 s

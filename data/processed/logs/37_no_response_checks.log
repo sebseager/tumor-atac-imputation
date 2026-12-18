@@ -1,0 +1,75 @@
+== sex ==
+recorded: 138 female, 194 male, 0 missing | XIST peaks used: 4 (UCEC_103958, CESC_55499, COAD_121773, CESC_55501)
+XIST region score: AUC 0.977 | discordant 23 of 332 (recorded female called male 17, recorded male called female 6) | among the 19 low-fraction: 0 | among the 12 with no response: 0 | other fitted: 22 of 211
+   discordant by cancer type: {'BRCA': 6, 'TGCT': 5, 'KIRP': 2, 'STAD': 2, 'COAD': 2, 'PCPG': 2, 'ACC': 1, 'LUAD': 1, 'LIHC': 1, 'ESCA': 1}
+50 most sex-specific chrX peaks (chosen without the tumor): AUC 0.953 | discordant 38 of 332 (recorded female called male 24, recorded male called female 14) | among the 19 low-fraction: 0 | among the 12 with no response: 0 | other fitted: 30 of 211
+   discordant by cancer type: {'TGCT': 7, 'BRCA': 5, 'STAD': 5, 'KIRP': 3, 'ACC': 3, 'LUAD': 3, 'MESO': 2, 'PCPG': 2, 'KIRC': 1, 'COAD': 1, 'CHOL': 1, 'LIHC': 1, 'ESCA': 1, 'UCEC': 1, 'LUSC': 1, 'THCA': 1}
+discordant on both scores: 17 (TCGA-F9-A7VF-01 KIRP recorded female; TCGA-HF-A5NB-01 STAD recorded female; TCGA-QG-A5YX-01 COAD recorded female; TCGA-2G-AAFO-01 TGCT recorded male; TCGA-4B-A93V-01 LUAD recorded female; TCGA-A2-A0YJ-01 BRCA recorded female; TCGA-BC-A8YO-01 LIHC recorded female; TCGA-XE-AAOD-01 TGCT recorded male; TCGA-A2-A4RX-01 BRCA recorded female; TCGA-M9-A5M8-01 ESCA recorded male; TCGA-A7-A13E-01 BRCA recorded female; TCGA-BR-A4CR-01 STAD recorded female; TCGA-TT-A6YP-01 PCPG recorded female; TCGA-4K-AA1I-01 TGCT recorded male; TCGA-2G-AAH8-01 TGCT recorded male; TCGA-F9-A7Q0-01 KIRP recorded female; TCGA-XE-AAOF-01 TGCT recorded male) | among the 19 low-fraction: 0
+
+strong autosomal non-test peaks 120239 | bins 1212  [20 s]
+
+== match: own copy-number profile against every other tumor's ==
+-- deviation from the cohort mean --
+other fitted tumors (n = 211): own is best 0.986 | median own r 0.641 | best other r median 0.316, 99th percentile 0.561
+19 low-fraction: own is best 1 of 19 | median own r 0.087 | median best other r 0.333 | best other above that 99th percentile: 0 | best other is of the same cancer type: 1
+hubs (best other match of at least 5 tumors): TCGA-EJ-A8FP-01 PRAD x9; TCGA-B5-A11Y-01 UCEC x8; TCGA-IG-A7DP-01 ESCA x5
+-- deviation from the mean of the other tumors of the type --
+other fitted tumors (n = 211): own is best 0.972 | median own r 0.697 | best other r median 0.317, 99th percentile 0.647
+19 low-fraction: own is best 0 of 19 | median own r 0.175 | median best other r 0.578 | best other above that 99th percentile: 1 | best other is of the same cancer type: 3
+hubs (best other match of at least 5 tumors): TCGA-EJ-A8FP-01 PRAD x6; TCGA-86-A4P8-01 LUAD x5; TCGA-NH-A5IV-01 COAD x5; TCGA-B5-A11Y-01 UCEC x5
+r of the deviation with minus the type's mean log ratio: 19 low-fraction median +0.571 | other fitted -0.021
+-- deviation from the copy-neutral tumors of the type --
+other fitted tumors (n = 211): own is best 0.981 | median own r 0.719 | best other r median 0.391, 99th percentile 0.743
+19 low-fraction: own is best 3 of 19 | median own r -0.005 | median best other r 0.128 | best other above that 99th percentile: 0 | best other is of the same cancer type: 0
+hubs (best other match of at least 5 tumors): TCGA-B5-A11Y-01 UCEC x12; TCGA-EJ-A46H-01 PRAD x11
+       sample15 cancer_type  atac_fraction                 low_fraction_subgroup  own_r|copy-neutral  best_other_r|copy-neutral best_other|copy-neutral  rank_own|copy-neutral  own_r|mean  best_other_r|mean  rank_own|mean
+TCGA-AO-A03N-01        BRCA           0.05     like its cancer type, immune-rich               0.148                      0.128         TCGA-EJ-A8FP-01                      0       0.085              0.579            228
+TCGA-BR-A4IY-01        STAD           0.00     like its cancer type, immune-rich               0.040                      0.228         TCGA-F9-A7VF-01                     71       0.228              0.485             87
+TCGA-VQ-A94O-01        STAD           0.09     like its cancer type, immune-rich               0.593                      0.346         TCGA-AY-A54L-01                      0       0.258              0.281             19
+TCGA-LK-A4O6-01        MESO           0.05                unlike its cancer type               0.010                      0.137         TCGA-EJ-A46G-01                    129       0.217              0.320             65
+TCGA-A2-A0YK-01        BRCA           0.00 like its cancer type, not immune-rich              -0.025                      0.057         TCGA-P5-A72W-01                    101       0.454              0.646             72
+TCGA-A2-A0T6-01        BRCA           0.02                unlike its cancer type               0.037                      0.158         TCGA-EJ-A46H-01                     76       0.194              0.352            124
+TCGA-KC-A4BV-01        PRAD           0.00     like its cancer type, immune-rich              -0.040                      0.101         TCGA-IG-A4P3-01                    317      -0.106              0.196            326
+TCGA-LG-A9QC-01        LIHC           0.00     like its cancer type, immune-rich              -0.019                      0.173         TCGA-86-A4P8-01                    118       0.124              0.593            261
+TCGA-YL-A8SB-01        PRAD           0.00 like its cancer type, not immune-rich              -0.051                      0.123         TCGA-F9-A7VF-01                    241       0.080              0.337            129
+TCGA-BH-A0HP-01        BRCA           0.10 like its cancer type, not immune-rich               0.092                      0.246         TCGA-EJ-A46H-01                      5       0.371              0.598             88
+TCGA-93-A4JO-01        LUAD           0.00     like its cancer type, immune-rich               0.014                      0.139         TCGA-QT-A69Q-01                     71       0.334              0.529             50
+TCGA-A6-A56B-01        COAD           0.00 like its cancer type, not immune-rich              -0.003                      0.087         TCGA-S3-AA0Z-01                    108      -0.121              0.609            321
+TCGA-63-A5MR-01        LUSC           0.00                unlike its cancer type              -0.139                      0.082         TCGA-SU-A7E7-01                    317       0.334              0.630            162
+TCGA-AY-A8YK-01        COAD           0.00 like its cancer type, not immune-rich              -0.005                      0.123         TCGA-B5-A11Y-01                    104       0.020              0.606            295
+TCGA-85-A50M-01        LUSC           0.00                unlike its cancer type              -0.111                      0.183         TCGA-86-A4P8-01                    254       0.357              0.612            136
+TCGA-EB-A3XF-01        SKCM           0.03                unlike its cancer type              -0.027                      0.128         TCGA-IG-A625-01                    227       0.175              0.372            247
+TCGA-O2-A52N-01        LUSC           0.00                unlike its cancer type              -0.015                      0.100         TCGA-BJ-A0Z0-01                    167       0.101              0.578            289
+TCGA-A2-A0YG-01        BRCA           0.00 like its cancer type, not immune-rich              -0.036                      0.079         TCGA-P4-A5EB-01                     97      -0.011              0.772            287
+TCGA-A6-A567-01        COAD           0.06     like its cancer type, immune-rich               0.205                      0.152         TCGA-BR-A4J6-01                      0      -0.021              0.496            294
+[25 s]
+
+== arms: the cancer-fraction fit at arm-level events and at the remaining segments ==
+refit against the saved fraction of 33_sample_composition.py: largest absolute difference 0.000
+fitted tumors 230 | with an arm-level fit 221 | with a fit on the other segments 202 | both 193
+tumors with fraction above 0.1 and both fits: within-type r of the two fractions 0.644 (0.531 to 0.754) | median arm-level 0.60, other segments 0.61
+fraction at most 0.1 (19)    arm-level: fit in 17, median 0.02, at most 0.1 in 16, at least 0.3 in 0 | other segments: fit in 18, median 0.00, at most 0.1 in 16, at least 0.3 in 0
+no positive response (12)    arm-level: fit in 10, median 0.00, at most 0.1 in 10, at least 0.3 in 0 | other segments: fit in 12, median 0.00, at most 0.1 in 11, at least 0.3 in 0
+other fitted tumors          arm-level: fit in 204, median 0.60, at most 0.1 in 3, at least 0.3 in 185 | other segments: fit in 184, median 0.61, at most 0.1 in 1, at least 0.3 in 173
+       sample15 cancer_type                 low_fraction_subgroup  atac_fraction  fraction_arm_level  off_modal_arm_level  fraction_other_segments recorded_sex xist_call  sex_discordant_both_scores
+TCGA-AO-A03N-01        BRCA     like its cancer type, immune-rich           0.05                0.05                 0.58                     0.02       female    female                       False
+TCGA-BR-A4IY-01        STAD     like its cancer type, immune-rich           0.00                 NaN                  NaN                     0.00         male      male                       False
+TCGA-VQ-A94O-01        STAD     like its cancer type, immune-rich           0.09                0.06                 0.46                     0.10         male      male                       False
+TCGA-LK-A4O6-01        MESO                unlike its cancer type           0.05                0.04                 0.20                     0.08       female    female                       False
+TCGA-A2-A0YK-01        BRCA like its cancer type, not immune-rich           0.00                0.00                 0.14                     0.02       female    female                       False
+TCGA-A2-A0T6-01        BRCA                unlike its cancer type           0.02                0.06                 0.16                      NaN       female    female                       False
+TCGA-KC-A4BV-01        PRAD     like its cancer type, immune-rich           0.00                0.02                 0.08                     0.00         male      male                       False
+TCGA-LG-A9QC-01        LIHC     like its cancer type, immune-rich           0.00                0.03                 0.22                     0.15         male      male                       False
+TCGA-YL-A8SB-01        PRAD like its cancer type, not immune-rich           0.00                 NaN                  NaN                     0.00         male      male                       False
+TCGA-BH-A0HP-01        BRCA like its cancer type, not immune-rich           0.10                0.15                 0.19                     0.00       female    female                       False
+TCGA-93-A4JO-01        LUAD     like its cancer type, immune-rich           0.00                0.05                 0.30                     0.00         male      male                       False
+TCGA-A6-A56B-01        COAD like its cancer type, not immune-rich           0.00                0.00                 0.18                     0.00         male      male                       False
+TCGA-63-A5MR-01        LUSC                unlike its cancer type           0.00                0.00                 0.35                     0.00       female    female                       False
+TCGA-AY-A8YK-01        COAD like its cancer type, not immune-rich           0.00                0.02                 0.36                     0.00         male      male                       False
+TCGA-85-A50M-01        LUSC                unlike its cancer type           0.00                0.00                 0.50                     0.00         male      male                       False
+TCGA-EB-A3XF-01        SKCM                unlike its cancer type           0.03                0.00                 0.18                     0.22         male      male                       False
+TCGA-O2-A52N-01        LUSC                unlike its cancer type           0.00                0.00                 0.42                     0.03         male      male                       False
+TCGA-A2-A0YG-01        BRCA like its cancer type, not immune-rich           0.00                0.00                 0.52                     0.00       female    female                       False
+TCGA-A6-A567-01        COAD     like its cancer type, immune-rich           0.06                0.06                 0.23                     0.04         male      male                       False
+done  [29 s]
+exit 0

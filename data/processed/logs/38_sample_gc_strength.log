@@ -1,0 +1,169 @@
+train autosomal peaks 470264 | validation autosomal peaks 34332 | island peaks 0.055 | promoter 0.080 | island among promoters 0.349 | r(GC, strength) over peaks 0.577
+cells with peaks: 2016 of 3200  [2 s]
+
+== summaries ==
+gc_slope|all   within-type sd 0.1080 | odd vs even chromosomes r 0.985 (0.979 to 0.989)
+st_slope|all   within-type sd 0.0727 | odd vs even chromosomes r 0.974 (0.966 to 0.980)
+gc_slope with st_slope: -0.755 (-0.798 to -0.691)
+within-type sd of the decile summaries, GC: [0.135 0.098 0.073 0.051 0.032 0.023 0.036 0.065 0.109 0.149] | strength: [0.075 0.061 0.05  0.039 0.03  0.027 0.033 0.049 0.078 0.107]
+
+== size on validation peaks (not used for the fit) ==
+two slopes                 pooled 0.0294 | per tumor median 0.016 (10th -0.001, 90th 0.068) | per peak median 0.0171 (10th -0.011, 90th 0.097)
+additive bins              pooled 0.0367 | per tumor median 0.023 (10th 0.002, 90th 0.078) | per peak median 0.0260 (10th -0.017, 90th 0.116)
+surface, prior count 0     pooled 0.0382 | per tumor median 0.023 (10th 0.002, 90th 0.081) | per peak median 0.0267 (10th -0.019, 90th 0.122)
+surface, prior count 30    pooled 0.0382 | per tumor median 0.023 (10th 0.002, 90th 0.081) | per peak median 0.0267 (10th -0.019, 90th 0.122)
+surface, prior count 100   pooled 0.0382 | per tumor median 0.023 (10th 0.002, 90th 0.081) | per peak median 0.0268 (10th -0.019, 90th 0.121)
+surface, prior count 300   pooled 0.0381 | per tumor median 0.024 (10th 0.003, 90th 0.080) | per peak median 0.0268 (10th -0.018, 90th 0.121)
+surface, prior count 1000  pooled 0.0378 | per tumor median 0.024 (10th 0.003, 90th 0.080) | per peak median 0.0267 (10th -0.018, 90th 0.120)
+form with the highest pooled share: surface, prior count 0
+
+== leading within-type components of accessibility (train peaks, in-sample), adjusted R^2 on ==
+component 1 (in-sample variance share 0.047): two slopes 0.19 | 20 deciles 0.80 | 5 quality scores 0.27
+component 2 (in-sample variance share 0.038): two slopes 0.27 | 20 deciles 0.55 | 5 quality scores 0.25
+component 3 (in-sample variance share 0.031): two slopes 0.43 | 20 deciles 0.75 | 5 quality scores 0.05
+component 4 (in-sample variance share 0.028): two slopes -0.00 | 20 deciles 0.40 | 5 quality scores 0.04
+component 5 (in-sample variance share 0.025): two slopes 0.50 | 20 deciles 0.68 | 5 quality scores 0.02
+component 6 (in-sample variance share 0.022): two slopes 0.05 | 20 deciles 0.37 | 5 quality scores -0.00
+component 7 (in-sample variance share 0.019): two slopes 0.16 | 20 deciles 0.50 | 5 quality scores 0.13
+component 8 (in-sample variance share 0.015): two slopes -0.00 | 20 deciles 0.22 | 5 quality scores 0.02
+
+== loadings: share of a component's peak loadings that is a function of GC and strength ==
+component 1: loading R^2 on GC x strength cells 0.115 | with island and promoter class 0.117
+component 2: loading R^2 on GC x strength cells 0.199 | with island and promoter class 0.210
+component 3: loading R^2 on GC x strength cells 0.356 | with island and promoter class 0.372
+component 4: loading R^2 on GC x strength cells 0.012 | with island and promoter class 0.029
+component 5: loading R^2 on GC x strength cells 0.216 | with island and promoter class 0.227
+component 6: loading R^2 on GC x strength cells 0.032 | with island and promoter class 0.042
+component 7: loading R^2 on GC x strength cells 0.090 | with island and promoter class 0.095
+component 8: loading R^2 on GC x strength cells 0.021 | with island and promoter class 0.024
+gc_slope|all   loadings reproducible between halves of the tumors at r 0.837 | share that is a function of GC and strength 0.790 | with island and promoter class 0.799
+st_slope|all   loadings reproducible between halves of the tumors at r 0.759 | share that is a function of GC and strength 0.708 | with island and promoter class 0.711
+gc_dec10       loadings reproducible between halves of the tumors at r 0.809 | share that is a function of GC and strength 0.759 | with island and promoter class 0.765
+st_dec1        loadings reproducible between halves of the tumors at r 0.600 | share that is a function of GC and strength 0.604 | with island and promoter class 0.627
+st_dec10       loadings reproducible between halves of the tumors at r 0.747 | share that is a function of GC and strength 0.410 | with island and promoter class 0.414
+[7 s]
+
+== technical: quality scores, batch, source site ==
+gc_slope|all   r with tss -0.25 | frip -0.41 | log10_reads +0.06 | dup_frac -0.05 | mito_frac -0.19
+st_slope|all   r with tss +0.31 | frip +0.35 | log10_reads +0.06 | dup_frac +0.04 | mito_frac +0.03
+gc_slope|all   from 5 quality scores, held-out folds: linear r 0.425 (R^2 0.180) | boosting r 0.261 (R^2 -0.051)
+st_slope|all   from 5 quality scores, held-out folds: linear r 0.312 (R^2 0.095) | boosting r 0.277 (R^2 -0.015)
+gc_dec10       from 5 quality scores, held-out folds: linear r 0.464 (R^2 0.215) | boosting r 0.330 (R^2 0.040)
+st_dec1        from 5 quality scores, held-out folds: linear r 0.328 (R^2 0.106) | boosting r 0.297 (R^2 0.021)
+st_dec10       from 5 quality scores, held-out folds: linear r 0.401 (R^2 0.159) | boosting r 0.369 (R^2 0.107)
+batch     gc_slope|all   between-level share 0.804 | null 0.822 (0.768 to 0.869) | p 0.7493
+batch     st_slope|all   between-level share 0.754 | null 0.793 (0.721 to 0.846) | p 0.8771
+batch     tss            between-level share 0.630 | null 0.715 (0.649 to 0.784) | p 0.9960
+batch     frip           between-level share 0.634 | null 0.719 (0.655 to 0.782) | p 0.9940
+batch     log10_reads    between-level share 0.791 | null 0.791 (0.741 to 0.843) | p 0.5005
+batch     dup_frac       between-level share 0.776 | null 0.719 (0.566 to 0.875) | p 0.2847
+batch     mito_frac      between-level share 0.786 | null 0.794 (0.721 to 0.869) | p 0.5664
+tss_site  gc_slope|all   between-level share 0.476 | null 0.438 (0.340 to 0.536) | p 0.2647
+tss_site  st_slope|all   between-level share 0.449 | null 0.427 (0.341 to 0.509) | p 0.3077
+tss_site  tss            between-level share 0.416 | null 0.396 (0.322 to 0.476) | p 0.3067
+tss_site  frip           between-level share 0.408 | null 0.388 (0.315 to 0.465) | p 0.2887
+tss_site  log10_reads    between-level share 0.352 | null 0.389 (0.293 to 0.487) | p 0.7702
+tss_site  dup_frac       between-level share 0.298 | null 0.416 (0.227 to 0.628) | p 0.8402
+tss_site  mito_frac      between-level share 0.371 | null 0.354 (0.239 to 0.503) | p 0.3636
+
+== technical: the two libraries of a tumor ==
+libraries of the cohort tumors: 651 | matched to the quality table: 651
+gc_slope  library 1 vs library 2: r 0.923 (0.888 to 0.949) | library-specific sd 0.0305 against between-tumor within-type sd 0.1042
+st_slope  library 1 vs library 2: r 0.962 (0.943 to 0.976) | library-specific sd 0.0143 against between-tumor within-type sd 0.0710
+gc_dec10  library 1 vs library 2: r 0.887 (0.841 to 0.925) | library-specific sd 0.0515 against between-tumor within-type sd 0.1434
+st_dec1   library 1 vs library 2: r 0.841 (0.785 to 0.884) | library-specific sd 0.0303 against between-tumor within-type sd 0.0684
+two-library tumors 313 (with quality scores for both libraries: 313) | sd of the library difference in quality scores, relative to the within-type sd between tumors: {'tss': 0.34, 'frip': 0.25, 'log10_reads': 1.56, 'dup_frac': 1.34, 'mito_frac': 0.21}
+gc_slope  within tumor R^2 0.274 (0.208 to 0.421) | between tumors R^2 0.203 | within-tumor slopes applied between tumors: share -0.581 (-2.505 to -0.262), r -0.152 (-0.412 to 0.090)
+          slopes within tumor : {'tss': '+0.0333 (+0.0011 to +0.0495)', 'frip': '-0.3079 (-1.0265 to +1.6026)', 'log10_reads': '+0.0524 (+0.0226 to +0.0819)', 'dup_frac': '+0.0903 (-0.0039 to +0.1788)', 'mito_frac': '-0.0444 (-0.5226 to +0.2658)'}
+          slopes between tumors: {'tss': '+0.0076 (+0.0018 to +0.0131)', 'frip': '-0.6979 (-0.9094 to -0.5000)', 'log10_reads': '+0.1044 (-0.0552 to +0.2623)', 'dup_frac': '-0.0111 (-0.1708 to +0.2775)', 'mito_frac': '-0.1360 (-0.2638 to +0.0094)'}
+st_slope  within tumor R^2 0.255 (0.160 to 0.443) | between tumors R^2 0.125 | within-tumor slopes applied between tumors: share -0.219 (-0.793 to -0.130), r -0.197 (-0.383 to -0.005)
+          slopes within tumor : {'tss': '-0.0125 (-0.0211 to +0.0002)', 'frip': '+0.1920 (-0.5335 to +0.5683)', 'log10_reads': '+0.0335 (+0.0191 to +0.0469)', 'dup_frac': '-0.0528 (-0.0927 to -0.0052)', 'mito_frac': '-0.0941 (-0.3153 to +0.2266)'}
+          slopes between tumors: {'tss': '+0.0027 (-0.0014 to +0.0072)', 'frip': '+0.2325 (+0.1021 to +0.3810)', 'log10_reads': '+0.0445 (-0.0543 to +0.1446)', 'dup_frac': '+0.0040 (-0.1644 to +0.1001)', 'mito_frac': '-0.0106 (-0.1049 to +0.0845)'}
+[15 s]
+
+proliferation genes found 12 of 12 | island probes (CpG-dense, mean beta < 0.25) 87817 | CpG-poor probes 130023
+
+== biological: within-type r with traits (array-side unless marked same sample) ==
+array purity                                         gc_slope -0.18 (-0.30 to -0.08) | st_slope -0.05 (-0.17 to +0.10) | matched island vs non-island +0.18 (+0.06 to +0.28) | matched promoter vs non-promoter +0.03 (-0.09 to +0.15) | fine-matched island vs non-island +0.19 (+0.07 to +0.30)
+leukocyte fraction (methylation)                     gc_slope +0.12 (+0.01 to +0.23) | st_slope +0.07 (-0.04 to +0.17) | matched island vs non-island -0.17 (-0.28 to -0.05) | matched promoter vs non-promoter -0.02 (-0.13 to +0.10) | fine-matched island vs non-island -0.16 (-0.28 to -0.04)
+immune score (RNA-seq)                               gc_slope +0.08 (-0.03 to +0.20) | st_slope +0.10 (-0.02 to +0.22) | matched island vs non-island -0.22 (-0.32 to -0.11) | matched promoter vs non-promoter -0.03 (-0.16 to +0.09) | fine-matched island vs non-island -0.20 (-0.31 to -0.09)
+stromal score (RNA-seq)                              gc_slope +0.12 (-0.01 to +0.23) | st_slope +0.08 (-0.02 to +0.19) | matched island vs non-island -0.15 (-0.25 to -0.02) | matched promoter vs non-promoter -0.11 (-0.23 to +0.02) | fine-matched island vs non-island -0.17 (-0.27 to -0.03)
+proliferation (RNA-seq)                              gc_slope -0.01 (-0.13 to +0.11) | st_slope -0.04 (-0.13 to +0.09) | matched island vs non-island +0.04 (-0.10 to +0.15) | matched promoter vs non-promoter +0.05 (-0.07 to +0.18) | fine-matched island vs non-island +0.05 (-0.09 to +0.17)
+CpG-island methylation index                         gc_slope -0.09 (-0.20 to +0.00) | st_slope +0.03 (-0.06 to +0.12) | matched island vs non-island -0.20 (-0.31 to -0.10) | matched promoter vs non-promoter -0.03 (-0.16 to +0.11) | fine-matched island vs non-island -0.21 (-0.32 to -0.10)
+global methylation (CpG-poor probes)                 gc_slope -0.01 (-0.15 to +0.11) | st_slope +0.02 (-0.08 to +0.13) | matched island vs non-island +0.09 (-0.03 to +0.21) | matched promoter vs non-promoter +0.00 (-0.11 to +0.14) | fine-matched island vs non-island +0.06 (-0.07 to +0.19)
+copy-number burden                                   gc_slope -0.08 (-0.22 to +0.05) | st_slope -0.12 (-0.23 to +0.02) | matched island vs non-island +0.20 (+0.08 to +0.30) | matched promoter vs non-promoter +0.12 (+0.02 to +0.23) | fine-matched island vs non-island +0.22 (+0.10 to +0.31)
+ploidy                                               gc_slope +0.03 (-0.04 to +0.12) | st_slope -0.09 (-0.19 to -0.02) | matched island vs non-island +0.00 (-0.12 to +0.09) | matched promoter vs non-promoter +0.01 (-0.12 to +0.12) | fine-matched island vs non-island +0.00 (-0.12 to +0.09)
+genome doublings                                     gc_slope +0.05 (-0.03 to +0.15) | st_slope -0.10 (-0.20 to -0.01) | matched island vs non-island +0.03 (-0.11 to +0.13) | matched promoter vs non-promoter +0.06 (-0.06 to +0.18) | fine-matched island vs non-island +0.03 (-0.10 to +0.14)
+ATAC-seq immune score (same sample)                  gc_slope +0.24 (+0.15 to +0.33) | st_slope +0.13 (+0.02 to +0.26) | matched island vs non-island -0.13 (-0.25 to -0.01) | matched promoter vs non-promoter +0.02 (-0.13 to +0.17) | fine-matched island vs non-island -0.15 (-0.25 to -0.03)
+ATAC-seq stromal score (same sample)                 gc_slope -0.02 (-0.17 to +0.13) | st_slope +0.14 (+0.01 to +0.29) | matched island vs non-island +0.19 (+0.05 to +0.32) | matched promoter vs non-promoter +0.07 (-0.05 to +0.21) | fine-matched island vs non-island +0.18 (+0.03 to +0.31)
+ATAC-seq cancer fraction from dosage (fitted tumors) gc_slope -0.11 (-0.30 to +0.03) | st_slope -0.21 (-0.35 to +0.00) | matched island vs non-island -0.08 (-0.23 to +0.06) | matched promoter vs non-promoter -0.11 (-0.27 to +0.04) | fine-matched island vs non-island -0.05 (-0.21 to +0.09)
+PAM50 in BRCA: {'LumB': 15, 'Basal': 11, 'LumA': 11, 'Her2': 2, 'Normal': 1}
+PAM50, gc_slope|all: between-subtype share 0.264 | null 0.105 (to 0.312) | p 0.0490
+PAM50, st_slope|all: between-subtype share 0.329 | null 0.102 (to 0.256) | p 0.0070
+
+== biological: predicted from the arrays in held-out tumors (within-type r; permutation null within cancer type) ==
+methylome + RNA-seq kernels  gc_slope|all                                         r +0.270 (+0.160 to +0.377) | null -0.182 to +0.174
+methylome + RNA-seq kernels  st_slope|all                                         r +0.171 (+0.002 to +0.319) | null -0.173 to +0.175
+methylome + RNA-seq kernels  matched island vs non-island                         r +0.488 (+0.359 to +0.598) | null -0.173 to +0.167
+methylome + RNA-seq kernels  matched promoter vs non-promoter                     r +0.434 (+0.295 to +0.553) | null -0.151 to +0.145
+methylome + RNA-seq kernels  fine-matched island vs non-island                    r +0.489 (+0.359 to +0.599) | null -0.168 to +0.167
+methylome + RNA-seq kernels  quality score: tss                                   r +0.237 (+0.080 to +0.366) | null -0.194 to +0.183
+methylome + RNA-seq kernels  quality score: frip                                  r +0.330 (+0.188 to +0.468) | null -0.157 to +0.188
+methylome + RNA-seq kernels  quality score: log10_reads                           r -0.130 (-0.229 to -0.015) | null -0.160 to +0.147
+methylome + RNA-seq kernels  quality score: dup_frac                              r +0.062 (-0.080 to +0.197) | null -0.164 to +0.150
+methylome + RNA-seq kernels  quality score: mito_frac                             r +0.199 (+0.019 to +0.389) | null -0.204 to +0.205
+methylome + RNA-seq kernels  ATAC-seq immune score (same sample)                  r +0.515 (+0.409 to +0.611) | null -0.184 to +0.201
+methylome + RNA-seq kernels  ATAC-seq stromal score (same sample)                 r +0.393 (+0.221 to +0.555) | null -0.166 to +0.171
+methylome + RNA-seq kernels  gc_slope|all, quality scores regressed out           r +0.302 (+0.170 to +0.430) | null -0.169 to +0.171
+methylome + RNA-seq kernels  st_slope|all, quality scores regressed out           r +0.331 (+0.187 to +0.454) | null -0.184 to +0.166
+methylome + RNA-seq kernels  within-type component 1 of accessibility             r +0.549 (+0.394 to +0.675) | null -0.195 to +0.190
+methylome + RNA-seq kernels  within-type component 2 of accessibility             r +0.680 (+0.555 to +0.766) | null -0.220 to +0.204
+methylome + RNA-seq kernels  within-type component 3 of accessibility             r +0.408 (+0.195 to +0.574) | null -0.190 to +0.184
+methylome + RNA-seq kernels  within-type component 4 of accessibility             r +0.597 (+0.453 to +0.708) | null -0.206 to +0.169
+methylome + RNA-seq kernels  within-type component 5 of accessibility             r +0.642 (+0.513 to +0.742) | null -0.240 to +0.201
+   decile summaries, GC 1-10: [0.34 0.35 0.37 0.39 0.43 0.48 0.37 0.33 0.32 0.36] | strength 1-10: [0.34 0.33 0.35 0.4  0.45 0.45 0.33 0.29 0.34 0.42]
+   array prediction of gc_slope|all against its quality-score part: r +0.009 (-0.082 to +0.147)
+   array prediction of st_slope|all against its quality-score part: r -0.319 (-0.395 to -0.206)
+cancer type and purity only  gc_slope|all                                         r +0.176 (+0.051 to +0.291) | null -0.171 to +0.124
+cancer type and purity only  st_slope|all                                         r -0.020 (-0.161 to +0.120) | null -0.159 to +0.124
+[37 s]
+
+== matched sets: does a contrast remain at matched GC and strength? ==
+island vs non-island       cells 72, peaks 24818 vs 90529 | sd matched 0.1606, unmatched 0.1398 (variance ratio 1.320) | odd vs even r 0.975 | r with gc_slope -0.35 (-0.47 to -0.23); r with st_slope +0.15 (+0.02 to +0.29); r with unmatched island vs non-island +0.40 (+0.29 to +0.51);
+                           R^2 on the two slopes 0.154 (0.076 to 0.250) | r with TSS enrichment +0.43, FRiP +0.37, CpG-island methylation index -0.20
+promoter vs non-promoter   cells 286, peaks 35608 vs 352983 | sd matched 0.0475, unmatched 0.0778 (variance ratio 0.372) | odd vs even r 0.940 | r with gc_slope -0.12 (-0.25 to -0.00); r with st_slope +0.02 (-0.08 to +0.15); r with unmatched promoter vs non-promoter +0.42 (+0.32 to +0.52);
+                           R^2 on the two slopes 0.024 (0.003 to 0.083) | r with TSS enrichment +0.18, FRiP +0.20, CpG-island methylation index -0.03
+fine-matched island vs non-island: 109 cells, 21384 island and 113116 non-island peaks; mean GC difference within cells +0.0005, mean strength difference +0.112 log2 units | sd 0.1517 | odd vs even r 0.975
+   r with gc_slope                                       -0.385 (-0.500 to -0.263)
+   r with st_slope                                       +0.176 (+0.045 to +0.313)
+   r with matched island vs non-island (quantile cells)  +0.990 (+0.988 to +0.993)
+   r with TSS enrichment                                 +0.389 (+0.274 to +0.492)
+   r with FRiP                                           +0.364 (+0.242 to +0.472)
+   r with CpG-island methylation index                   -0.206 (-0.316 to -0.103)
+   r with ATAC-seq immune score                          -0.146 (-0.255 to -0.025)
+   r with array purity                                   +0.187 (+0.070 to +0.295)
+quality scores against composition (within-type r):
+   tss: ATAC-seq immune score -0.03 (-0.16 to +0.08) | ATAC-seq stromal score -0.10 (-0.20 to +0.00) | leukocyte fraction (methylation) -0.16 (-0.26 to -0.05) | array purity +0.10 (+0.00 to +0.21) | cancer fraction from dosage -0.22 (-0.36 to -0.08) | CpG-island methylation index -0.05 (-0.15 to +0.03)
+   frip: ATAC-seq immune score -0.31 (-0.40 to -0.20) | ATAC-seq stromal score -0.27 (-0.37 to -0.15) | leukocyte fraction (methylation) -0.28 (-0.38 to -0.15) | array purity +0.23 (+0.14 to +0.34) | cancer fraction from dosage -0.02 (-0.16 to +0.14) | CpG-island methylation index -0.06 (-0.16 to +0.06)
+slopes fit on one class of peaks (a technical effect should give the same slope in every class):
+   gc_slope non-island distal  vs island   : r 0.551 (0.447 to 0.647) | split-half reliabilities 0.985, 0.980 | sd 0.1176, 0.0853 | regression slope 0.40
+   gc_slope non-island distal  vs promoter : r 0.859 (0.817 to 0.893) | split-half reliabilities 0.985, 0.977 | sd 0.1176, 0.0896 | regression slope 0.65
+   gc_slope non-promoter       vs promoter : r 0.887 (0.853 to 0.915) | split-half reliabilities nan, 0.977 | sd 0.1118, 0.0896 | regression slope 0.71
+   gc_slope peaks per class: {'non-island distal': 420203, 'island': 25709, 'promoter': 37431, 'non-promoter': 432833}
+   st_slope non-island distal  vs island   : r 0.556 (0.437 to 0.642) | split-half reliabilities 0.976, 0.964 | sd 0.0886, 0.0593 | regression slope 0.37
+   st_slope non-island distal  vs promoter : r 0.715 (0.633 to 0.776) | split-half reliabilities 0.976, 0.948 | sd 0.0886, 0.0529 | regression slope 0.43
+   st_slope non-promoter       vs promoter : r 0.771 (0.700 to 0.822) | split-half reliabilities nan, 0.948 | sd 0.0836, 0.0529 | regression slope 0.49
+   st_slope peaks per class: {'non-island distal': 420203, 'island': 25709, 'promoter': 37431, 'non-promoter': 432833}
+
+== dosage: does the strength slope predict the dosage response? ==
+cancer fraction from dosage ~ array purity + strength slope + GC slope (n = 229): array purity +0.24 (+0.14 to +0.34) | st_slope -0.54 (-0.68 to -0.35) | gc_slope -0.48 (-0.65 to -0.28) | R^2 +0.25 (+0.17 to +0.34)
+the same + ATAC-seq immune and stromal scores (n = 229): array purity +0.18 (+0.05 to +0.29) | st_slope -0.32 (-0.53 to -0.10) | gc_slope -0.27 (-0.52 to -0.04) | ATAC immune -0.23 (-0.40 to -0.06) | ATAC stromal -0.14 (-0.27 to +0.01) | R^2 +0.30 (+0.22 to +0.41)
+the same + TSS enrichment and FRiP (n = 229): array purity +0.25 (+0.15 to +0.35) | st_slope -0.46 (-0.62 to -0.27) | gc_slope -0.45 (-0.65 to -0.26) | tss -0.43 (-0.64 to -0.24) | frip +0.21 (-0.02 to +0.47) | R^2 +0.33 (+0.26 to +0.42)
+fraction / array purity ~ strength slope + GC slope (n = 229): st_slope -0.31 (-0.49 to -0.10) | gc_slope -0.22 (-0.42 to -0.03) | R^2 +0.04 (+0.01 to +0.11)
+breakpoint response ~ cancer fraction from dosage + strength slope + GC slope (n = 174): cancer fraction +0.67 (+0.56 to +0.76) | st_slope +0.10 (-0.13 to +0.30) | gc_slope +0.05 (-0.14 to +0.23) | R^2 +0.42 (+0.32 to +0.52)
+breakpoint response ~ array purity + strength slope + GC slope (n = 206): array purity -0.25 (-0.37 to -0.12) | st_slope -0.41 (-0.60 to -0.19) | gc_slope -0.36 (-0.55 to -0.15) | R^2 +0.09 (+0.04 to +0.19)
+fraction / purity on the natural strength slope: -0.93 (-1.90 to +0.10); compression predicts about 0.95; within-type sd of the natural slope 0.0725
+no positive response (12): gc_slope +0.50 (p 0.0670) | st_slope +0.14 (p 0.6177) | tss -0.01 (p 0.9845) | frip -0.39 (p 0.1599) | log10_reads -0.36 (p 0.1689) | dup_frac +0.27 (p 0.1434) | mito_frac -0.36 (p 0.1074)
+fraction at most 0.1 (19): gc_slope +0.31 (p 0.1619) | st_slope +0.35 (p 0.1394) | tss -0.04 (p 0.8881) | frip -0.40 (p 0.1039) | log10_reads -0.03 (p 0.8916) | dup_frac +0.64 (p 0.0040) | mito_frac -0.46 (p 0.0460)
+done  [42 s]
+exit 0

@@ -1,0 +1,72 @@
+kind	measurement	group_or_note	value	n
+subgroup of the low-fraction samples	tumors	like its cancer type, immune-rich	7.0000	7
+subgroup median	breakpoint_response	like its cancer type, immune-rich	0.2366	5
+subgroup median	amplification_response	like its cancer type, immune-rich	0.2144	3
+subgroup median	type_identity	like its cancer type, immune-rich	1.0164	7
+subgroup median	atac_immune	like its cancer type, immune-rich	0.8761	7
+subgroup median	purity_array	like its cancer type, immune-rich	0.6300	7
+subgroup of the low-fraction samples	tumors	like its cancer type, not immune-rich	6.0000	6
+subgroup median	breakpoint_response	like its cancer type, not immune-rich	0.1139	6
+subgroup median	amplification_response	like its cancer type, not immune-rich	-0.0156	2
+subgroup median	type_identity	like its cancer type, not immune-rich	0.9882	6
+subgroup median	atac_immune	like its cancer type, not immune-rich	-0.1485	6
+subgroup median	purity_array	like its cancer type, not immune-rich	0.5350	6
+subgroup of the low-fraction samples	tumors	unlike its cancer type	6.0000	6
+subgroup median	breakpoint_response	unlike its cancer type	-0.1863	5
+subgroup median	amplification_response	unlike its cancer type	0.0215	2
+subgroup median	type_identity	unlike its cancer type	0.0414	6
+subgroup median	atac_immune	unlike its cancer type	0.6785	6
+subgroup median	purity_array	unlike its cancer type	0.3900	6
+group median	breakpoint_response	fraction at most 0.1	0.0630	16
+group median	breakpoint_response	other, ratio below 0.6	0.5759	13
+group median	breakpoint_response	ratio 0.6 to 1.2	0.8115	103
+group median	breakpoint_response	ratio above 1.2	1.1645	42
+group median	amplification_response	fraction at most 0.1	0.0232	7
+group median	amplification_response	other, ratio below 0.6	1.0160	7
+group median	amplification_response	ratio 0.6 to 1.2	1.0199	64
+group median	amplification_response	ratio above 1.2	1.3834	23
+group median	type_identity	fraction at most 0.1	0.9027	19
+group median	type_identity	other, ratio below 0.6	1.0253	21
+group median	type_identity	ratio 0.6 to 1.2	1.0272	132
+group median	type_identity	ratio above 1.2	1.0233	58
+group median	atac_immune	fraction at most 0.1	0.4349	19
+group median	atac_immune	other, ratio below 0.6	0.2212	21
+group median	atac_immune	ratio 0.6 to 1.2	-0.1957	132
+group median	atac_immune	ratio above 1.2	0.2416	58
+group median	atac_stromal	fraction at most 0.1	0.0193	19
+group median	atac_stromal	other, ratio below 0.6	0.1095	21
+group median	atac_stromal	ratio 0.6 to 1.2	-0.0632	132
+group median	atac_stromal	ratio above 1.2	-0.0419	58
+group median	leukocyte_fraction_methylation	fraction at most 0.1	0.1431	19
+group median	leukocyte_fraction_methylation	other, ratio below 0.6	0.1090	21
+group median	leukocyte_fraction_methylation	ratio 0.6 to 1.2	0.1240	132
+group median	leukocyte_fraction_methylation	ratio above 1.2	0.3056	58
+group median	rna_immune	fraction at most 0.1	-0.0184	19
+group median	rna_immune	other, ratio below 0.6	-0.3074	20
+group median	rna_immune	ratio 0.6 to 1.2	-0.2343	124
+group median	rna_immune	ratio above 1.2	0.5014	57
+group median	purity_array	fraction at most 0.1	0.5500	19
+group median	purity_array	other, ratio below 0.6	0.7400	21
+group median	purity_array	ratio 0.6 to 1.2	0.7300	132
+group median	purity_array	ratio above 1.2	0.4500	58
+group median	tss_enrichment	fraction at most 0.1	8.2361	19
+group median	tss_enrichment	other, ratio below 0.6	10.5949	21
+group median	tss_enrichment	ratio 0.6 to 1.2	8.9501	132
+group median	tss_enrichment	ratio above 1.2	7.6734	58
+group median	frip	fraction at most 0.1	0.2682	19
+group median	frip	other, ratio below 0.6	0.3795	21
+group median	frip	ratio 0.6 to 1.2	0.3623	132
+group median	frip	ratio above 1.2	0.3040	58
+group median	log10_reads	fraction at most 0.1	7.7473	19
+group median	log10_reads	other, ratio below 0.6	7.7948	21
+group median	log10_reads	ratio 0.6 to 1.2	7.7594	132
+group median	log10_reads	ratio above 1.2	7.7369	58
+within-type r with atac_fraction	breakpoint_response	+0.546 to +0.723	0.6425	168
+within-type r with atac_fraction, measurement clipped to -1..3	breakpoint_response	+0.546 to +0.723	0.6425	168
+within-type r with atac_fraction	amplification_response	+0.482 to +0.760	0.6275	96
+within-type r with atac_fraction, measurement clipped to -1..3	amplification_response	+0.482 to +0.760	0.6275	96
+within-type r with atac_fraction	type_identity	-0.029 to +0.271	0.1276	229
+within-type r with atac_fraction, measurement clipped to -1..3	type_identity	-0.029 to +0.271	0.1276	229
+concentration, permutation p	cancer_type	9 categories hold the 19 samples	0.3045	20
+concentration, permutation p (within cancer type)	tissue_source_site	16 categories hold the 19 samples	0.6867	109
+concentration, permutation p (within cancer type)	atac_batch	14 categories hold the 19 samples	0.4151	42

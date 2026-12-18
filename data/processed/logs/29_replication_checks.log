@@ -1,0 +1,22 @@
+A. 20000 random autosomal peaks of the Enformer-train regions; 2674 on chr3, chr11, chr19  [208 s]
+A | copy number alone                                            r 0.2310 (0.2129 to 0.2527) | test chromosomes 0.2188, others 0.2327 | by chromosome 0.168 to 0.328
+A | probes + 20 methylation components                           r 0.1896 (0.1650 to 0.2107) | test chromosomes 0.1903, others 0.1896 | by chromosome 0.166 to 0.241
+A | probes + 20 methylation components + copy number             r 0.3062 (0.2781 to 0.3315) | test chromosomes 0.2949, others 0.3077 | by chromosome 0.249 to 0.381
+A | probes                                                       r 0.0691 (0.0591 to 0.0862) | test chromosomes 0.0735, others 0.0683 | by chromosome 0.029 to 0.125
+A | methylation kernel                                           r 0.2706 (0.2450 to 0.2942) | test chromosomes 0.2664, others 0.2711 | by chromosome 0.246 to 0.304
+A | methylation + RNA-seq kernels                                r 0.2898 (0.2623 to 0.3145) | test chromosomes 0.2850, others 0.2904 | by chromosome 0.275 to 0.325
+A | own accessibility, other chromosomes                         r 0.5406 (0.5250 to 0.5531) | test chromosomes 0.5493, others 0.5392 | by chromosome 0.500 to 0.618
+A | own accessibility + own peaks within 10 kb                   r 0.6899 (0.6771 to 0.7011) | test chromosomes 0.6928, others 0.6895 | by chromosome 0.642 to 0.773
+A | probes + copy number                                         r 0.2463 (0.2301 to 0.2679) | test chromosomes 0.2405, others 0.2472 | by chromosome 0.177 to 0.337
+A | methylation kernel + copy number                             r 0.3480 (0.3200 to 0.3732) | test chromosomes 0.3376, others 0.3497 | by chromosome 0.297 to 0.413
+A | methylation + RNA-seq kernels + copy number                  r 0.3654 (0.3350 to 0.3909) | test chromosomes 0.3572, others 0.3664 | by chromosome 0.317 to 0.422
+A | methylation + RNA-seq kernels + copy number + nearest gene   r 0.3793 (0.3494 to 0.4063) | test chromosomes 0.3693, others 0.3817 | by chromosome 0.329 to 0.433
+A | own accessibility, other chromosomes + copy number           r 0.5733 (0.5605 to 0.5842) | test chromosomes 0.5803, others 0.5721 | by chromosome 0.544 to 0.653
+B | validation | own accessibility 0.5524 (MSE 0.25329) | + array kernels: lowest MSE 0.25327 at (w_meth, w_rna) = (10, 10), r 0.5525  [283 s]
+B | validation | own accessibility + copy number: 0.5786 (MSE 0.25243) | + nearest gene: lowest MSE 0.24748 at weight 0.3, r 0.5871  [301 s]
+B | validation | own accessibility + own peaks within 10 kb + copy number: 0.6949 (MSE 0.19449) | + nearest gene: lowest MSE 0.19414 at weight 0.1, r 0.6955  [325 s]
+B | test | own accessibility: 0.5435 | own accessibility + array kernels (w_meth 10, w_rna 10): 0.5436 | difference +0.0001 (-0.0000 to +0.0004)
+B | test | own accessibility + copy number: 0.5830 | own accessibility + copy number + nearest gene (weight 0.3): 0.5946 | difference +0.0116 (+0.0091 to +0.0139)
+B | test | own accessibility + own peaks within 10 kb + copy number: 0.7014 | own accessibility + own peaks within 10 kb + copy number + nearest gene (weight 0.1): 0.7021 | difference +0.0006 (+0.0003 to +0.0010)
+done  [431 s]
+exit 0

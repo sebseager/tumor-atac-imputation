@@ -1,0 +1,26 @@
+{'variant': 'full', 'split': 'type_fold', 'fold': 3, 'inner': False, 'epochs': 1, 'lr': 0.0003, 'batch': 128, 'n_pc': 20, 'seed': 0}
+peaks train/valid/test 470264/34332/40426 | tumors train/valid/test 269/0/63
+parameters: 2008705 | steps: 3673
+  step 200/3673 train mse 0.8059  [30 s]
+  step 400/3673 train mse 0.7041  [43 s]
+  step 600/3673 train mse 0.6494  [55 s]
+  step 800/3673 train mse 0.6158  [67 s]
+  step 1000/3673 train mse 0.5922  [79 s]
+  step 1200/3673 train mse 0.5749  [90 s]
+  step 1400/3673 train mse 0.5610  [103 s]
+  step 1600/3673 train mse 0.5499  [114 s]
+  step 1800/3673 train mse 0.5407  [127 s]
+  step 2000/3673 train mse 0.5328  [139 s]
+  step 2200/3673 train mse 0.5257  [151 s]
+  step 2400/3673 train mse 0.5196  [163 s]
+  step 2600/3673 train mse 0.5144  [174 s]
+  step 2800/3673 train mse 0.5097  [187 s]
+  step 3000/3673 train mse 0.5055  [198 s]
+  step 3200/3673 train mse 0.5015  [211 s]
+  step 3400/3673 train mse 0.4982  [224 s]
+  step 3600/3673 train mse 0.4952  [235 s]
+epoch 1: train mse 0.4941  [239 s]
+  validation peaks x training tumors (first 60): mse 0.6115 across_peak_r 0.798 across_peak_meansub_r 0.544 across_tumor_r 0.499 within_type_r 0.349
+wrote data/processed/models/type_fold/full.f3.pt
+wrote data/processed/preds/type_fold/full.f3.npy
+total runtime 243 s | peak VRAM 2.9 GB

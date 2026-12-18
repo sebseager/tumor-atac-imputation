@@ -1,0 +1,12 @@
+variant	tumors_fitted	median_fraction	n_fraction_0	n_fraction_at_most_0.1	n_ratio_below_0.6	n_ratio_0.8_to_1.2	n_ratio_above_1.2	reliability_odd_even	reliability_odd_even_without_fraction_0	r_with_array_purity	r_with_main_estimate
+copy-neutral reference (main)	230	0.6000	12	19	40	88	58	0.8338	0.7782	0.3622	1.0000
+copy-neutral reference, log ratio below 0.05	224	0.6000	12	19	36	87	63	0.7965	0.7299	0.3802	0.9929
+copy-neutral reference, log ratio below 0.2	234	0.5600	12	20	45	86	50	0.8240	0.7688	0.3541	0.9959
+copy-neutral reference, at least 3 neutral tumors	217	0.5900	12	17	38	82	55	0.8296	0.7720	0.3808	0.9974
+mean of the other tumors, add-back 0	234	0.4300	24	31	95	65	24	0.7726	0.6487	0.3996	0.9574
+mean of the other tumors, add-back 0.8	234	0.5800	11	19	42	94	54	0.8447	0.8023	0.3826	0.9946
+mean of the other tumors, add-back 1	234	0.6200	7	18	32	96	64	0.8399	0.8168	0.3747	0.9922
+expected slope >= 0.6	232	0.5200	10	21	55	81	44	0.8337	0.7909	0.3345	0.9567
+expected slope >= 0.9	231	0.6300	13	20	37	97	66	0.8304	0.7733	0.4104	0.9711
+peaks rising with array purity (top third)	230	0.6200	10	17	36	74	73	0.7400	0.6817	0.2993	0.9650
+peaks falling with array purity (bottom third)	233	0.5100	9	21	61	74	37	0.7494	0.7153	0.3354	0.9565

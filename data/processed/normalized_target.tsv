@@ -1,0 +1,119 @@
+section	peaks	model	target	value	ci_lo	ci_hi	note
+rescored	test	M1pc	raw truth	0.1896	0.1651	0.2117	
+rescored	test	M1pc	normalized truth	0.1786	0.1550	0.1995	
+rescored	test	M1pc	normalized truth, minus the raw score	-0.0111	-0.0165	-0.0060	
+rescored	test	Km	raw truth	0.2728	0.2446	0.2970	
+rescored	test	Km	normalized truth	0.2655	0.2374	0.2888	
+rescored	test	Km	normalized truth, minus the raw score	-0.0072	-0.0110	-0.0030	
+rescored	test	Kmr	raw truth	0.2980	0.2694	0.3209	
+rescored	test	Kmr	normalized truth	0.2912	0.2631	0.3134	
+rescored	test	Kmr	normalized truth, minus the raw score	-0.0068	-0.0114	-0.0035	
+rescored	test	M1pccn	raw truth	0.3183	0.2896	0.3461	
+rescored	test	M1pccn	normalized truth	0.3177	0.2878	0.3455	
+rescored	test	M1pccn	normalized truth, minus the raw score	-0.0005	-0.0048	0.0030	
+rescored	test	Kmrcn	raw truth	0.3746	0.3433	0.4020	
+rescored	test	Kmrcn	normalized truth	0.3727	0.3410	0.4001	
+rescored	test	Kmrcn	normalized truth, minus the raw score	-0.0019	-0.0054	0.0021	
+rescored	test	M1acc	raw truth	0.3704	0.3516	0.3890	
+rescored	test	M1acc	normalized truth	0.3269	0.3059	0.3421	
+rescored	test	M1acc	normalized truth, minus the raw score	-0.0435	-0.0546	-0.0370	
+rescored	test	M1acc	normalized truth, prediction also normalized	0.3333	0.3128	0.3490	
+rescored	test	M1acc	normalized truth, prediction also normalized, minus the raw score	-0.0371	-0.0475	-0.0310	
+rescored	test	Otw	raw truth	0.5435	0.5275	0.5586	
+rescored	test	Otw	normalized truth	0.4866	0.4696	0.5019	
+rescored	test	Otw	normalized truth, minus the raw score	-0.0570	-0.0650	-0.0504	
+rescored	test	Otw	normalized truth, prediction also normalized	0.5127	0.4965	0.5288	
+rescored	test	Otw	normalized truth, prediction also normalized, minus the raw score	-0.0308	-0.0360	-0.0255	
+rescored	test	Otwcn	raw truth	0.5830	0.5691	0.5946	
+rescored	test	Otwcn	normalized truth	0.5293	0.5138	0.5425	
+rescored	test	Otwcn	normalized truth, minus the raw score	-0.0537	-0.0621	-0.0468	
+rescored	test	Otwcn	normalized truth, prediction also normalized	0.5557	0.5416	0.5680	
+rescored	test	Otwcn	normalized truth, prediction also normalized, minus the raw score	-0.0274	-0.0323	-0.0225	
+rescored	test	Oreg10kb	raw truth	0.7019	0.6907	0.7126	
+rescored	test	Oreg10kb	normalized truth	0.6612	0.6485	0.6722	
+rescored	test	Oreg10kb	normalized truth, minus the raw score	-0.0407	-0.0471	-0.0352	
+rescored	test	Oreg10kb	normalized truth, prediction also normalized	0.6859	0.6742	0.6968	
+rescored	test	Oreg10kb	normalized truth, prediction also normalized, minus the raw score	-0.0161	-0.0196	-0.0130	
+rescored	test	Oreg10kbcn	raw truth	0.7014	0.6900	0.7121	
+rescored	test	Oreg10kbcn	normalized truth	0.6607	0.6477	0.6727	
+rescored	test	Oreg10kbcn	normalized truth, minus the raw score	-0.0407	-0.0471	-0.0349	
+rescored	test	Oreg10kbcn	normalized truth, prediction also normalized	0.6855	0.6729	0.6964	
+rescored	test	Oreg10kbcn	normalized truth, prediction also normalized, minus the raw score	-0.0160	-0.0199	-0.0130	
+retrained	validation	Kmr	fit raw, scored raw	0.2998	NaN	NaN	weights of 20_kernel_ridge.py; MSE 0.35003
+retrained	validation	Kmr	fit raw, scored normalized	0.2937	NaN	NaN	weights of 20_kernel_ridge.py; MSE 0.33787
+retrained	validation	Kmr	fit normalized, scored normalized	0.3033	NaN	NaN	weights of 20_kernel_ridge.py; MSE 0.33605
+retrained	validation	Kmr	fit normalized: weights with the lowest error on the normalized target	0.3361	NaN	NaN	w_meth 0.3, w_rna 1; error at the weights of 20_kernel_ridge.py: 0.33605
+retrained	validation	Kmrcn	fit raw, scored raw	0.3626	NaN	NaN	weights of 20_kernel_ridge.py; MSE 0.33762
+retrained	validation	Kmrcn	fit raw, scored normalized	0.3618	NaN	NaN	weights of 20_kernel_ridge.py; MSE 0.32541
+retrained	validation	Kmrcn	fit normalized, scored normalized	0.3686	NaN	NaN	weights of 20_kernel_ridge.py; MSE 0.32354
+retrained	validation	Kmrcn	fit normalized: weights with the lowest error on the normalized target	0.3235	NaN	NaN	w_meth 0.3, w_rna 1; error at the weights of 20_kernel_ridge.py: 0.32354
+retrained	validation	tumor-wide bound, no copy number	input and target raw	0.5524	NaN	NaN	weight 3000; MSE 0.25329
+retrained	validation	tumor-wide bound, no copy number	input and target norm	0.5257	NaN	NaN	weight 3000; MSE 0.25294
+retrained	validation	tumor-wide bound, with copy number	input and target raw	0.5786	NaN	NaN	weight 30; MSE 0.25243
+retrained	validation	tumor-wide bound, with copy number	input and target norm	0.5600	NaN	NaN	weight 10; MSE 0.25105
+retrained	validation	regional bound, within 10 kb, no copy number	input and target raw	0.6953	NaN	NaN	theta 300; MSE 0.18799
+retrained	validation	regional bound, within 10 kb, no copy number	input and target norm	0.6807	NaN	NaN	theta 300; MSE 0.18792
+retrained	test	Kmr	fit normalized, scored normalized	0.3015	0.2737	0.3242	
+retrained	test	Kmr	fit normalized, scored normalized, minus the raw score	0.0035	-0.0016	0.0079	
+retrained	test	Otw	fit normalized, scored normalized	0.5125	0.4961	0.5284	weight 3000
+retrained	test	Otw	fit normalized, scored normalized, minus the raw score	-0.0310	-0.0355	-0.0259	weight 3000
+retrained	test	Oreg10kb	fit normalized, scored normalized	0.6862	0.6742	0.6968	
+retrained	test	Oreg10kb	fit normalized, scored normalized, minus the raw score	-0.0157	-0.0192	-0.0130	
+retrained	test	Kmrcn	fit normalized, scored normalized	0.3803	0.3487	0.4073	
+retrained	test	Kmrcn	fit normalized, scored normalized, minus the raw score	0.0056	0.0020	0.0102	
+retrained	test	Otwcn	fit normalized, scored normalized	0.5688	0.5545	0.5811	weight 10
+retrained	test	Otwcn	fit normalized, scored normalized, minus the raw score	-0.0142	-0.0194	-0.0083	weight 10
+retrained	test	Otwcn, weight 30 (superseded)	fit normalized, scored normalized	0.5591	0.5451	0.5715	superseded: first test score of this model, with weight 30 at the lower edge of the first weight grid; the grid was widened and the pick became 10
+retrained	test	Otwcn, weight 30 (superseded)	fit normalized, scored normalized, minus the raw score	-0.0239	-0.0281	-0.0195	superseded: first test score of this model, with weight 30 at the lower edge of the first weight grid; the grid was widened and the pick became 10
+ceiling	test	replicate ceiling, sqrt(2 r12 / (1 + r12))	raw	0.8760	0.8656	0.8880	r12 0.6225 (0.5991 to 0.6508); 313 tumors
+ceiling	test	replicate ceiling, sqrt(2 r12 / (1 + r12))	each library normalized by its own function	0.8719	0.8611	0.8839	r12 0.6131 (0.5891 to 0.6412); 313 tumors
+ceiling	test	replicate ceiling, sqrt(2 r12 / (1 + r12))	each library normalized by the function of the merged tumor	0.8708	0.8598	0.8830	r12 0.6107 (0.5864 to 0.6389); 313 tumors
+covariates	validation	arrays (Kmr)	raw	0.2998	NaN	NaN	MSE 0.35003
+covariates	validation	arrays + 20 GC and strength decile summaries	raw	0.4030	NaN	NaN	weight 0.3; MSE 0.32490
+covariates	validation	arrays + 2 slopes (GC, strength)	raw	0.3555	NaN	NaN	weight 0.1; MSE 0.33666
+covariates	validation	arrays + 20 landmark peaks of the tumor (other chromosomes)	raw	0.3374	NaN	NaN	weight 0.01; MSE 0.34052
+covariates	validation	arrays + 23 summaries by the cancer type that called the peak	raw	0.4137	NaN	NaN	weight 0.01; MSE 0.31678
+covariates	validation	arrays + 20 summaries over random peak sets	raw	0.3544	NaN	NaN	weight 0.03; MSE 0.33761
+covariates	validation	arrays + 23 summaries by calling cancer type, from the normalized matrix	raw	0.3932	NaN	NaN	weight 0.01; MSE 0.32329
+covariates	test	arrays + 20 GC and strength decile summaries	raw truth	0.4092	0.3918	0.4273	weight 0.3
+covariates	test	arrays + 20 GC and strength decile summaries	raw truth, minus the raw score	0.1112	0.0977	0.1293	weight 0.3
+covariates	test	arrays + 2 slopes (GC, strength)	raw truth	0.3601	0.3354	0.3810	weight 0.1
+covariates	test	arrays + 2 slopes (GC, strength)	raw truth, minus the raw score	0.0621	0.0529	0.0732	weight 0.1
+covariates	test	arrays + 20 landmark peaks of the tumor (other chromosomes)	raw truth	0.3392	0.3183	0.3579	weight 0.01
+covariates	test	arrays + 20 landmark peaks of the tumor (other chromosomes)	raw truth, minus the raw score	0.0412	0.0297	0.0538	weight 0.01
+covariates	test	arrays + 23 summaries by the cancer type that called the peak	raw truth	0.4114	0.3912	0.4300	weight 0.01
+covariates	test	arrays + 23 summaries by the cancer type that called the peak	raw truth, minus the raw score	0.1134	0.0987	0.1305	weight 0.01
+covariates	test	arrays + 20 summaries over random peak sets	raw truth	0.3558	0.3333	0.3761	weight 0.03
+covariates	test	arrays + 20 summaries over random peak sets	raw truth, minus the raw score	0.0578	0.0450	0.0725	weight 0.03
+covariates	test	arrays + 23 summaries by calling cancer type, from the normalized matrix	raw truth	0.3861	0.3657	0.4036	weight 0.01
+covariates	test	arrays + 23 summaries by calling cancer type, from the normalized matrix	raw truth, minus the raw score	0.0882	0.0741	0.1037	weight 0.01
+covariates	test	block size: columns	20 GC and strength decile summaries	20.0000	NaN	NaN	
+covariates	test	block size: share of the within-type variance of accessibility on test peaks held by a regression on the block	20 GC and strength decile summaries	0.2443	NaN	NaN	in-sample regression over the scored tumors; the same with the block's tumors shuffled within their group: 0.0968
+covariates	test	Kmr, block regressed out of prediction and truth	20 GC and strength decile summaries	0.2291	NaN	NaN	
+covariates	test	Otw (bound), block regressed out of prediction and truth	20 GC and strength decile summaries	0.4012	NaN	NaN	
+covariates	test	bound minus arrays, block regressed out of prediction and truth	20 GC and strength decile summaries	0.1721	NaN	NaN	
+covariates	test	block size: columns	2 slopes (GC, strength)	2.0000	NaN	NaN	
+covariates	test	block size: share of the within-type variance of accessibility on test peaks held by a regression on the block	2 slopes (GC, strength)	0.0598	NaN	NaN	in-sample regression over the scored tumors; the same with the block's tumors shuffled within their group: 0.0093
+covariates	test	Kmr, block regressed out of prediction and truth	2 slopes (GC, strength)	0.2868	NaN	NaN	
+covariates	test	Otw (bound), block regressed out of prediction and truth	2 slopes (GC, strength)	0.5014	NaN	NaN	
+covariates	test	bound minus arrays, block regressed out of prediction and truth	2 slopes (GC, strength)	0.2146	NaN	NaN	
+covariates	test	block size: columns	20 landmark peaks of the tumor (other chromosomes)	20.0000	NaN	NaN	
+covariates	test	block size: share of the within-type variance of accessibility on test peaks held by a regression on the block	20 landmark peaks of the tumor (other chromosomes)	0.1769	NaN	NaN	in-sample regression over the scored tumors; the same with the block's tumors shuffled within their group: 0.0964
+covariates	test	Kmr, block regressed out of prediction and truth	20 landmark peaks of the tumor (other chromosomes)	0.2596	NaN	NaN	
+covariates	test	Otw (bound), block regressed out of prediction and truth	20 landmark peaks of the tumor (other chromosomes)	0.4806	NaN	NaN	
+covariates	test	bound minus arrays, block regressed out of prediction and truth	20 landmark peaks of the tumor (other chromosomes)	0.2210	NaN	NaN	
+covariates	test	block size: columns	23 summaries by the cancer type that called the peak	23.0000	NaN	NaN	
+covariates	test	block size: share of the within-type variance of accessibility on test peaks held by a regression on the block	23 summaries by the cancer type that called the peak	0.3171	NaN	NaN	in-sample regression over the scored tumors; the same with the block's tumors shuffled within their group: 0.1258
+covariates	test	Kmr, block regressed out of prediction and truth	23 summaries by the cancer type that called the peak	0.1592	NaN	NaN	
+covariates	test	Otw (bound), block regressed out of prediction and truth	23 summaries by the cancer type that called the peak	0.3399	NaN	NaN	
+covariates	test	bound minus arrays, block regressed out of prediction and truth	23 summaries by the cancer type that called the peak	0.1808	NaN	NaN	
+covariates	test	block size: columns	20 summaries over random peak sets	20.0000	NaN	NaN	
+covariates	test	block size: share of the within-type variance of accessibility on test peaks held by a regression on the block	20 summaries over random peak sets	0.2053	NaN	NaN	in-sample regression over the scored tumors; the same with the block's tumors shuffled within their group: 0.0997
+covariates	test	Kmr, block regressed out of prediction and truth	20 summaries over random peak sets	0.2286	NaN	NaN	
+covariates	test	Otw (bound), block regressed out of prediction and truth	20 summaries over random peak sets	0.4576	NaN	NaN	
+covariates	test	bound minus arrays, block regressed out of prediction and truth	20 summaries over random peak sets	0.2290	NaN	NaN	
+covariates	test	block size: columns	23 summaries by calling cancer type, from the normalized matrix	23.0000	NaN	NaN	
+covariates	test	block size: share of the within-type variance of accessibility on test peaks held by a regression on the block	23 summaries by calling cancer type, from the normalized matrix	0.2950	NaN	NaN	in-sample regression over the scored tumors; the same with the block's tumors shuffled within their group: 0.1246
+covariates	test	Kmr, block regressed out of prediction and truth	23 summaries by calling cancer type, from the normalized matrix	0.1665	NaN	NaN	
+covariates	test	Otw (bound), block regressed out of prediction and truth	23 summaries by calling cancer type, from the normalized matrix	0.3714	NaN	NaN	
+covariates	test	bound minus arrays, block regressed out of prediction and truth	23 summaries by calling cancer type, from the normalized matrix	0.2049	NaN	NaN	

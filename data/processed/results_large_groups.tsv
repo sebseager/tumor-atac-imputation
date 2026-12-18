@@ -1,0 +1,325 @@
+min_group_size	groups	tumors	cancer_types	peak_set	model	minus_model	within_type_r	ci_lo	ci_hi
+2	85	309	19	all	CN		0.2331	0.2113	0.2563
+2	85	309	19	all	M1		0.0756	0.0645	0.0957
+2	85	309	19	all	M1pc		0.1971	0.1740	0.2204
+2	85	309	19	all	M1pccn		0.3130	0.2859	0.3403
+2	85	309	19	all	M1acc		0.3699	0.3522	0.3883
+2	85	309	19	all	Lemb		0.1383	0.1197	0.1585
+2	85	309	19	all	noseq		0.0501	0.0412	0.0649
+2	85	309	19	all	noprobe		0.1242	0.1089	0.1420
+2	85	309	19	all	nopc		0.0755	0.0612	0.0991
+2	85	309	19	all	full		0.1442	0.1285	0.1647
+2	85	309	19	all	fullcn		0.2820	0.2577	0.3071
+2	85	309	19	all	full	noprobe	0.0200	0.0164	0.0262
+2	85	309	19	all	full	Lemb	0.0059	-0.0071	0.0223
+2	85	309	19	all	M1pc	full	0.0529	0.0319	0.0683
+2	85	309	19	all	M1pc	M1	0.1215	0.0982	0.1366
+2	85	309	19	all	CN	full	0.0889	0.0589	0.1141
+2	85	309	19	all	fullcn	full	0.1378	0.1159	0.1560
+2	85	309	19	all	fullcn	CN	0.0490	0.0350	0.0641
+2	85	309	19	autosomes	CN		0.2446	0.2226	0.2700
+2	85	309	19	autosomes	M1		0.0799	0.0683	0.1000
+2	85	309	19	autosomes	M1pc		0.1896	0.1653	0.2125
+2	85	309	19	autosomes	M1pccn		0.3183	0.2895	0.3467
+2	85	309	19	autosomes	M1acc		0.3704	0.3531	0.3889
+2	85	309	19	autosomes	Lemb		0.1364	0.1180	0.1576
+2	85	309	19	autosomes	noseq		0.0603	0.0519	0.0766
+2	85	309	19	autosomes	noprobe		0.1232	0.1079	0.1418
+2	85	309	19	autosomes	nopc		0.0794	0.0648	0.1039
+2	85	309	19	autosomes	full		0.1458	0.1305	0.1673
+2	85	309	19	autosomes	fullcn		0.2918	0.2660	0.3175
+2	85	309	19	autosomes	full	noprobe	0.0226	0.0191	0.0291
+2	85	309	19	autosomes	full	Lemb	0.0094	-0.0040	0.0262
+2	85	309	19	autosomes	M1pc	full	0.0438	0.0211	0.0595
+2	85	309	19	autosomes	M1pc	M1	0.1097	0.0863	0.1248
+2	85	309	19	autosomes	CN	full	0.0988	0.0690	0.1254
+2	85	309	19	autosomes	fullcn	full	0.1460	0.1229	0.1654
+2	85	309	19	autosomes	fullcn	CN	0.0473	0.0328	0.0611
+2	85	309	19	autosomes, inside peak	CN		0.3166	0.2856	0.3504
+2	85	309	19	autosomes, inside peak	M1		0.2538	0.2262	0.2826
+2	85	309	19	autosomes, inside peak	M1pc		0.2965	0.2727	0.3235
+2	85	309	19	autosomes, inside peak	M1pccn		0.4708	0.4343	0.5032
+2	85	309	19	autosomes, inside peak	M1acc		0.4266	0.4095	0.4496
+2	85	309	19	autosomes, inside peak	Lemb		0.1460	0.1271	0.1706
+2	85	309	19	autosomes, inside peak	noseq		0.2460	0.2221	0.2681
+2	85	309	19	autosomes, inside peak	noprobe		0.1216	0.1005	0.1440
+2	85	309	19	autosomes, inside peak	nopc		0.2381	0.2120	0.2691
+2	85	309	19	autosomes, inside peak	full		0.2384	0.2132	0.2587
+2	85	309	19	autosomes, inside peak	fullcn		0.4298	0.3965	0.4607
+2	85	309	19	autosomes, inside peak	full	noprobe	0.1167	0.1007	0.1275
+2	85	309	19	autosomes, inside peak	full	Lemb	0.0924	0.0692	0.1057
+2	85	309	19	autosomes, inside peak	M1pc	full	0.0581	0.0407	0.0830
+2	85	309	19	autosomes, inside peak	M1pc	M1	0.0427	0.0280	0.0596
+2	85	309	19	autosomes, inside peak	CN	full	0.0783	0.0423	0.1204
+2	85	309	19	autosomes, inside peak	fullcn	full	0.1915	0.1654	0.2201
+2	85	309	19	autosomes, inside peak	fullcn	CN	0.1132	0.0910	0.1322
+2	85	309	19	autosomes, <1 kb	CN		0.2682	0.2398	0.2962
+2	85	309	19	autosomes, <1 kb	M1		0.1588	0.1394	0.1801
+2	85	309	19	autosomes, <1 kb	M1pc		0.2274	0.2018	0.2520
+2	85	309	19	autosomes, <1 kb	M1pccn		0.3562	0.3259	0.3867
+2	85	309	19	autosomes, <1 kb	M1acc		0.3991	0.3824	0.4185
+2	85	309	19	autosomes, <1 kb	Lemb		0.1368	0.1155	0.1606
+2	85	309	19	autosomes, <1 kb	noseq		0.1382	0.1204	0.1580
+2	85	309	19	autosomes, <1 kb	noprobe		0.1229	0.1031	0.1461
+2	85	309	19	autosomes, <1 kb	nopc		0.1341	0.1133	0.1572
+2	85	309	19	autosomes, <1 kb	full		0.1623	0.1439	0.1886
+2	85	309	19	autosomes, <1 kb	fullcn		0.3174	0.2868	0.3427
+2	85	309	19	autosomes, <1 kb	full	noprobe	0.0395	0.0338	0.0491
+2	85	309	19	autosomes, <1 kb	full	Lemb	0.0256	0.0107	0.0455
+2	85	309	19	autosomes, <1 kb	M1pc	full	0.0650	0.0402	0.0829
+2	85	309	19	autosomes, <1 kb	M1pc	M1	0.0686	0.0522	0.0852
+2	85	309	19	autosomes, <1 kb	CN	full	0.1059	0.0667	0.1366
+2	85	309	19	autosomes, <1 kb	fullcn	full	0.1551	0.1253	0.1752
+2	85	309	19	autosomes, <1 kb	fullcn	CN	0.0492	0.0313	0.0670
+2	85	309	19	autosomes, 1-4 kb	CN		0.2415	0.2172	0.2661
+2	85	309	19	autosomes, 1-4 kb	M1		0.0834	0.0705	0.0984
+2	85	309	19	autosomes, 1-4 kb	M1pc		0.1787	0.1548	0.2001
+2	85	309	19	autosomes, 1-4 kb	M1pccn		0.3026	0.2720	0.3279
+2	85	309	19	autosomes, 1-4 kb	M1acc		0.3687	0.3513	0.3882
+2	85	309	19	autosomes, 1-4 kb	Lemb		0.1354	0.1151	0.1580
+2	85	309	19	autosomes, 1-4 kb	noseq		0.0373	0.0257	0.0533
+2	85	309	19	autosomes, 1-4 kb	noprobe		0.1276	0.1125	0.1496
+2	85	309	19	autosomes, 1-4 kb	nopc		0.0608	0.0420	0.0823
+2	85	309	19	autosomes, 1-4 kb	full		0.1338	0.1167	0.1549
+2	85	309	19	autosomes, 1-4 kb	fullcn		0.2733	0.2474	0.2983
+2	85	309	19	autosomes, 1-4 kb	full	noprobe	0.0062	0.0001	0.0102
+2	85	309	19	autosomes, 1-4 kb	full	Lemb	-0.0016	-0.0194	0.0161
+2	85	309	19	autosomes, 1-4 kb	M1pc	full	0.0449	0.0219	0.0623
+2	85	309	19	autosomes, 1-4 kb	M1pc	M1	0.0953	0.0749	0.1109
+2	85	309	19	autosomes, 1-4 kb	CN	full	0.1077	0.0753	0.1362
+2	85	309	19	autosomes, 1-4 kb	fullcn	full	0.1395	0.1168	0.1612
+2	85	309	19	autosomes, 1-4 kb	fullcn	CN	0.0318	0.0186	0.0467
+2	85	309	19	autosomes, none within 4 kb	CN		0.2155	0.1967	0.2390
+2	85	309	19	autosomes, none within 4 kb	M1		0.0162	0.0061	0.0295
+2	85	309	19	autosomes, none within 4 kb	M1pc		0.1443	0.1193	0.1638
+2	85	309	19	autosomes, none within 4 kb	M1pccn		0.2662	0.2376	0.2894
+2	85	309	19	autosomes, none within 4 kb	M1acc		0.3310	0.3109	0.3487
+2	85	309	19	autosomes, none within 4 kb	Lemb		0.1324	0.1133	0.1528
+2	85	309	19	autosomes, none within 4 kb	noseq		0.0113	-0.0055	0.0257
+2	85	309	19	autosomes, none within 4 kb	noprobe		0.1219	0.1059	0.1402
+2	85	309	19	autosomes, none within 4 kb	nopc		0.0398	0.0209	0.0595
+2	85	309	19	autosomes, none within 4 kb	full		0.1186	0.1023	0.1382
+2	85	309	19	autosomes, none within 4 kb	fullcn		0.2478	0.2217	0.2700
+2	85	309	19	autosomes, none within 4 kb	full	noprobe	-0.0033	-0.0073	0.0020
+2	85	309	19	autosomes, none within 4 kb	full	Lemb	-0.0138	-0.0295	0.0026
+2	85	309	19	autosomes, none within 4 kb	M1pc	full	0.0256	0.0038	0.0417
+2	85	309	19	autosomes, none within 4 kb	M1pc	M1	0.1281	0.1035	0.1450
+2	85	309	19	autosomes, none within 4 kb	CN	full	0.0968	0.0711	0.1208
+2	85	309	19	autosomes, none within 4 kb	fullcn	full	0.1292	0.1081	0.1449
+2	85	309	19	autosomes, none within 4 kb	fullcn	CN	0.0324	0.0171	0.0425
+4	36	193	9	all	CN		0.2223	0.1900	0.2532
+4	36	193	9	all	M1		0.0721	0.0619	0.0947
+4	36	193	9	all	M1pc		0.2034	0.1730	0.2323
+4	36	193	9	all	M1pccn		0.3106	0.2739	0.3453
+4	36	193	9	all	M1acc		0.3800	0.3612	0.3998
+4	36	193	9	all	Lemb		0.1337	0.1111	0.1571
+4	36	193	9	all	noseq		0.0477	0.0389	0.0647
+4	36	193	9	all	noprobe		0.1197	0.0992	0.1436
+4	36	193	9	all	nopc		0.0775	0.0631	0.1005
+4	36	193	9	all	full		0.1380	0.1151	0.1637
+4	36	193	9	all	fullcn		0.2734	0.2387	0.3047
+4	36	193	9	all	full	noprobe	0.0183	0.0131	0.0240
+4	36	193	9	all	full	Lemb	0.0043	-0.0109	0.0215
+4	36	193	9	all	M1pc	full	0.0654	0.0439	0.0813
+4	36	193	9	all	M1pc	M1	0.1313	0.1014	0.1474
+4	36	193	9	all	CN	full	0.0842	0.0450	0.1196
+4	36	193	9	all	fullcn	full	0.1354	0.1064	0.1614
+4	36	193	9	all	fullcn	CN	0.0511	0.0314	0.0694
+4	36	193	9	autosomes	CN		0.2336	0.1996	0.2663
+4	36	193	9	autosomes	M1		0.0757	0.0653	0.0983
+4	36	193	9	autosomes	M1pc		0.1940	0.1632	0.2232
+4	36	193	9	autosomes	M1pccn		0.3132	0.2739	0.3505
+4	36	193	9	autosomes	M1acc		0.3807	0.3610	0.4009
+4	36	193	9	autosomes	Lemb		0.1326	0.1101	0.1564
+4	36	193	9	autosomes	noseq		0.0587	0.0504	0.0779
+4	36	193	9	autosomes	noprobe		0.1195	0.0983	0.1449
+4	36	193	9	autosomes	nopc		0.0823	0.0680	0.1060
+4	36	193	9	autosomes	full		0.1401	0.1183	0.1672
+4	36	193	9	autosomes	fullcn		0.2832	0.2473	0.3160
+4	36	193	9	autosomes	full	noprobe	0.0206	0.0158	0.0267
+4	36	193	9	autosomes	full	Lemb	0.0075	-0.0075	0.0263
+4	36	193	9	autosomes	M1pc	full	0.0539	0.0304	0.0719
+4	36	193	9	autosomes	M1pc	M1	0.1183	0.0888	0.1356
+4	36	193	9	autosomes	CN	full	0.0935	0.0512	0.1336
+4	36	193	9	autosomes	fullcn	full	0.1430	0.1114	0.1709
+4	36	193	9	autosomes	fullcn	CN	0.0495	0.0301	0.0677
+4	36	193	9	autosomes, inside peak	CN		0.3114	0.2635	0.3607
+4	36	193	9	autosomes, inside peak	M1		0.2461	0.2185	0.2833
+4	36	193	9	autosomes, inside peak	M1pc		0.2956	0.2645	0.3292
+4	36	193	9	autosomes, inside peak	M1pccn		0.4622	0.4148	0.5072
+4	36	193	9	autosomes, inside peak	M1acc		0.4328	0.4132	0.4592
+4	36	193	9	autosomes, inside peak	Lemb		0.1380	0.1160	0.1657
+4	36	193	9	autosomes, inside peak	noseq		0.2339	0.2048	0.2675
+4	36	193	9	autosomes, inside peak	noprobe		0.1195	0.0931	0.1525
+4	36	193	9	autosomes, inside peak	nopc		0.2345	0.2044	0.2726
+4	36	193	9	autosomes, inside peak	full		0.2242	0.1956	0.2609
+4	36	193	9	autosomes, inside peak	fullcn		0.4200	0.3747	0.4628
+4	36	193	9	autosomes, inside peak	full	noprobe	0.1046	0.0908	0.1212
+4	36	193	9	autosomes, inside peak	full	Lemb	0.0862	0.0608	0.1102
+4	36	193	9	autosomes, inside peak	M1pc	full	0.0714	0.0464	0.0935
+4	36	193	9	autosomes, inside peak	M1pc	M1	0.0495	0.0273	0.0681
+4	36	193	9	autosomes, inside peak	CN	full	0.0872	0.0262	0.1414
+4	36	193	9	autosomes, inside peak	fullcn	full	0.1958	0.1511	0.2326
+4	36	193	9	autosomes, inside peak	fullcn	CN	0.1087	0.0783	0.1345
+4	36	193	9	autosomes, <1 kb	CN		0.2571	0.2154	0.2943
+4	36	193	9	autosomes, <1 kb	M1		0.1526	0.1318	0.1778
+4	36	193	9	autosomes, <1 kb	M1pc		0.2306	0.1951	0.2601
+4	36	193	9	autosomes, <1 kb	M1pccn		0.3501	0.3062	0.3912
+4	36	193	9	autosomes, <1 kb	M1acc		0.4059	0.3889	0.4264
+4	36	193	9	autosomes, <1 kb	Lemb		0.1317	0.1060	0.1608
+4	36	193	9	autosomes, <1 kb	noseq		0.1276	0.1075	0.1537
+4	36	193	9	autosomes, <1 kb	noprobe		0.1234	0.0959	0.1560
+4	36	193	9	autosomes, <1 kb	nopc		0.1335	0.1088	0.1632
+4	36	193	9	autosomes, <1 kb	full		0.1605	0.1319	0.1948
+4	36	193	9	autosomes, <1 kb	fullcn		0.3083	0.2670	0.3433
+4	36	193	9	autosomes, <1 kb	full	noprobe	0.0372	0.0285	0.0457
+4	36	193	9	autosomes, <1 kb	full	Lemb	0.0288	0.0090	0.0502
+4	36	193	9	autosomes, <1 kb	M1pc	full	0.0701	0.0410	0.0924
+4	36	193	9	autosomes, <1 kb	M1pc	M1	0.0780	0.0529	0.0956
+4	36	193	9	autosomes, <1 kb	CN	full	0.0966	0.0402	0.1432
+4	36	193	9	autosomes, <1 kb	fullcn	full	0.1477	0.1089	0.1807
+4	36	193	9	autosomes, <1 kb	fullcn	CN	0.0512	0.0283	0.0762
+4	36	193	9	autosomes, 1-4 kb	CN		0.2261	0.1936	0.2586
+4	36	193	9	autosomes, 1-4 kb	M1		0.0796	0.0665	0.0964
+4	36	193	9	autosomes, 1-4 kb	M1pc		0.1842	0.1529	0.2120
+4	36	193	9	autosomes, 1-4 kb	M1pccn		0.2966	0.2574	0.3308
+4	36	193	9	autosomes, 1-4 kb	M1acc		0.3817	0.3623	0.4016
+4	36	193	9	autosomes, 1-4 kb	Lemb		0.1327	0.1077	0.1589
+4	36	193	9	autosomes, 1-4 kb	noseq		0.0366	0.0226	0.0566
+4	36	193	9	autosomes, 1-4 kb	noprobe		0.1259	0.1029	0.1522
+4	36	193	9	autosomes, 1-4 kb	nopc		0.0636	0.0448	0.0847
+4	36	193	9	autosomes, 1-4 kb	full		0.1296	0.1055	0.1547
+4	36	193	9	autosomes, 1-4 kb	fullcn		0.2636	0.2293	0.2933
+4	36	193	9	autosomes, 1-4 kb	full	noprobe	0.0036	-0.0023	0.0091
+4	36	193	9	autosomes, 1-4 kb	full	Lemb	-0.0032	-0.0219	0.0159
+4	36	193	9	autosomes, 1-4 kb	M1pc	full	0.0547	0.0299	0.0751
+4	36	193	9	autosomes, 1-4 kb	M1pc	M1	0.1046	0.0794	0.1236
+4	36	193	9	autosomes, 1-4 kb	CN	full	0.0965	0.0533	0.1397
+4	36	193	9	autosomes, 1-4 kb	fullcn	full	0.1341	0.1024	0.1628
+4	36	193	9	autosomes, 1-4 kb	fullcn	CN	0.0376	0.0170	0.0554
+4	36	193	9	autosomes, none within 4 kb	CN		0.2024	0.1741	0.2320
+4	36	193	9	autosomes, none within 4 kb	M1		0.0124	0.0033	0.0262
+4	36	193	9	autosomes, none within 4 kb	M1pc		0.1477	0.1199	0.1742
+4	36	193	9	autosomes, none within 4 kb	M1pccn		0.2601	0.2222	0.2916
+4	36	193	9	autosomes, none within 4 kb	M1acc		0.3436	0.3238	0.3636
+4	36	193	9	autosomes, none within 4 kb	Lemb		0.1300	0.1063	0.1543
+4	36	193	9	autosomes, none within 4 kb	noseq		0.0135	-0.0055	0.0304
+4	36	193	9	autosomes, none within 4 kb	noprobe		0.1153	0.0951	0.1377
+4	36	193	9	autosomes, none within 4 kb	nopc		0.0404	0.0235	0.0580
+4	36	193	9	autosomes, none within 4 kb	full		0.1097	0.0901	0.1325
+4	36	193	9	autosomes, none within 4 kb	fullcn		0.2359	0.2008	0.2656
+4	36	193	9	autosomes, none within 4 kb	full	noprobe	-0.0056	-0.0105	0.0005
+4	36	193	9	autosomes, none within 4 kb	full	Lemb	-0.0203	-0.0364	-0.0033
+4	36	193	9	autosomes, none within 4 kb	M1pc	full	0.0379	0.0152	0.0567
+4	36	193	9	autosomes, none within 4 kb	M1pc	M1	0.1352	0.1076	0.1561
+4	36	193	9	autosomes, none within 4 kb	CN	full	0.0927	0.0605	0.1267
+4	36	193	9	autosomes, none within 4 kb	fullcn	full	0.1262	0.0966	0.1474
+4	36	193	9	autosomes, none within 4 kb	fullcn	CN	0.0336	0.0123	0.0474
+5	21	133	6	all	CN		0.2099	0.1679	0.2481
+5	21	133	6	all	M1		0.0688	0.0612	0.0865
+5	21	133	6	all	M1pc		0.1792	0.1460	0.2090
+5	21	133	6	all	M1pccn		0.2869	0.2345	0.3324
+5	21	133	6	all	M1acc		0.3606	0.3422	0.3827
+5	21	133	6	all	Lemb		0.1175	0.0958	0.1445
+5	21	133	6	all	noseq		0.0492	0.0418	0.0671
+5	21	133	6	all	noprobe		0.0965	0.0744	0.1226
+5	21	133	6	all	nopc		0.0709	0.0577	0.0955
+5	21	133	6	all	full		0.1147	0.0924	0.1428
+5	21	133	6	all	fullcn		0.2465	0.1997	0.2855
+5	21	133	6	all	full	noprobe	0.0183	0.0143	0.0251
+5	21	133	6	all	full	Lemb	-0.0028	-0.0179	0.0157
+5	21	133	6	all	M1pc	full	0.0645	0.0418	0.0826
+5	21	133	6	all	M1pc	M1	0.1104	0.0800	0.1276
+5	21	133	6	all	CN	full	0.0951	0.0499	0.1370
+5	21	133	6	all	fullcn	full	0.1317	0.0936	0.1658
+5	21	133	6	all	fullcn	CN	0.0366	0.0160	0.0582
+5	21	133	6	autosomes	CN		0.2242	0.1797	0.2659
+5	21	133	6	autosomes	M1		0.0720	0.0642	0.0902
+5	21	133	6	autosomes	M1pc		0.1744	0.1407	0.2043
+5	21	133	6	autosomes	M1pccn		0.2944	0.2382	0.3424
+5	21	133	6	autosomes	M1acc		0.3610	0.3427	0.3853
+5	21	133	6	autosomes	Lemb		0.1171	0.0949	0.1450
+5	21	133	6	autosomes	noseq		0.0589	0.0504	0.0788
+5	21	133	6	autosomes	noprobe		0.0975	0.0754	0.1252
+5	21	133	6	autosomes	nopc		0.0758	0.0626	0.1010
+5	21	133	6	autosomes	full		0.1181	0.0948	0.1479
+5	21	133	6	autosomes	fullcn		0.2589	0.2091	0.3005
+5	21	133	6	autosomes	full	noprobe	0.0206	0.0167	0.0273
+5	21	133	6	autosomes	full	Lemb	0.0010	-0.0149	0.0203
+5	21	133	6	autosomes	M1pc	full	0.0563	0.0294	0.0773
+5	21	133	6	autosomes	M1pc	M1	0.1024	0.0710	0.1195
+5	21	133	6	autosomes	CN	full	0.1061	0.0572	0.1521
+5	21	133	6	autosomes	fullcn	full	0.1408	0.0993	0.1788
+5	21	133	6	autosomes	fullcn	CN	0.0347	0.0144	0.0551
+5	21	133	6	autosomes, inside peak	CN		0.3096	0.2470	0.3665
+5	21	133	6	autosomes, inside peak	M1		0.2412	0.2088	0.2784
+5	21	133	6	autosomes, inside peak	M1pc		0.2823	0.2453	0.3170
+5	21	133	6	autosomes, inside peak	M1pccn		0.4554	0.3859	0.5109
+5	21	133	6	autosomes, inside peak	M1acc		0.4138	0.3953	0.4469
+5	21	133	6	autosomes, inside peak	Lemb		0.1258	0.1036	0.1571
+5	21	133	6	autosomes, inside peak	noseq		0.2282	0.1909	0.2640
+5	21	133	6	autosomes, inside peak	noprobe		0.1003	0.0713	0.1348
+5	21	133	6	autosomes, inside peak	nopc		0.2267	0.1942	0.2656
+5	21	133	6	autosomes, inside peak	full		0.2022	0.1727	0.2434
+5	21	133	6	autosomes, inside peak	fullcn		0.4061	0.3354	0.4580
+5	21	133	6	autosomes, inside peak	full	noprobe	0.1019	0.0871	0.1224
+5	21	133	6	autosomes, inside peak	full	Lemb	0.0764	0.0470	0.1041
+5	21	133	6	autosomes, inside peak	M1pc	full	0.0800	0.0465	0.1054
+5	21	133	6	autosomes, inside peak	M1pc	M1	0.0411	0.0197	0.0616
+5	21	133	6	autosomes, inside peak	CN	full	0.1074	0.0378	0.1718
+5	21	133	6	autosomes, inside peak	fullcn	full	0.2039	0.1448	0.2475
+5	21	133	6	autosomes, inside peak	fullcn	CN	0.0965	0.0621	0.1242
+5	21	133	6	autosomes, <1 kb	CN		0.2497	0.1968	0.2940
+5	21	133	6	autosomes, <1 kb	M1		0.1491	0.1268	0.1754
+5	21	133	6	autosomes, <1 kb	M1pc		0.2148	0.1750	0.2480
+5	21	133	6	autosomes, <1 kb	M1pccn		0.3386	0.2754	0.3900
+5	21	133	6	autosomes, <1 kb	M1acc		0.3938	0.3733	0.4173
+5	21	133	6	autosomes, <1 kb	Lemb		0.1190	0.0866	0.1559
+5	21	133	6	autosomes, <1 kb	noseq		0.1288	0.1020	0.1624
+5	21	133	6	autosomes, <1 kb	noprobe		0.1001	0.0692	0.1398
+5	21	133	6	autosomes, <1 kb	nopc		0.1284	0.1059	0.1589
+5	21	133	6	autosomes, <1 kb	full		0.1364	0.1056	0.1789
+5	21	133	6	autosomes, <1 kb	fullcn		0.2897	0.2291	0.3306
+5	21	133	6	autosomes, <1 kb	full	noprobe	0.0363	0.0283	0.0459
+5	21	133	6	autosomes, <1 kb	full	Lemb	0.0174	-0.0038	0.0444
+5	21	133	6	autosomes, <1 kb	M1pc	full	0.0784	0.0433	0.1035
+5	21	133	6	autosomes, <1 kb	M1pc	M1	0.0657	0.0405	0.0856
+5	21	133	6	autosomes, <1 kb	CN	full	0.1133	0.0470	0.1718
+5	21	133	6	autosomes, <1 kb	fullcn	full	0.1532	0.0988	0.1944
+5	21	133	6	autosomes, <1 kb	fullcn	CN	0.0400	0.0110	0.0654
+5	21	133	6	autosomes, 1-4 kb	CN		0.2170	0.1726	0.2589
+5	21	133	6	autosomes, 1-4 kb	M1		0.0710	0.0597	0.0869
+5	21	133	6	autosomes, 1-4 kb	M1pc		0.1645	0.1289	0.1925
+5	21	133	6	autosomes, 1-4 kb	M1pccn		0.2769	0.2201	0.3190
+5	21	133	6	autosomes, 1-4 kb	M1acc		0.3604	0.3416	0.3845
+5	21	133	6	autosomes, 1-4 kb	Lemb		0.1156	0.0905	0.1492
+5	21	133	6	autosomes, 1-4 kb	noseq		0.0361	0.0164	0.0611
+5	21	133	6	autosomes, 1-4 kb	noprobe		0.1018	0.0776	0.1329
+5	21	133	6	autosomes, 1-4 kb	nopc		0.0590	0.0422	0.0810
+5	21	133	6	autosomes, 1-4 kb	full		0.1083	0.0813	0.1353
+5	21	133	6	autosomes, 1-4 kb	fullcn		0.2387	0.1884	0.2762
+5	21	133	6	autosomes, 1-4 kb	full	noprobe	0.0066	-0.0020	0.0106
+5	21	133	6	autosomes, 1-4 kb	full	Lemb	-0.0072	-0.0299	0.0109
+5	21	133	6	autosomes, 1-4 kb	M1pc	full	0.0561	0.0295	0.0804
+5	21	133	6	autosomes, 1-4 kb	M1pc	M1	0.0935	0.0650	0.1111
+5	21	133	6	autosomes, 1-4 kb	CN	full	0.1087	0.0605	0.1600
+5	21	133	6	autosomes, 1-4 kb	fullcn	full	0.1304	0.0913	0.1704
+5	21	133	6	autosomes, 1-4 kb	fullcn	CN	0.0218	0.0007	0.0411
+5	21	133	6	autosomes, none within 4 kb	CN		0.1930	0.1511	0.2307
+5	21	133	6	autosomes, none within 4 kb	M1		0.0091	0.0023	0.0197
+5	21	133	6	autosomes, none within 4 kb	M1pc		0.1259	0.0947	0.1539
+5	21	133	6	autosomes, none within 4 kb	M1pccn		0.2364	0.1875	0.2777
+5	21	133	6	autosomes, none within 4 kb	M1acc		0.3229	0.3011	0.3463
+5	21	133	6	autosomes, none within 4 kb	Lemb		0.1134	0.0892	0.1381
+5	21	133	6	autosomes, none within 4 kb	noseq		0.0094	-0.0096	0.0251
+5	21	133	6	autosomes, none within 4 kb	noprobe		0.0924	0.0703	0.1176
+5	21	133	6	autosomes, none within 4 kb	nopc		0.0311	0.0143	0.0529
+5	21	133	6	autosomes, none within 4 kb	full		0.0903	0.0681	0.1146
+5	21	133	6	autosomes, none within 4 kb	fullcn		0.2105	0.1665	0.2477
+5	21	133	6	autosomes, none within 4 kb	full	noprobe	-0.0021	-0.0085	0.0042
+5	21	133	6	autosomes, none within 4 kb	full	Lemb	-0.0231	-0.0379	-0.0066
+5	21	133	6	autosomes, none within 4 kb	M1pc	full	0.0355	0.0139	0.0575
+5	21	133	6	autosomes, none within 4 kb	M1pc	M1	0.1168	0.0860	0.1416
+5	21	133	6	autosomes, none within 4 kb	CN	full	0.1027	0.0624	0.1396
+5	21	133	6	autosomes, none within 4 kb	fullcn	full	0.1202	0.0866	0.1513
+5	21	133	6	autosomes, none within 4 kb	fullcn	CN	0.0175	0.0009	0.0364

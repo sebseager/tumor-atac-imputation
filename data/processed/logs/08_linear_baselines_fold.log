@@ -1,0 +1,19 @@
+split fold | peaks train/valid/test: 470264 34332 40426
+batched solver matches sklearn Ridge on 5 peaks, for M1 and M1pc
+M1 validation-peak MSE by alpha: {0.01: np.float64(0.3901), 0.1: np.float64(0.3891), 1: np.float64(0.388), 10: np.float64(0.3892), 100: np.float64(0.4011)} -> alpha 1
+M1 done, prediction range -2.89 to 7.08 (truth -2.08 to 6.99)  [43 s]
+control M1, training accessibility permuted (2000 test peaks): median across-tumor r = -0.0098 | unpermuted, same peaks: 0.5735
+M1pc validation-peak MSE by PC alpha (alpha 1 as in M1): {1: np.float64(0.3849), 10: np.float64(0.3774), 100: np.float64(0.3737), 1000: np.float64(0.3829), 10000: np.float64(0.3874)} -> PC alpha 100
+M1pc done, prediction range -2.91 to 6.97  [59 s]
+control M1pc, training accessibility permuted (same 2000 test peaks): median across-tumor r = -0.0065 | unpermuted: 0.5914
+M1pccn done, prediction range -4.75 to 7.67  [62 s]
+M1acc validation-peak MSE by block alpha (alpha 1 as in M1): {1: np.float64(0.3261), 10: np.float64(0.3219), 100: np.float64(0.3358), 1000: np.float64(0.3722), 10000: np.float64(0.386)} -> block alpha 10
+M1acc done, prediction range -3.47 to 7.10  [76 s]
+M1qc validation-peak MSE by block alpha (alpha 1 as in M1): {1: np.float64(0.386), 10: np.float64(0.3851), 100: np.float64(0.384), 1000: np.float64(0.3854), 10000: np.float64(0.3876)} -> block alpha 100
+M1qc done, prediction range -2.82 to 7.06  [89 s]
+M1pcqc done  [92 s]
+normal equations done  [97 s]
+M2 alphas by fold: [10000.0, 10000.0, 10000.0, 10000.0, 10000.0]
+M3 alphas by fold: [10000.0, 10000.0, 10000.0, 10000.0, 10000.0]
+control M2, embeddings paired with the wrong training peaks, 5 permutations: median across-peak r = [ 0.035 -0.012 -0.042  0.025 -0.017] | real M2: 0.7543
+total runtime 121 s

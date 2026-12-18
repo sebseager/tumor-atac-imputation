@@ -1,0 +1,26 @@
+check	quantity	value
+build	chromosomes with a segment past the hg38 end (none past the hg19 end)	14.0000
+columns	all segments: r of observed log ratio with rebuilt	0.9267
+columns	all segments: slope of observed log ratio on rebuilt	0.9686
+columns	all segments: median absolute difference from rebuilt	0.0364
+columns	all segments: r of observed log ratio with rebuilt_pure	0.8520
+columns	all segments: slope of observed log ratio on rebuilt_pure	0.5549
+columns	all segments: median absolute difference from rebuilt_pure	0.0750
+columns	clonal segments: r of observed log ratio with rebuilt	0.9280
+columns	clonal segments: slope of observed log ratio on rebuilt	1.0138
+columns	clonal segments: median absolute difference from rebuilt	0.0300
+columns	clonal segments: r of observed log ratio with rebuilt_pure	0.8589
+columns	clonal segments: slope of observed log ratio on rebuilt_pure	0.5822
+columns	clonal segments: median absolute difference from rebuilt_pure	0.0573
+columns	subclonal segments: r of observed log ratio with rebuilt	0.9286
+columns	subclonal segments: slope of observed log ratio on rebuilt	0.8771
+columns	subclonal segments: median absolute difference from rebuilt	0.0670
+columns	subclonal segments: r of observed log ratio with rebuilt_pure	0.8388
+columns	subclonal segments: slope of observed log ratio on rebuilt_pure	0.4950
+columns	subclonal segments: median absolute difference from rebuilt_pure	0.1444
+columns	per tumor, clonal segments: median r	0.9681
+columns	per tumor: tumors with r below 0.8	19.0000
+columns	per tumor: tumors	307.0000
+aliquot	tumors with an ABSOLUTE call	320.0000
+aliquot	same aliquot as the GDC copy-number file	314.0000
+aliquot	same vial and portion as the methylation array	317.0000

@@ -1,0 +1,27 @@
+M1 penalty 0.1 | autosomal test peaks 36224 | solver check against the saved Kmr (type_fold): largest absolute difference 3.73e-07
+validation | copy number no  | tumor-wide, across cancer types  r 0.4131 | weight 10000 | MSE by weight {0.1: 0.62072, 0.3: 0.57299, 1: 0.52891, 3: 0.50776, 10: 0.50096, 30: 0.50013, 100: 0.49916, 300: 0.49699, 1000: 0.49403, 3000: 0.49209, 10000: 0.49133, 30000: 0.49137}
+validation | copy number no  | tumor-wide, within cancer type   r 0.4097 | weight 10 | MSE by weight {0.1: 0.59332, 0.3: 0.54726, 1: 0.5146, 3: 0.50327, 10: 0.50172, 30: 0.5033, 100: 0.50639, 300: 0.50968, 1000: 0.51268, 3000: 0.51498, 10000: 0.51706, 30000: 0.51811}
+validation | copy number no  | regional, within 10 kb: r 0.6344 | theta 3000 (edge of the grid) | MSE by theta {0.3: 0.49016, 1: 0.4875, 3: 0.48034, 10: 0.45946, 30: 0.42104, 100: 0.36908, 300: 0.33714, 1000: 0.32272, 3000: 0.31921}
+copy number no: tumor-wide bound = across cancer types, weight 10000; theta 3000  [76 s]
+validation | copy number yes | tumor-wide, across cancer types  r 0.4527 | weight 100 | MSE by weight {0.1: 0.60447, 0.3: 0.55767, 1: 0.514, 3: 0.49268, 10: 0.48557, 30: 0.48465, 100: 0.48444, 300: 0.48521, 1000: 0.48753, 3000: 0.48926, 10000: 0.49038, 30000: 0.49105}
+validation | copy number yes | tumor-wide, within cancer type   r 0.4538 | weight 10 | MSE by weight {0.1: 0.57765, 0.3: 0.53225, 1: 0.4996, 3: 0.48797, 10: 0.48615, 30: 0.48786, 100: 0.4928, 300: 0.50038, 1000: 0.50822, 3000: 0.51295, 10000: 0.51609, 30000: 0.51747}
+validation | copy number yes | regional, within 10 kb: r 0.6312 | theta 100 | MSE by theta {0.3: 0.42765, 1: 0.37973, 3: 0.34673, 10: 0.3307, 30: 0.32659, 100: 0.32607, 300: 0.32629, 1000: 0.32645, 3000: 0.3265}
+copy number yes: tumor-wide bound = across cancer types, weight 100; theta 100  [133 s]
+test | copy number no  | no kernel (probes)                           r 0.0577 (0.0496 to 0.0752) | copy number removed 0.0498  [173 s]
+test | copy number no  | tumor-wide bound                             r 0.4146 (0.3986 to 0.4315) | copy number removed 0.4198  [174 s]
+test | copy number no  | regional bound, within 10 kb                 r 0.6489 (0.6273 to 0.6614) | copy number removed 0.6189  [176 s]
+test | copy number yes | no kernel (probes + copy number)             r 0.2380 (0.2055 to 0.2714) | copy number removed 0.0107  [213 s]
+test | copy number yes | tumor-wide bound                             r 0.4823 (0.4606 to 0.5001) | copy number removed 0.4233  [215 s]
+test | copy number yes | regional bound, within 10 kb                 r 0.6475 (0.6260 to 0.6612) | copy number removed 0.6117  [217 s]
+test | copy number no  | M1pc                                         r 0.1098 (0.0961 to 0.1254) | copy number removed 0.1071  [221 s]
+test | copy number no  | Km                                           r 0.1605 (0.1348 to 0.1832) | copy number removed 0.1380  [223 s]
+test | copy number no  | Kmr                                          r 0.1780 (0.1516 to 0.2004) | copy number removed 0.1475  [225 s]
+test | copy number yes | M1pccn                                       r 0.2486 (0.2133 to 0.2812) | copy number removed 0.0903  [227 s]
+test | copy number yes | Kmcn                                         r 0.2661 (0.2248 to 0.3019) | copy number removed 0.1257  [228 s]
+test | copy number yes | Kmrcn                                        r 0.2750 (0.2361 to 0.3085) | copy number removed 0.1364  [230 s]
+test | copy number no  | M1acc                                        r 0.2871 (0.2699 to 0.3028) | copy number removed 0.2882  [232 s]
+test | tumor-wide bound minus Kmr (copy number no): +0.2366 (+0.2094 to +0.2701)
+test | tumor-wide bound minus Kmrcn (copy number yes): +0.2073 (+0.1789 to +0.2404)
+test | tumor-wide bound minus M1acc (copy number no): +0.1276 (+0.1188 to +0.1390)
+done  [232 s]
+exit 0

@@ -1,0 +1,124 @@
+cancer type x fold groups behind the within-cancer-type score:
+     split  groups  groups_of_one_dropped  groups_scored  min_size  median_size  max_size  groups_of_2_or_3  tumors_scored cancer_types_never_scored
+     fold     108                     23             85         2            3         9                49            309       CESC,CHOL,SKCM,UCEC
+type_fold      23                      0             23         2           10        43                 2            332                          
+
+fold split, within_type_r: gap (full - no probes) by fold, seed 0
+                   fold 0  fold 1  fold 2  fold 3  fold 4  folds with gap > 0
+peak_set                                                                    
+all               0.0270  0.0250  0.0245  0.0119  0.0212                   5
+autosomes         0.0302  0.0285  0.0266  0.0157  0.0237                   5
+inside peak       0.1138  0.1014  0.0969  0.1150  0.0907                   5
+<1 kb             0.0534  0.0406  0.0376  0.0225  0.0362                   5
+1-4 kb            0.0070  0.0087  0.0090 -0.0115  0.0036                   4
+none within 4 kb -0.0070 -0.0005  0.0031 -0.0151  0.0001                   2
+
+fold split, within_type_r: gap by seed on fold 0, and each network's own range over seeds
+                   seed 0  seed 1  seed 2  full range  noprobe range
+peak_set                                                           
+all               0.0270  0.0224  0.0218      0.0043         0.0090
+autosomes         0.0302  0.0254  0.0246      0.0061         0.0110
+inside peak       0.1138  0.1145  0.1021      0.0063         0.0080
+<1 kb             0.0534  0.0391  0.0411      0.0052         0.0108
+1-4 kb            0.0070 -0.0016  0.0032      0.0038         0.0082
+none within 4 kb -0.0070 -0.0061 -0.0062      0.0140         0.0132
+
+fold split, across_tumor_r: gap (full - no probes) by fold, seed 0
+                   fold 0  fold 1  fold 2  fold 3  fold 4  folds with gap > 0
+peak_set                                                                    
+all               0.0200  0.0221  0.0178  0.0165  0.0216                   5
+autosomes         0.0215  0.0249  0.0198  0.0185  0.0229                   5
+inside peak       0.0869  0.0858  0.0705  0.0931  0.0855                   5
+<1 kb             0.0313  0.0293  0.0231  0.0215  0.0289                   5
+1-4 kb            0.0030  0.0044  0.0023 -0.0016  0.0040                   4
+none within 4 kb -0.0023 -0.0010  0.0012 -0.0033  0.0005                   2
+
+fold split, across_tumor_r: gap by seed on fold 0, and each network's own range over seeds
+                   seed 0  seed 1  seed 2  full range  noprobe range
+peak_set                                                           
+all               0.0200  0.0209  0.0168      0.0051         0.0074
+autosomes         0.0215  0.0228  0.0189      0.0055         0.0065
+inside peak       0.0869  0.0907  0.0796      0.0074         0.0147
+<1 kb             0.0313  0.0288  0.0205      0.0047         0.0084
+1-4 kb            0.0030  0.0011  0.0006      0.0015         0.0040
+none within 4 kb -0.0023 -0.0010 -0.0051      0.0072         0.0072
+
+type_fold split, within_type_r: gap (full - no probes) by fold, seed 0
+                   fold 0  fold 1  fold 2  fold 3  fold 4  folds with gap > 0
+peak_set                                                                    
+all               0.0171  0.0152  0.0321  0.0219  0.0197                   5
+autosomes         0.0162  0.0160  0.0371  0.0247  0.0239                   5
+inside peak       0.0911  0.0905  0.1185  0.0930  0.0954                   5
+<1 kb             0.0257  0.0337  0.0488  0.0427  0.0408                   5
+1-4 kb           -0.0009  0.0036  0.0172  0.0097  0.0029                   4
+none within 4 kb -0.0042 -0.0054  0.0101 -0.0002 -0.0020                   1
+
+type_fold split, within_type_r: gap by seed on fold 0, and each network's own range over seeds
+                   seed 0  seed 1  seed 2  full range  noprobe range
+peak_set                                                           
+all               0.0171  0.0156  0.0146      0.0073         0.0097
+autosomes         0.0162  0.0161  0.0157      0.0076         0.0081
+inside peak       0.0911  0.0788  0.0860      0.0101         0.0133
+<1 kb             0.0257  0.0272  0.0327      0.0126         0.0071
+1-4 kb           -0.0009  0.0016  0.0007      0.0061         0.0055
+none within 4 kb -0.0042 -0.0018 -0.0073      0.0074         0.0106
+
+type_fold split, across_tumor_r: gap (full - no probes) by fold, seed 0
+                   fold 0  fold 1  fold 2  fold 3  fold 4  folds with gap > 0
+peak_set                                                                    
+all               0.0164  0.0297  0.0290  0.0234  0.0124                   5
+autosomes         0.0186  0.0313  0.0342  0.0275  0.0165                   5
+inside peak       0.0933  0.1112  0.1203  0.1093  0.1091                   5
+<1 kb             0.0244  0.0578  0.0493  0.0452  0.0329                   5
+1-4 kb            0.0015  0.0101  0.0104  0.0051 -0.0006                   4
+none within 4 kb -0.0072  0.0036  0.0032 -0.0061 -0.0228                   2
+
+type_fold split, across_tumor_r: gap by seed on fold 0, and each network's own range over seeds
+                   seed 0  seed 1  seed 2  full range  noprobe range
+peak_set                                                           
+all               0.0164  0.0243  0.0219      0.0118         0.0063
+autosomes         0.0186  0.0208  0.0190      0.0139         0.0135
+inside peak       0.0933  0.0887  0.0835      0.0150         0.0225
+<1 kb             0.0244  0.0401  0.0423      0.0161         0.0034
+1-4 kb            0.0015  0.0078  0.0086      0.0070         0.0012
+none within 4 kb -0.0072  0.0045 -0.0008      0.0116         0.0060
+
+Read the 'none within 4 kb' row as the noise floor (same input to both networks).
+
+ratios of within-cancer-type r on autosomal test peaks:
+     split                                                     ratio  value  ci_lo  ci_hi
+     fold                               simple features / embedding  0.300  0.170  0.431
+     fold                         simple features - 0.8 x embedding -0.068 -0.088 -0.050
+     fold                  predicted mean accessibility / embedding  0.141  0.051  0.229
+     fold        RNA-seq PCs / methylation PCs, shared linear model  0.905  0.791  1.013
+     fold composition scores / methylation PCs, shared linear model  0.300  0.191  0.416
+     fold                            methylation PCs / oracle, in r  0.512  0.456  0.564
+     fold                    methylation PCs / oracle, in r squared  0.262  0.208  0.318
+     fold              gain from methylation PCs / gain from oracle  0.378  0.306  0.428
+     fold               gain from quality scores / gain from oracle  0.237  0.201  0.276
+     fold gain from PCs and quality together / sum of the two gains  0.823  0.792  0.850
+type_fold                               simple features / embedding  0.365  0.249  0.510
+type_fold                         simple features - 0.8 x embedding -0.044 -0.059 -0.026
+type_fold                  predicted mean accessibility / embedding  0.231  0.119  0.311
+type_fold        RNA-seq PCs / methylation PCs, shared linear model  1.029  0.922  1.167
+type_fold composition scores / methylation PCs, shared linear model  0.240  0.158  0.396
+type_fold                            methylation PCs / oracle, in r  0.383  0.338  0.435
+type_fold                    methylation PCs / oracle, in r squared  0.146  0.114  0.189
+type_fold              gain from methylation PCs / gain from oracle  0.227  0.169  0.265
+type_fold               gain from quality scores / gain from oracle  0.287  0.257  0.324
+type_fold gain from PCs and quality together / sum of the two gains  0.766  0.736  0.802
+
+held-out patients, within-cancer-type r by minimum group size:
+ col     autosomes, groups >= 2 (n = 85) autosomes, groups >= 4 (n = 36) autosomes, groups >= 5 (n = 21) autosomes, inside peak, groups >= 2 (n = 85) autosomes, inside peak, groups >= 4 (n = 36) autosomes, inside peak, groups >= 5 (n = 21)
+model                                                                                                                                                                                                                                         
+CN               0.245 (0.223 to 0.270)          0.234 (0.200 to 0.266)          0.224 (0.180 to 0.266)                       0.317 (0.286 to 0.350)                       0.311 (0.264 to 0.361)                       0.310 (0.247 to 0.367)
+M1               0.080 (0.068 to 0.100)          0.076 (0.065 to 0.098)          0.072 (0.064 to 0.090)                       0.254 (0.226 to 0.283)                       0.246 (0.219 to 0.283)                       0.241 (0.209 to 0.278)
+M1pc             0.190 (0.165 to 0.212)          0.194 (0.163 to 0.223)          0.174 (0.141 to 0.204)                       0.296 (0.273 to 0.324)                       0.296 (0.264 to 0.329)                       0.282 (0.245 to 0.317)
+M1pccn           0.318 (0.289 to 0.347)          0.313 (0.274 to 0.351)          0.294 (0.238 to 0.342)                       0.471 (0.434 to 0.503)                       0.462 (0.415 to 0.507)                       0.455 (0.386 to 0.511)
+M1acc            0.370 (0.353 to 0.389)          0.381 (0.361 to 0.401)          0.361 (0.343 to 0.385)                       0.427 (0.410 to 0.450)                       0.433 (0.413 to 0.459)                       0.414 (0.395 to 0.447)
+Lemb             0.136 (0.118 to 0.158)          0.133 (0.110 to 0.156)          0.117 (0.095 to 0.145)                       0.146 (0.127 to 0.171)                       0.138 (0.116 to 0.166)                       0.126 (0.104 to 0.157)
+noseq            0.060 (0.052 to 0.077)          0.059 (0.050 to 0.078)          0.059 (0.050 to 0.079)                       0.246 (0.222 to 0.268)                       0.234 (0.205 to 0.268)                       0.228 (0.191 to 0.264)
+noprobe          0.123 (0.108 to 0.142)          0.119 (0.098 to 0.145)          0.098 (0.075 to 0.125)                       0.122 (0.101 to 0.144)                       0.120 (0.093 to 0.153)                       0.100 (0.071 to 0.135)
+nopc             0.079 (0.065 to 0.104)          0.082 (0.068 to 0.106)          0.076 (0.063 to 0.101)                       0.238 (0.212 to 0.269)                       0.234 (0.204 to 0.273)                       0.227 (0.194 to 0.266)
+full             0.146 (0.131 to 0.167)          0.140 (0.118 to 0.167)          0.118 (0.095 to 0.148)                       0.238 (0.213 to 0.259)                       0.224 (0.196 to 0.261)                       0.202 (0.173 to 0.243)
+fullcn           0.292 (0.266 to 0.317)          0.283 (0.247 to 0.316)          0.259 (0.209 to 0.301)                       0.430 (0.396 to 0.461)                       0.420 (0.375 to 0.463)                       0.406 (0.335 to 0.458)

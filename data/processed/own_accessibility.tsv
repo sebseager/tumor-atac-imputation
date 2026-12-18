@@ -1,0 +1,311 @@
+peaks	model	local_copy_number	cohort	metric	input_and_target	value	ci_lo	ci_hi	note
+validation	no kernel	no	all tumors	within_type_r	merged input, merged target	0.0751	NaN	NaN	MSE 0.38504
+validation	tumor-wide, across cancer types, rank 5	no	all tumors	within_type_r	merged input, merged target	0.2696	NaN	NaN	penalty per component 10, MSE 0.35417
+validation	tumor-wide, across cancer types, rank 10	no	all tumors	within_type_r	merged input, merged target	0.3664	NaN	NaN	penalty per component 10, MSE 0.32999
+validation	tumor-wide, across cancer types, rank 20	no	all tumors	within_type_r	merged input, merged target	0.4301	NaN	NaN	penalty per component 10, MSE 0.30850
+validation	tumor-wide, across cancer types, rank 50	no	all tumors	within_type_r	merged input, merged target	0.4812	NaN	NaN	penalty per component 10, MSE 0.29299
+validation	tumor-wide, across cancer types, rank 100	no	all tumors	within_type_r	merged input, merged target	0.5053	NaN	NaN	penalty per component 10, MSE 0.28683
+validation	tumor-wide, across cancer types, rank 200	no	all tumors	within_type_r	merged input, merged target	0.5145	NaN	NaN	penalty per component 10, MSE 0.28831
+validation	tumor-wide, across cancer types, rank full	no	all tumors	within_type_r	merged input, merged target	0.5524	NaN	NaN	weight 3000, MSE 0.25329
+validation	tumor-wide, within cancer type, rank 5	no	all tumors	within_type_r	merged input, merged target	0.3343	NaN	NaN	penalty per component 1, MSE 0.33882
+validation	tumor-wide, within cancer type, rank 10	no	all tumors	within_type_r	merged input, merged target	0.4052	NaN	NaN	penalty per component 1, MSE 0.31558
+validation	tumor-wide, within cancer type, rank 20	no	all tumors	within_type_r	merged input, merged target	0.4445	NaN	NaN	penalty per component 1, MSE 0.30152
+validation	tumor-wide, within cancer type, rank 50	no	all tumors	within_type_r	merged input, merged target	0.4898	NaN	NaN	penalty per component 10, MSE 0.28588
+validation	tumor-wide, within cancer type, rank 100	no	all tumors	within_type_r	merged input, merged target	0.5153	NaN	NaN	penalty per component 10, MSE 0.27655
+validation	tumor-wide, within cancer type, rank 200	no	all tumors	within_type_r	merged input, merged target	0.5286	NaN	NaN	penalty per component 10, MSE 0.27105
+validation	tumor-wide, within cancer type, rank full	no	all tumors	within_type_r	merged input, merged target	0.5396	NaN	NaN	weight 10, MSE 0.26728
+validation	landmarks, across cancer types, K = 100	no	all tumors	within_type_r	merged input, merged target	0.3511	NaN	NaN	weight 0.3, MSE 0.33811
+validation	landmarks, across cancer types, K = 1000	no	all tumors	within_type_r	merged input, merged target	0.4746	NaN	NaN	weight 3, MSE 0.29374
+validation	landmarks, across cancer types, K = 10000	no	all tumors	within_type_r	merged input, merged target	0.5352	NaN	NaN	weight 3000, MSE 0.26120
+validation	landmarks, within cancer type, K = 100	no	all tumors	within_type_r	merged input, merged target	0.3475	NaN	NaN	weight 0.3, MSE 0.33874
+validation	landmarks, within cancer type, K = 1000	no	all tumors	within_type_r	merged input, merged target	0.4780	NaN	NaN	weight 1, MSE 0.29251
+validation	landmarks, within cancer type, K = 10000	no	all tumors	within_type_r	merged input, merged target	0.5276	NaN	NaN	weight 3, MSE 0.27185
+validation	regional, within 10 kb	no	all tumors	within_type_r	merged input, merged target	0.6953	NaN	NaN	thetas (300, 0, 0), MSE 0.18799
+validation	regional, within 100 kb	no	all tumors	within_type_r	merged input, merged target	0.7076	NaN	NaN	thetas (300, 300, 0), MSE 0.18200
+validation	regional, within 1000 kb	no	all tumors	within_type_r	merged input, merged target	0.7087	NaN	NaN	thetas (300, 300, 300), MSE 0.18130
+validation	no kernel	yes	all tumors	within_type_r	merged input, merged target	0.2266	NaN	NaN	MSE 0.36910
+validation	tumor-wide, across cancer types, rank 5	yes	all tumors	within_type_r	merged input, merged target	0.3534	NaN	NaN	penalty per component 10, MSE 0.33885
+validation	tumor-wide, across cancer types, rank 10	yes	all tumors	within_type_r	merged input, merged target	0.4306	NaN	NaN	penalty per component 10, MSE 0.31516
+validation	tumor-wide, across cancer types, rank 20	yes	all tumors	within_type_r	merged input, merged target	0.4891	NaN	NaN	penalty per component 10, MSE 0.29364
+validation	tumor-wide, across cancer types, rank 50	yes	all tumors	within_type_r	merged input, merged target	0.5337	NaN	NaN	penalty per component 10, MSE 0.27820
+validation	tumor-wide, across cancer types, rank 100	yes	all tumors	within_type_r	merged input, merged target	0.5517	NaN	NaN	penalty per component 10, MSE 0.27295
+validation	tumor-wide, across cancer types, rank 200	yes	all tumors	within_type_r	merged input, merged target	0.5490	NaN	NaN	penalty per component 10, MSE 0.27802
+validation	tumor-wide, across cancer types, rank full	yes	all tumors	within_type_r	merged input, merged target	0.5786	NaN	NaN	weight 30, MSE 0.25243
+validation	tumor-wide, within cancer type, rank 5	yes	all tumors	within_type_r	merged input, merged target	0.4055	NaN	NaN	penalty per component 0.1, MSE 0.32356
+validation	tumor-wide, within cancer type, rank 10	yes	all tumors	within_type_r	merged input, merged target	0.4654	NaN	NaN	penalty per component 0.1, MSE 0.30062
+validation	tumor-wide, within cancer type, rank 20	yes	all tumors	within_type_r	merged input, merged target	0.5006	NaN	NaN	penalty per component 1, MSE 0.28690
+validation	tumor-wide, within cancer type, rank 50	yes	all tumors	within_type_r	merged input, merged target	0.5393	NaN	NaN	penalty per component 10, MSE 0.27160
+validation	tumor-wide, within cancer type, rank 100	yes	all tumors	within_type_r	merged input, merged target	0.5595	NaN	NaN	penalty per component 10, MSE 0.26334
+validation	tumor-wide, within cancer type, rank 200	yes	all tumors	within_type_r	merged input, merged target	0.5584	NaN	NaN	penalty per component 10, MSE 0.26247
+validation	tumor-wide, within cancer type, rank full	yes	all tumors	within_type_r	merged input, merged target	0.5799	NaN	NaN	weight 3, MSE 0.25557
+validation	landmarks, across cancer types, K = 100	yes	all tumors	within_type_r	merged input, merged target	0.4179	NaN	NaN	weight 0.3, MSE 0.32294
+validation	landmarks, across cancer types, K = 1000	yes	all tumors	within_type_r	merged input, merged target	0.5211	NaN	NaN	weight 3, MSE 0.27958
+validation	landmarks, across cancer types, K = 10000	yes	all tumors	within_type_r	merged input, merged target	0.5720	NaN	NaN	weight 10, MSE 0.25694
+validation	landmarks, within cancer type, K = 100	yes	all tumors	within_type_r	merged input, merged target	0.4127	NaN	NaN	weight 0.3, MSE 0.32334
+validation	landmarks, within cancer type, K = 1000	yes	all tumors	within_type_r	merged input, merged target	0.5255	NaN	NaN	weight 1, MSE 0.27848
+validation	landmarks, within cancer type, K = 10000	yes	all tumors	within_type_r	merged input, merged target	0.5708	NaN	NaN	weight 3, MSE 0.25904
+validation	regional, within 10 kb	yes	all tumors	within_type_r	merged input, merged target	0.6949	NaN	NaN	thetas (3, 0, 0), MSE 0.19449
+validation	regional, within 100 kb	yes	all tumors	within_type_r	merged input, merged target	0.7052	NaN	NaN	thetas (3, 3, 0), MSE 0.18892
+validation	regional, within 1000 kb	yes	all tumors	within_type_r	merged input, merged target	0.7062	NaN	NaN	thetas (3, 3, 3), MSE 0.18817
+test	no kernel (probes)	no	all tumors	within_type_r	merged input, merged target	0.0799	0.0680	0.0993	
+test	no kernel (probes)	no	all tumors	within_type_cn_r	merged input, merged target	0.0710	0.0605	0.0895	
+test	no kernel (probes)	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.1319	0.0875	0.1967	
+test	no kernel (probes)	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.1194	0.0797	0.1768	
+test	no kernel (probes)	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.0531	0.0437	0.0621	
+test	no kernel (probes)	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.0737	0.0650	0.0943	
+test	tumor-wide, across cancer types, rank 5	no	all tumors	within_type_r	merged input, merged target	0.2622	0.2430	0.2823	weight 0.5
+test	tumor-wide, across cancer types, rank 5	no	all tumors	within_type_cn_r	merged input, merged target	0.2569	0.2401	0.2759	weight 0.5
+test	tumor-wide, across cancer types, rank 5	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.2707	0.2314	0.3133	weight 0.5
+test	tumor-wide, across cancer types, rank 5	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.2615	0.2342	0.2993	weight 0.5
+test	tumor-wide, across cancer types, rank 5	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.1509	0.1295	0.1733	weight 0.5
+test	tumor-wide, across cancer types, rank 5	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.2390	0.2189	0.2587	weight 0.5
+test	tumor-wide, across cancer types, rank 5	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.2392	0.2185	0.2587	weight 0.5
+test	tumor-wide, across cancer types, rank 5	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.1515	0.1293	0.1740	weight 0.5
+test	tumor-wide, across cancer types, rank 10	no	all tumors	within_type_r	merged input, merged target	0.3573	0.3387	0.3766	weight 1
+test	tumor-wide, across cancer types, rank 10	no	all tumors	within_type_cn_r	merged input, merged target	0.3564	0.3408	0.3728	weight 1
+test	tumor-wide, across cancer types, rank 10	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.3711	0.3215	0.4280	weight 1
+test	tumor-wide, across cancer types, rank 10	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.3680	0.3312	0.4158	weight 1
+test	tumor-wide, across cancer types, rank 10	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.2208	0.1978	0.2451	weight 1
+test	tumor-wide, across cancer types, rank 10	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.3228	0.3039	0.3401	weight 1
+test	tumor-wide, across cancer types, rank 10	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.3194	0.3007	0.3367	weight 1
+test	tumor-wide, across cancer types, rank 10	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.2191	0.1958	0.2422	weight 1
+test	tumor-wide, across cancer types, rank 20	no	all tumors	within_type_r	merged input, merged target	0.4267	0.4077	0.4437	weight 2
+test	tumor-wide, across cancer types, rank 20	no	all tumors	within_type_cn_r	merged input, merged target	0.4314	0.4169	0.4464	weight 2
+test	tumor-wide, across cancer types, rank 20	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.4256	0.3717	0.4832	weight 2
+test	tumor-wide, across cancer types, rank 20	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4293	0.3918	0.4765	weight 2
+test	tumor-wide, across cancer types, rank 20	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.2878	0.2645	0.3128	weight 2
+test	tumor-wide, across cancer types, rank 20	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.3846	0.3647	0.4017	weight 2
+test	tumor-wide, across cancer types, rank 20	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.3797	0.3596	0.3973	weight 2
+test	tumor-wide, across cancer types, rank 20	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.2832	0.2593	0.3086	weight 2
+test	tumor-wide, across cancer types, rank 50	no	all tumors	within_type_r	merged input, merged target	0.4773	0.4616	0.4916	weight 5
+test	tumor-wide, across cancer types, rank 50	no	all tumors	within_type_cn_r	merged input, merged target	0.4793	0.4646	0.4914	weight 5
+test	tumor-wide, across cancer types, rank 50	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.4758	0.4339	0.5233	weight 5
+test	tumor-wide, across cancer types, rank 50	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4756	0.4456	0.5139	weight 5
+test	tumor-wide, across cancer types, rank 50	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.3468	0.3248	0.3690	weight 5
+test	tumor-wide, across cancer types, rank 50	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.4321	0.4152	0.4469	weight 5
+test	tumor-wide, across cancer types, rank 50	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4247	0.4076	0.4398	weight 5
+test	tumor-wide, across cancer types, rank 50	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.3398	0.3178	0.3621	weight 5
+test	tumor-wide, across cancer types, rank 100	no	all tumors	within_type_r	merged input, merged target	0.5016	0.4856	0.5151	weight 10
+test	tumor-wide, across cancer types, rank 100	no	all tumors	within_type_cn_r	merged input, merged target	0.4998	0.4859	0.5117	weight 10
+test	tumor-wide, across cancer types, rank 100	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.4954	0.4581	0.5395	weight 10
+test	tumor-wide, across cancer types, rank 100	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4917	0.4642	0.5294	weight 10
+test	tumor-wide, across cancer types, rank 100	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.3738	0.3521	0.3948	weight 10
+test	tumor-wide, across cancer types, rank 100	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.4545	0.4374	0.4698	weight 10
+test	tumor-wide, across cancer types, rank 100	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4453	0.4279	0.4605	weight 10
+test	tumor-wide, across cancer types, rank 100	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.3643	0.3424	0.3849	weight 10
+test	tumor-wide, across cancer types, rank 200	no	all tumors	within_type_r	merged input, merged target	0.5089	0.4932	0.5224	weight 20
+test	tumor-wide, across cancer types, rank 200	no	all tumors	within_type_cn_r	merged input, merged target	0.5058	0.4917	0.5185	weight 20
+test	tumor-wide, across cancer types, rank 200	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5030	0.4640	0.5494	weight 20
+test	tumor-wide, across cancer types, rank 200	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4977	0.4723	0.5327	weight 20
+test	tumor-wide, across cancer types, rank 200	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.3807	0.3592	0.4011	weight 20
+test	tumor-wide, across cancer types, rank 200	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.4630	0.4454	0.4783	weight 20
+test	tumor-wide, across cancer types, rank 200	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4542	0.4365	0.4691	weight 20
+test	tumor-wide, across cancer types, rank 200	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.3699	0.3499	0.3891	weight 20
+test	tumor-wide, across cancer types, rank full	no	all tumors	within_type_r	merged input, merged target	0.5435	0.5275	0.5586	weight 3000; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	no	all tumors	within_type_cn_r	merged input, merged target	0.5419	0.5284	0.5563	weight 3000; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5186	0.4832	0.5653	weight 3000; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.5161	0.4931	0.5516	weight 3000; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.4202	0.3958	0.4448	weight 3000; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.4915	0.4743	0.5071	weight 3000; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4827	0.4650	0.4983	weight 3000; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.4112	0.3878	0.4343	weight 3000; the tumor-wide bound
+test	landmarks, across cancer types, K = 100	no	all tumors	within_type_r	merged input, merged target	0.3488	0.3282	0.3681	weight 0.3
+test	landmarks, across cancer types, K = 100	no	all tumors	within_type_cn_r	merged input, merged target	0.3475	0.3299	0.3641	weight 0.3
+test	landmarks, across cancer types, K = 100	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.3427	0.2886	0.4011	weight 0.3
+test	landmarks, across cancer types, K = 100	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.3449	0.3036	0.3915	weight 0.3
+test	landmarks, across cancer types, K = 100	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.1991	0.1801	0.2176	weight 0.3
+test	landmarks, across cancer types, K = 100	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.3166	0.2960	0.3361	weight 0.3
+test	landmarks, across cancer types, K = 100	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.2905	0.2701	0.3101	weight 0.3
+test	landmarks, across cancer types, K = 100	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.1774	0.1573	0.1972	weight 0.3
+test	landmarks, across cancer types, K = 1000	no	all tumors	within_type_r	merged input, merged target	0.4708	0.4528	0.4860	weight 3
+test	landmarks, across cancer types, K = 1000	no	all tumors	within_type_cn_r	merged input, merged target	0.4684	0.4539	0.4826	weight 3
+test	landmarks, across cancer types, K = 1000	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.4573	0.4152	0.5053	weight 3
+test	landmarks, across cancer types, K = 1000	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4553	0.4261	0.4956	weight 3
+test	landmarks, across cancer types, K = 1000	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.3357	0.3113	0.3587	weight 3
+test	landmarks, across cancer types, K = 1000	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.4278	0.4083	0.4444	weight 3
+test	landmarks, across cancer types, K = 1000	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4045	0.3850	0.4204	weight 3
+test	landmarks, across cancer types, K = 1000	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.3060	0.2819	0.3301	weight 3
+test	landmarks, across cancer types, K = 10000	no	all tumors	within_type_r	merged input, merged target	0.5276	0.5109	0.5427	weight 3000
+test	landmarks, across cancer types, K = 10000	no	all tumors	within_type_cn_r	merged input, merged target	0.5262	0.5115	0.5403	weight 3000
+test	landmarks, across cancer types, K = 10000	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5015	0.4590	0.5506	weight 3000
+test	landmarks, across cancer types, K = 10000	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4994	0.4729	0.5354	weight 3000
+test	landmarks, across cancer types, K = 10000	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.3947	0.3703	0.4200	weight 3000
+test	landmarks, across cancer types, K = 10000	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.4766	0.4588	0.4920	weight 3000
+test	landmarks, across cancer types, K = 10000	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4657	0.4481	0.4822	weight 3000
+test	landmarks, across cancer types, K = 10000	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.3858	0.3625	0.4091	weight 3000
+test	regional, within 10 kb	no	all tumors	within_type_r	merged input, merged target	0.7019	0.6907	0.7126	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 0, 0)
+test	regional, within 10 kb	no	all tumors	within_type_cn_r	merged input, merged target	0.6743	0.6637	0.6848	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 0, 0)
+test	regional, within 10 kb	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.7204	0.6984	0.7500	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 0, 0)
+test	regional, within 10 kb	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.6732	0.6541	0.7015	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 0, 0)
+test	regional, within 10 kb	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.6753	0.6619	0.6884	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 0, 0)
+test	regional, within 10 kb	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.6425	0.6264	0.6564	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 0, 0)
+test	regional, within 10 kb	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.6187	0.6005	0.6338	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 0, 0)
+test	regional, within 10 kb	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.6331	0.6175	0.6475	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 0, 0)
+test	regional, within 100 kb	no	all tumors	within_type_r	merged input, merged target	0.7148	0.7043	0.7255	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 0)
+test	regional, within 100 kb	no	all tumors	within_type_cn_r	merged input, merged target	0.6855	0.6752	0.6962	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 0)
+test	regional, within 100 kb	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.7356	0.7141	0.7654	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 0)
+test	regional, within 100 kb	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.6850	0.6661	0.7125	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 0)
+test	regional, within 100 kb	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.6983	0.6859	0.7112	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 0)
+test	regional, within 100 kb	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.6551	0.6387	0.6695	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 0)
+test	regional, within 100 kb	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.6356	0.6170	0.6511	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 0)
+test	regional, within 100 kb	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.6605	0.6457	0.6747	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 0)
+test	regional, within 1000 kb	no	all tumors	within_type_r	merged input, merged target	0.7164	0.7060	0.7275	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 300)
+test	regional, within 1000 kb	no	all tumors	within_type_cn_r	merged input, merged target	0.6866	0.6764	0.6972	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 300)
+test	regional, within 1000 kb	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.7375	0.7167	0.7671	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 300)
+test	regional, within 1000 kb	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.6857	0.6671	0.7133	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 300)
+test	regional, within 1000 kb	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.7012	0.6886	0.7141	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 300)
+test	regional, within 1000 kb	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.6567	0.6401	0.6710	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 300)
+test	regional, within 1000 kb	no	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.6375	0.6191	0.6534	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 300)
+test	regional, within 1000 kb	no	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.6645	0.6496	0.6788	tumor-wide ('across cancer types', 'full', 'all'), thetas (300, 300, 300)
+test	no kernel (probes + copy number)	yes	all tumors	within_type_r	merged input, merged target	0.2631	0.2422	0.2889	
+test	no kernel (probes + copy number)	yes	all tumors	within_type_cn_r	merged input, merged target	0.0357	0.0252	0.0572	
+test	no kernel (probes + copy number)	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.3671	0.3267	0.4239	
+test	no kernel (probes + copy number)	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.0677	0.0374	0.1267	
+test	no kernel (probes + copy number)	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.1331	0.1122	0.1524	
+test	no kernel (probes + copy number)	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.2413	0.2202	0.2687	
+test	tumor-wide, across cancer types, rank 5	yes	all tumors	within_type_r	merged input, merged target	0.3730	0.3472	0.3970	weight 0.5
+test	tumor-wide, across cancer types, rank 5	yes	all tumors	within_type_cn_r	merged input, merged target	0.2446	0.2278	0.2652	weight 0.5
+test	tumor-wide, across cancer types, rank 5	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.4369	0.3983	0.4826	weight 0.5
+test	tumor-wide, across cancer types, rank 5	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.2368	0.2113	0.2793	weight 0.5
+test	tumor-wide, across cancer types, rank 5	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.2278	0.1984	0.2555	weight 0.5
+test	tumor-wide, across cancer types, rank 5	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.3408	0.3143	0.3685	weight 0.5
+test	tumor-wide, across cancer types, rank 5	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.3406	0.3140	0.3679	weight 0.5
+test	tumor-wide, across cancer types, rank 5	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.2288	0.1994	0.2568	weight 0.5
+test	tumor-wide, across cancer types, rank 10	yes	all tumors	within_type_r	merged input, merged target	0.4475	0.4264	0.4664	weight 1
+test	tumor-wide, across cancer types, rank 10	yes	all tumors	within_type_cn_r	merged input, merged target	0.3530	0.3358	0.3688	weight 1
+test	tumor-wide, across cancer types, rank 10	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5034	0.4641	0.5549	weight 1
+test	tumor-wide, across cancer types, rank 10	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.3585	0.3208	0.4079	weight 1
+test	tumor-wide, across cancer types, rank 10	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.2952	0.2663	0.3251	weight 1
+test	tumor-wide, across cancer types, rank 10	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.4057	0.3822	0.4265	weight 1
+test	tumor-wide, across cancer types, rank 10	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4029	0.3796	0.4235	weight 1
+test	tumor-wide, across cancer types, rank 10	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.2938	0.2655	0.3231	weight 1
+test	tumor-wide, across cancer types, rank 20	yes	all tumors	within_type_r	merged input, merged target	0.5058	0.4861	0.5224	weight 2
+test	tumor-wide, across cancer types, rank 20	yes	all tumors	within_type_cn_r	merged input, merged target	0.4307	0.4151	0.4460	weight 2
+test	tumor-wide, across cancer types, rank 20	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5448	0.5073	0.5943	weight 2
+test	tumor-wide, across cancer types, rank 20	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4236	0.3861	0.4734	weight 2
+test	tumor-wide, across cancer types, rank 20	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.3646	0.3372	0.3925	weight 2
+test	tumor-wide, across cancer types, rank 20	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.4579	0.4356	0.4781	weight 2
+test	tumor-wide, across cancer types, rank 20	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4534	0.4311	0.4741	weight 2
+test	tumor-wide, across cancer types, rank 20	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.3603	0.3322	0.3888	weight 2
+test	tumor-wide, across cancer types, rank 50	yes	all tumors	within_type_r	merged input, merged target	0.5481	0.5310	0.5611	weight 5
+test	tumor-wide, across cancer types, rank 50	yes	all tumors	within_type_cn_r	merged input, merged target	0.4848	0.4702	0.4973	weight 5
+test	tumor-wide, across cancer types, rank 50	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5775	0.5475	0.6195	weight 5
+test	tumor-wide, across cancer types, rank 50	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4764	0.4481	0.5146	weight 5
+test	tumor-wide, across cancer types, rank 50	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.4203	0.3952	0.4446	weight 5
+test	tumor-wide, across cancer types, rank 50	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.4970	0.4781	0.5141	weight 5
+test	tumor-wide, across cancer types, rank 50	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4913	0.4717	0.5089	weight 5
+test	tumor-wide, across cancer types, rank 50	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.4134	0.3880	0.4379	weight 5
+test	tumor-wide, across cancer types, rank 100	yes	all tumors	within_type_r	merged input, merged target	0.5635	0.5477	0.5756	weight 10
+test	tumor-wide, across cancer types, rank 100	yes	all tumors	within_type_cn_r	merged input, merged target	0.5062	0.4930	0.5187	weight 10
+test	tumor-wide, across cancer types, rank 100	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5874	0.5592	0.6251	weight 10
+test	tumor-wide, across cancer types, rank 100	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4957	0.4711	0.5305	weight 10
+test	tumor-wide, across cancer types, rank 100	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.4414	0.4189	0.4629	weight 10
+test	tumor-wide, across cancer types, rank 100	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.5121	0.4935	0.5283	weight 10
+test	tumor-wide, across cancer types, rank 100	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.5056	0.4871	0.5223	weight 10
+test	tumor-wide, across cancer types, rank 100	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.4328	0.4089	0.4551	weight 10
+test	tumor-wide, across cancer types, rank 200	yes	all tumors	within_type_r	merged input, merged target	0.5560	0.5416	0.5685	weight 20
+test	tumor-wide, across cancer types, rank 200	yes	all tumors	within_type_cn_r	merged input, merged target	0.5113	0.4976	0.5235	weight 20
+test	tumor-wide, across cancer types, rank 200	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5727	0.5448	0.6102	weight 20
+test	tumor-wide, across cancer types, rank 200	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.5019	0.4775	0.5353	weight 20
+test	tumor-wide, across cancer types, rank 200	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.4312	0.4117	0.4505	weight 20
+test	tumor-wide, across cancer types, rank 200	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.5063	0.4892	0.5218	weight 20
+test	tumor-wide, across cancer types, rank 200	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.5037	0.4858	0.5185	weight 20
+test	tumor-wide, across cancer types, rank 200	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.4243	0.4046	0.4430	weight 20
+test	tumor-wide, across cancer types, rank full	yes	all tumors	within_type_r	merged input, merged target	0.5830	0.5691	0.5946	weight 30; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	yes	all tumors	within_type_cn_r	merged input, merged target	0.5434	0.5298	0.5556	weight 30; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5894	0.5634	0.6262	weight 30; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.5263	0.5033	0.5600	weight 30; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.4685	0.4483	0.4895	weight 30; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.5291	0.5133	0.5437	weight 30; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.5221	0.5051	0.5369	weight 30; the tumor-wide bound
+test	tumor-wide, across cancer types, rank full	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.4562	0.4353	0.4764	weight 30; the tumor-wide bound
+test	landmarks, across cancer types, K = 100	yes	all tumors	within_type_r	merged input, merged target	0.4360	0.4160	0.4558	weight 0.3
+test	landmarks, across cancer types, K = 100	yes	all tumors	within_type_cn_r	merged input, merged target	0.3445	0.3273	0.3610	weight 0.3
+test	landmarks, across cancer types, K = 100	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.4817	0.4427	0.5321	weight 0.3
+test	landmarks, across cancer types, K = 100	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.3322	0.2977	0.3782	weight 0.3
+test	landmarks, across cancer types, K = 100	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.2755	0.2502	0.3001	weight 0.3
+test	landmarks, across cancer types, K = 100	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.3962	0.3743	0.4183	weight 0.3
+test	landmarks, across cancer types, K = 100	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.3752	0.3532	0.3997	weight 0.3
+test	landmarks, across cancer types, K = 100	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.2553	0.2287	0.2815	weight 0.3
+test	landmarks, across cancer types, K = 1000	yes	all tumors	within_type_r	merged input, merged target	0.5368	0.5198	0.5511	weight 3
+test	landmarks, across cancer types, K = 1000	yes	all tumors	within_type_cn_r	merged input, merged target	0.4750	0.4603	0.4887	weight 3
+test	landmarks, across cancer types, K = 1000	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5559	0.5280	0.5991	weight 3
+test	landmarks, across cancer types, K = 1000	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.4578	0.4307	0.4965	weight 3
+test	landmarks, across cancer types, K = 1000	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.4054	0.3806	0.4290	weight 3
+test	landmarks, across cancer types, K = 1000	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.4877	0.4683	0.5056	weight 3
+test	landmarks, across cancer types, K = 1000	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.4682	0.4487	0.4870	weight 3
+test	landmarks, across cancer types, K = 1000	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.3782	0.3521	0.4037	weight 3
+test	landmarks, across cancer types, K = 10000	yes	all tumors	within_type_r	merged input, merged target	0.5817	0.5673	0.5936	weight 10
+test	landmarks, across cancer types, K = 10000	yes	all tumors	within_type_cn_r	merged input, merged target	0.5314	0.5185	0.5435	weight 10
+test	landmarks, across cancer types, K = 10000	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.5976	0.5720	0.6342	weight 10
+test	landmarks, across cancer types, K = 10000	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.5158	0.4918	0.5504	weight 10
+test	landmarks, across cancer types, K = 10000	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.4670	0.4460	0.4876	weight 10
+test	landmarks, across cancer types, K = 10000	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.5280	0.5108	0.5436	weight 10
+test	landmarks, across cancer types, K = 10000	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.5191	0.5009	0.5347	weight 10
+test	landmarks, across cancer types, K = 10000	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.4523	0.4309	0.4732	weight 10
+test	regional, within 10 kb	yes	all tumors	within_type_r	merged input, merged target	0.7014	0.6900	0.7121	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 0, 0)
+test	regional, within 10 kb	yes	all tumors	within_type_cn_r	merged input, merged target	0.6699	0.6589	0.6798	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 0, 0)
+test	regional, within 10 kb	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.7251	0.7041	0.7544	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 0, 0)
+test	regional, within 10 kb	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.6716	0.6537	0.6998	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 0, 0)
+test	regional, within 10 kb	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.6765	0.6639	0.6885	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 0, 0)
+test	regional, within 10 kb	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.6428	0.6260	0.6569	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 0, 0)
+test	regional, within 10 kb	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.6198	0.6015	0.6354	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 0, 0)
+test	regional, within 10 kb	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.6353	0.6200	0.6494	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 0, 0)
+test	regional, within 100 kb	yes	all tumors	within_type_r	merged input, merged target	0.7122	0.7013	0.7232	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 0)
+test	regional, within 100 kb	yes	all tumors	within_type_cn_r	merged input, merged target	0.6814	0.6710	0.6914	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 0)
+test	regional, within 100 kb	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.7368	0.7156	0.7655	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 0)
+test	regional, within 100 kb	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.6839	0.6660	0.7119	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 0)
+test	regional, within 100 kb	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.6957	0.6837	0.7076	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 0)
+test	regional, within 100 kb	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.6529	0.6361	0.6675	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 0)
+test	regional, within 100 kb	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.6332	0.6149	0.6487	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 0)
+test	regional, within 100 kb	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.6579	0.6433	0.6718	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 0)
+test	regional, within 1000 kb	yes	all tumors	within_type_r	merged input, merged target	0.7134	0.7029	0.7247	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 3)
+test	regional, within 1000 kb	yes	all tumors	within_type_cn_r	merged input, merged target	0.6828	0.6725	0.6929	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 3)
+test	regional, within 1000 kb	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.7376	0.7172	0.7666	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 3)
+test	regional, within 1000 kb	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.6851	0.6674	0.7123	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 3)
+test	regional, within 1000 kb	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.6981	0.6860	0.7101	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 3)
+test	regional, within 1000 kb	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.6543	0.6372	0.6688	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 3)
+test	regional, within 1000 kb	yes	tumors with two libraries	within_type_r	library 1 input, library 2 target	0.6348	0.6167	0.6506	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 3)
+test	regional, within 1000 kb	yes	tumors with two libraries	share of repeatable within-type variance explained	library 1 input, library 2 target	0.6613	0.6467	0.6751	tumor-wide ('across cancer types', 'full', 'all'), thetas (3, 3, 3)
+test	M1pc	no	all tumors	within_type_r	merged input, merged target	0.1896	0.1651	0.2117	reference
+test	M1pc	no	all tumors	within_type_cn_r	merged input, merged target	0.1795	0.1579	0.2006	reference
+test	M1pc	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.2646	0.1995	0.3240	reference
+test	M1pc	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.2384	0.1920	0.2905	reference
+test	M1pc	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.0971	0.0747	0.1168	reference
+test	M1pc	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.1765	0.1525	0.2002	reference
+test	M1pcqc	no	all tumors	within_type_r	merged input, merged target	0.2268	0.2042	0.2493	reference
+test	M1pcqc	no	all tumors	within_type_cn_r	merged input, merged target	0.2199	0.1997	0.2426	reference
+test	M1pcqc	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.3000	0.2344	0.3624	reference
+test	M1pcqc	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.2836	0.2332	0.3377	reference
+test	M1pcqc	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.1117	0.0894	0.1315	reference
+test	M1pcqc	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.2084	0.1868	0.2313	reference
+test	Km	no	all tumors	within_type_r	merged input, merged target	0.2728	0.2446	0.2970	reference
+test	Km	no	all tumors	within_type_cn_r	merged input, merged target	0.2444	0.2186	0.2667	reference
+test	Km	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.3329	0.2868	0.3751	reference
+test	Km	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.2942	0.2563	0.3328	reference
+test	Km	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.1446	0.1096	0.1740	reference
+test	Km	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.2577	0.2301	0.2825	reference
+test	Kmr	no	all tumors	within_type_r	merged input, merged target	0.2980	0.2694	0.3209	reference
+test	Kmr	no	all tumors	within_type_cn_r	merged input, merged target	0.2626	0.2370	0.2850	reference
+test	Kmr	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.3776	0.3405	0.4205	reference
+test	Kmr	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.3288	0.2970	0.3684	reference
+test	Kmr	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.1691	0.1370	0.1978	reference
+test	Kmr	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.2791	0.2486	0.3049	reference
+test	M1pccn	yes	all tumors	within_type_r	merged input, merged target	0.3183	0.2896	0.3461	reference
+test	M1pccn	yes	all tumors	within_type_cn_r	merged input, merged target	0.1641	0.1424	0.1878	reference
+test	M1pccn	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.4275	0.3830	0.4742	reference
+test	M1pccn	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.2174	0.1718	0.2686	reference
+test	M1pccn	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.1757	0.1454	0.2038	reference
+test	M1pccn	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.2941	0.2632	0.3245	reference
+test	Kmrcn	yes	all tumors	within_type_r	merged input, merged target	0.3746	0.3433	0.4020	reference
+test	Kmrcn	yes	all tumors	within_type_cn_r	merged input, merged target	0.2587	0.2324	0.2828	reference
+test	Kmrcn	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.4829	0.4450	0.5256	reference
+test	Kmrcn	yes	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.3236	0.2923	0.3626	reference
+test	Kmrcn	yes	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.2296	0.1915	0.2647	reference
+test	Kmrcn	yes	tumors with two libraries	within_type_r	merged input, library 2 target	0.3487	0.3146	0.3794	reference
+test	M1acc	no	all tumors	within_type_r	merged input, merged target	0.3704	0.3516	0.3890	reference
+test	M1acc	no	all tumors	within_type_cn_r	merged input, merged target	0.3689	0.3526	0.3845	reference
+test	M1acc	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_r	merged input, merged target	0.3845	0.3349	0.4380	reference
+test	M1acc	no	ATAC-seq fraction / array purity of 0.8 to 1.2	within_type_cn_r	merged input, merged target	0.3727	0.3342	0.4222	reference
+test	M1acc	no	tumors with two libraries	share of repeatable within-type variance explained	merged input, merged target	0.2509	0.2247	0.2778	reference
+test	M1acc	no	tumors with two libraries	within_type_r	merged input, library 2 target	0.3390	0.3193	0.3580	reference

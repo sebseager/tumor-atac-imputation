@@ -1,0 +1,529 @@
+peak_set	model	metric	median	ci_lo	ci_hi	n_peaks
+all	CN	within_type_cn_r	NaN	NaN	NaN	40426
+all	CN	across_peak_r	NaN	NaN	NaN	40426
+all	CN	across_peak_meansub_r	NaN	NaN	NaN	40426
+all	CN	across_tumor_r	0.1959	0.1788	0.2160	40426
+all	CN	within_type_r	0.2331	0.2098	0.2551	40426
+all	CN	within_type_r2	NaN	NaN	NaN	40426
+autosomes	CN	within_type_cn_r	NaN	NaN	NaN	36224
+autosomes	CN	across_peak_r	NaN	NaN	NaN	36224
+autosomes	CN	across_peak_meansub_r	NaN	NaN	NaN	36224
+autosomes	CN	across_tumor_r	0.2072	0.1897	0.2286	36224
+autosomes	CN	within_type_r	0.2446	0.2213	0.2701	36224
+autosomes	CN	within_type_r2	NaN	NaN	NaN	36224
+promoter	CN	within_type_cn_r	NaN	NaN	NaN	4222
+promoter	CN	across_peak_r	NaN	NaN	NaN	4222
+promoter	CN	across_peak_meansub_r	NaN	NaN	NaN	4222
+promoter	CN	across_tumor_r	0.2788	0.2540	0.3088	4222
+promoter	CN	within_type_r	0.3182	0.2863	0.3545	4222
+promoter	CN	within_type_r2	NaN	NaN	NaN	4222
+distal	CN	within_type_cn_r	NaN	NaN	NaN	36204
+distal	CN	across_peak_r	NaN	NaN	NaN	36204
+distal	CN	across_peak_meansub_r	NaN	NaN	NaN	36204
+distal	CN	across_tumor_r	0.1890	0.1725	0.2084	36204
+distal	CN	within_type_r	0.2254	0.2029	0.2473	36204
+distal	CN	within_type_r2	NaN	NaN	NaN	36204
+autosomes, inside peak	CN	within_type_cn_r	NaN	NaN	NaN	6648
+autosomes, inside peak	CN	across_peak_r	NaN	NaN	NaN	6648
+autosomes, inside peak	CN	across_peak_meansub_r	NaN	NaN	NaN	6648
+autosomes, inside peak	CN	across_tumor_r	0.2712	0.2463	0.3026	6648
+autosomes, inside peak	CN	within_type_r	0.3166	0.2843	0.3507	6648
+autosomes, inside peak	CN	within_type_r2	NaN	NaN	NaN	6648
+autosomes, <1 kb	CN	within_type_cn_r	NaN	NaN	NaN	6717
+autosomes, <1 kb	CN	across_peak_r	NaN	NaN	NaN	6717
+autosomes, <1 kb	CN	across_peak_meansub_r	NaN	NaN	NaN	6717
+autosomes, <1 kb	CN	across_tumor_r	0.2260	0.2049	0.2495	6717
+autosomes, <1 kb	CN	within_type_r	0.2682	0.2393	0.2943	6717
+autosomes, <1 kb	CN	within_type_r2	NaN	NaN	NaN	6717
+autosomes, 1-4 kb	CN	within_type_cn_r	NaN	NaN	NaN	6943
+autosomes, 1-4 kb	CN	across_peak_r	NaN	NaN	NaN	6943
+autosomes, 1-4 kb	CN	across_peak_meansub_r	NaN	NaN	NaN	6943
+autosomes, 1-4 kb	CN	across_tumor_r	0.2057	0.1860	0.2243	6943
+autosomes, 1-4 kb	CN	within_type_r	0.2415	0.2164	0.2663	6943
+autosomes, 1-4 kb	CN	within_type_r2	NaN	NaN	NaN	6943
+autosomes, none within 4 kb	CN	within_type_cn_r	NaN	NaN	NaN	15916
+autosomes, none within 4 kb	CN	across_peak_r	NaN	NaN	NaN	15916
+autosomes, none within 4 kb	CN	across_peak_meansub_r	NaN	NaN	NaN	15916
+autosomes, none within 4 kb	CN	across_tumor_r	0.1831	0.1669	0.2026	15916
+autosomes, none within 4 kb	CN	within_type_r	0.2155	0.1940	0.2387	15916
+autosomes, none within 4 kb	CN	within_type_r2	NaN	NaN	NaN	15916
+all	Km	within_type_cn_r	0.2538	0.2291	0.2761	40426
+all	Km	across_peak_r	0.9092	0.9038	0.9150	40426
+all	Km	across_peak_meansub_r	0.7063	0.6749	0.7239	40426
+all	Km	across_tumor_r	0.6081	0.5783	0.6305	40426
+all	Km	within_type_r	0.2784	0.2510	0.3016	40426
+all	Km	within_type_r2	0.0684	0.0478	0.0838	40426
+autosomes	Km	within_type_cn_r	0.2444	0.2186	0.2667	36224
+autosomes	Km	across_peak_r	0.9097	0.9036	0.9146	36224
+autosomes	Km	across_peak_meansub_r	0.7028	0.6738	0.7230	36224
+autosomes	Km	across_tumor_r	0.6043	0.5744	0.6267	36224
+autosomes	Km	within_type_r	0.2728	0.2446	0.2970	36224
+autosomes	Km	within_type_r2	0.0648	0.0441	0.0806	36224
+promoter	Km	within_type_cn_r	0.2802	0.2552	0.3105	4222
+promoter	Km	across_peak_r	0.9561	0.9533	0.9595	4222
+promoter	Km	across_peak_meansub_r	0.7011	0.6825	0.7269	4222
+promoter	Km	across_tumor_r	0.5898	0.5593	0.6145	4222
+promoter	Km	within_type_r	0.3347	0.3051	0.3633	4222
+promoter	Km	within_type_r2	0.1069	0.0838	0.1278	4222
+distal	Km	within_type_cn_r	0.2508	0.2256	0.2724	36204
+distal	Km	across_peak_r	0.8781	0.8720	0.8867	36204
+distal	Km	across_peak_meansub_r	0.7054	0.6756	0.7230	36204
+distal	Km	across_tumor_r	0.6100	0.5801	0.6322	36204
+distal	Km	within_type_r	0.2715	0.2442	0.2939	36204
+distal	Km	within_type_r2	0.0638	0.0434	0.0791	36204
+autosomes, inside peak	Km	within_type_cn_r	0.3123	0.2849	0.3414	6648
+autosomes, inside peak	Km	across_peak_r	0.9489	0.9460	0.9522	6648
+autosomes, inside peak	Km	across_peak_meansub_r	0.7158	0.6960	0.7322	6648
+autosomes, inside peak	Km	across_tumor_r	0.6096	0.5806	0.6361	6648
+autosomes, inside peak	Km	within_type_r	0.3578	0.3277	0.3852	6648
+autosomes, inside peak	Km	within_type_r2	0.1236	0.0982	0.1445	6648
+autosomes, <1 kb	Km	within_type_cn_r	0.2661	0.2392	0.2925	6717
+autosomes, <1 kb	Km	across_peak_r	0.8822	0.8739	0.8902	6717
+autosomes, <1 kb	Km	across_peak_meansub_r	0.7038	0.6780	0.7271	6717
+autosomes, <1 kb	Km	across_tumor_r	0.6151	0.5837	0.6401	6717
+autosomes, <1 kb	Km	within_type_r	0.2946	0.2660	0.3232	6717
+autosomes, <1 kb	Km	within_type_r2	0.0789	0.0550	0.0981	6717
+autosomes, 1-4 kb	Km	within_type_cn_r	0.2346	0.2104	0.2583	6943
+autosomes, 1-4 kb	Km	across_peak_r	0.8405	0.8297	0.8529	6943
+autosomes, 1-4 kb	Km	across_peak_meansub_r	0.6997	0.6767	0.7263	6943
+autosomes, 1-4 kb	Km	across_tumor_r	0.6100	0.5791	0.6319	6943
+autosomes, 1-4 kb	Km	within_type_r	0.2590	0.2330	0.2849	6943
+autosomes, 1-4 kb	Km	within_type_r2	0.0564	0.0365	0.0729	6943
+autosomes, none within 4 kb	Km	within_type_cn_r	0.2172	0.1894	0.2350	15916
+autosomes, none within 4 kb	Km	across_peak_r	0.8254	0.8146	0.8394	15916
+autosomes, none within 4 kb	Km	across_peak_meansub_r	0.6919	0.6713	0.7181	15916
+autosomes, none within 4 kb	Km	across_tumor_r	0.5944	0.5615	0.6157	15916
+autosomes, none within 4 kb	Km	within_type_r	0.2339	0.2050	0.2535	15916
+autosomes, none within 4 kb	Km	within_type_r2	0.0415	0.0220	0.0542	15916
+all	Kmcn	within_type_cn_r	0.2409	0.2162	0.2644	40426
+all	Kmcn	across_peak_r	0.9141	0.9100	0.9186	40426
+all	Kmcn	across_peak_meansub_r	0.7175	0.7012	0.7386	40426
+all	Kmcn	across_tumor_r	0.6385	0.6118	0.6589	40426
+all	Kmcn	within_type_r	0.3539	0.3255	0.3789	40426
+all	Kmcn	within_type_r2	0.1235	0.1015	0.1393	40426
+autosomes	Kmcn	within_type_cn_r	0.2330	0.2084	0.2564	36224
+autosomes	Kmcn	across_peak_r	0.9143	0.9097	0.9190	36224
+autosomes	Kmcn	across_peak_meansub_r	0.7171	0.7077	0.7386	36224
+autosomes	Kmcn	across_tumor_r	0.6383	0.6116	0.6590	36224
+autosomes	Kmcn	within_type_r	0.3576	0.3277	0.3843	36224
+autosomes	Kmcn	within_type_r2	0.1259	0.1024	0.1439	36224
+promoter	Kmcn	within_type_cn_r	0.2797	0.2531	0.3112	4222
+promoter	Kmcn	across_peak_r	0.9599	0.9581	0.9631	4222
+promoter	Kmcn	across_peak_meansub_r	0.7411	0.7253	0.7597	4222
+promoter	Kmcn	across_tumor_r	0.6656	0.6423	0.6868	4222
+promoter	Kmcn	within_type_r	0.4702	0.4353	0.5009	4222
+promoter	Kmcn	within_type_r2	0.2191	0.1850	0.2453	4222
+distal	Kmcn	within_type_cn_r	0.2365	0.2116	0.2594	36204
+distal	Kmcn	across_peak_r	0.8850	0.8783	0.8904	36204
+distal	Kmcn	across_peak_meansub_r	0.7153	0.6999	0.7372	36204
+distal	Kmcn	across_tumor_r	0.6343	0.6071	0.6551	36204
+distal	Kmcn	within_type_r	0.3432	0.3151	0.3669	36204
+distal	Kmcn	within_type_r2	0.1158	0.0945	0.1310	36204
+autosomes, inside peak	Kmcn	within_type_cn_r	0.3175	0.2895	0.3473	6648
+autosomes, inside peak	Kmcn	across_peak_r	0.9535	0.9507	0.9565	6648
+autosomes, inside peak	Kmcn	across_peak_meansub_r	0.7507	0.7376	0.7640	6648
+autosomes, inside peak	Kmcn	across_tumor_r	0.6759	0.6527	0.6967	6648
+autosomes, inside peak	Kmcn	within_type_r	0.4919	0.4557	0.5218	6648
+autosomes, inside peak	Kmcn	within_type_r2	0.2399	0.2027	0.2664	6648
+autosomes, <1 kb	Kmcn	within_type_cn_r	0.2594	0.2330	0.2866	6717
+autosomes, <1 kb	Kmcn	across_peak_r	0.8895	0.8836	0.8961	6717
+autosomes, <1 kb	Kmcn	across_peak_meansub_r	0.7278	0.7067	0.7469	6717
+autosomes, <1 kb	Kmcn	across_tumor_r	0.6466	0.6181	0.6680	6717
+autosomes, <1 kb	Kmcn	within_type_r	0.3894	0.3561	0.4180	6717
+autosomes, <1 kb	Kmcn	within_type_r2	0.1495	0.1220	0.1704	6717
+autosomes, 1-4 kb	Kmcn	within_type_cn_r	0.2197	0.1967	0.2446	6943
+autosomes, 1-4 kb	Kmcn	across_peak_r	0.8500	0.8409	0.8589	6943
+autosomes, 1-4 kb	Kmcn	across_peak_meansub_r	0.7180	0.6990	0.7367	6943
+autosomes, 1-4 kb	Kmcn	across_tumor_r	0.6343	0.6051	0.6540	6943
+autosomes, 1-4 kb	Kmcn	within_type_r	0.3408	0.3102	0.3659	6943
+autosomes, 1-4 kb	Kmcn	within_type_r2	0.1143	0.0916	0.1308	6943
+autosomes, none within 4 kb	Kmcn	within_type_cn_r	0.1993	0.1733	0.2185	15916
+autosomes, none within 4 kb	Kmcn	across_peak_r	0.8339	0.8251	0.8446	15916
+autosomes, none within 4 kb	Kmcn	across_peak_meansub_r	0.7065	0.6897	0.7272	15916
+autosomes, none within 4 kb	Kmcn	across_tumor_r	0.6162	0.5877	0.6358	15916
+autosomes, none within 4 kb	Kmcn	within_type_r	0.3074	0.2783	0.3310	15916
+autosomes, none within 4 kb	Kmcn	within_type_r2	0.0925	0.0723	0.1064	15916
+all	Kmr	within_type_cn_r	0.2696	0.2436	0.2918	40426
+all	Kmr	across_peak_r	0.9123	0.9070	0.9173	40426
+all	Kmr	across_peak_meansub_r	0.7107	0.6866	0.7289	40426
+all	Kmr	across_tumor_r	0.6167	0.5874	0.6390	40426
+all	Kmr	within_type_r	0.3004	0.2722	0.3230	40426
+all	Kmr	within_type_r2	0.0885	0.0701	0.1022	40426
+autosomes	Kmr	within_type_cn_r	0.2626	0.2370	0.2850	36224
+autosomes	Kmr	across_peak_r	0.9128	0.9077	0.9176	36224
+autosomes	Kmr	across_peak_meansub_r	0.7099	0.6876	0.7281	36224
+autosomes	Kmr	across_tumor_r	0.6135	0.5842	0.6362	36224
+autosomes	Kmr	within_type_r	0.2980	0.2694	0.3209	36224
+autosomes	Kmr	within_type_r2	0.0871	0.0682	0.1003	36224
+promoter	Kmr	within_type_cn_r	0.3025	0.2742	0.3294	4222
+promoter	Kmr	across_peak_r	0.9580	0.9552	0.9615	4222
+promoter	Kmr	across_peak_meansub_r	0.7111	0.6957	0.7386	4222
+promoter	Kmr	across_tumor_r	0.5989	0.5697	0.6252	4222
+promoter	Kmr	within_type_r	0.3666	0.3376	0.3914	4222
+promoter	Kmr	within_type_r2	0.1320	0.1097	0.1485	4222
+distal	Kmr	within_type_cn_r	0.2661	0.2397	0.2885	36204
+distal	Kmr	across_peak_r	0.8822	0.8766	0.8905	36204
+distal	Kmr	across_peak_meansub_r	0.7100	0.6840	0.7287	36204
+distal	Kmr	across_tumor_r	0.6188	0.5886	0.6407	36204
+distal	Kmr	within_type_r	0.2930	0.2649	0.3155	36204
+distal	Kmr	within_type_r2	0.0839	0.0651	0.0967	36204
+autosomes, inside peak	Kmr	within_type_cn_r	0.3312	0.3034	0.3598	6648
+autosomes, inside peak	Kmr	across_peak_r	0.9508	0.9477	0.9545	6648
+autosomes, inside peak	Kmr	across_peak_meansub_r	0.7270	0.7065	0.7446	6648
+autosomes, inside peak	Kmr	across_tumor_r	0.6200	0.5909	0.6458	6648
+autosomes, inside peak	Kmr	within_type_r	0.3858	0.3576	0.4142	6648
+autosomes, inside peak	Kmr	within_type_r2	0.1463	0.1238	0.1662	6648
+autosomes, <1 kb	Kmr	within_type_cn_r	0.2842	0.2579	0.3105	6717
+autosomes, <1 kb	Kmr	across_peak_r	0.8864	0.8794	0.8941	6717
+autosomes, <1 kb	Kmr	across_peak_meansub_r	0.7138	0.6853	0.7326	6717
+autosomes, <1 kb	Kmr	across_tumor_r	0.6255	0.5940	0.6493	6717
+autosomes, <1 kb	Kmr	within_type_r	0.3210	0.2916	0.3472	6717
+autosomes, <1 kb	Kmr	within_type_r2	0.1012	0.0804	0.1180	6717
+autosomes, 1-4 kb	Kmr	within_type_cn_r	0.2551	0.2284	0.2789	6943
+autosomes, 1-4 kb	Kmr	across_peak_r	0.8462	0.8340	0.8571	6943
+autosomes, 1-4 kb	Kmr	across_peak_meansub_r	0.7081	0.6854	0.7352	6943
+autosomes, 1-4 kb	Kmr	across_tumor_r	0.6190	0.5879	0.6414	6943
+autosomes, 1-4 kb	Kmr	within_type_r	0.2880	0.2594	0.3106	6943
+autosomes, 1-4 kb	Kmr	within_type_r2	0.0816	0.0622	0.0940	6943
+autosomes, none within 4 kb	Kmr	within_type_cn_r	0.2330	0.2050	0.2532	15916
+autosomes, none within 4 kb	Kmr	across_peak_r	0.8307	0.8199	0.8457	15916
+autosomes, none within 4 kb	Kmr	across_peak_meansub_r	0.6997	0.6789	0.7274	15916
+autosomes, none within 4 kb	Kmr	across_tumor_r	0.6030	0.5716	0.6244	15916
+autosomes, none within 4 kb	Kmr	within_type_r	0.2575	0.2278	0.2766	15916
+autosomes, none within 4 kb	Kmr	within_type_r2	0.0639	0.0459	0.0741	15916
+all	Kmrcn	within_type_cn_r	0.2649	0.2383	0.2880	40426
+all	Kmrcn	across_peak_r	0.9160	0.9117	0.9203	40426
+all	Kmrcn	across_peak_meansub_r	0.7232	0.7111	0.7491	40426
+all	Kmrcn	across_tumor_r	0.6454	0.6189	0.6656	40426
+all	Kmrcn	within_type_r	0.3699	0.3396	0.3960	40426
+all	Kmrcn	within_type_r2	0.1349	0.1109	0.1535	40426
+autosomes	Kmrcn	within_type_cn_r	0.2587	0.2324	0.2828	36224
+autosomes	Kmrcn	across_peak_r	0.9165	0.9127	0.9209	36224
+autosomes	Kmrcn	across_peak_meansub_r	0.7250	0.7114	0.7471	36224
+autosomes	Kmrcn	across_tumor_r	0.6455	0.6187	0.6656	36224
+autosomes	Kmrcn	within_type_r	0.3746	0.3433	0.4020	36224
+autosomes	Kmrcn	within_type_r2	0.1385	0.1125	0.1580	36224
+promoter	Kmrcn	within_type_cn_r	0.3018	0.2749	0.3292	4222
+promoter	Kmrcn	across_peak_r	0.9613	0.9584	0.9641	4222
+promoter	Kmrcn	across_peak_meansub_r	0.7486	0.7320	0.7650	4222
+promoter	Kmrcn	across_tumor_r	0.6710	0.6466	0.6913	4222
+promoter	Kmrcn	within_type_r	0.4803	0.4461	0.5116	4222
+promoter	Kmrcn	within_type_r2	0.2289	0.1940	0.2557	4222
+distal	Kmrcn	within_type_cn_r	0.2606	0.2338	0.2838	36204
+distal	Kmrcn	across_peak_r	0.8875	0.8820	0.8936	36204
+distal	Kmrcn	across_peak_meansub_r	0.7192	0.7093	0.7456	36204
+distal	Kmrcn	across_tumor_r	0.6418	0.6145	0.6621	36204
+distal	Kmrcn	within_type_r	0.3595	0.3291	0.3846	36204
+distal	Kmrcn	within_type_r2	0.1273	0.1036	0.1446	36204
+autosomes, inside peak	Kmrcn	within_type_cn_r	0.3329	0.3045	0.3606	6648
+autosomes, inside peak	Kmrcn	across_peak_r	0.9552	0.9516	0.9575	6648
+autosomes, inside peak	Kmrcn	across_peak_meansub_r	0.7576	0.7426	0.7664	6648
+autosomes, inside peak	Kmrcn	across_tumor_r	0.6794	0.6563	0.7006	6648
+autosomes, inside peak	Kmrcn	within_type_r	0.4987	0.4632	0.5286	6648
+autosomes, inside peak	Kmrcn	within_type_r2	0.2465	0.2100	0.2752	6648
+autosomes, <1 kb	Kmrcn	within_type_cn_r	0.2810	0.2540	0.3075	6717
+autosomes, <1 kb	Kmrcn	across_peak_r	0.8929	0.8863	0.8990	6717
+autosomes, <1 kb	Kmrcn	across_peak_meansub_r	0.7349	0.7152	0.7511	6717
+autosomes, <1 kb	Kmrcn	across_tumor_r	0.6522	0.6247	0.6744	6717
+autosomes, <1 kb	Kmrcn	within_type_r	0.4026	0.3672	0.4305	6717
+autosomes, <1 kb	Kmrcn	within_type_r2	0.1601	0.1297	0.1823	6717
+autosomes, 1-4 kb	Kmrcn	within_type_cn_r	0.2493	0.2234	0.2746	6943
+autosomes, 1-4 kb	Kmrcn	across_peak_r	0.8549	0.8435	0.8623	6943
+autosomes, 1-4 kb	Kmrcn	across_peak_meansub_r	0.7255	0.7047	0.7455	6943
+autosomes, 1-4 kb	Kmrcn	across_tumor_r	0.6423	0.6129	0.6616	6943
+autosomes, 1-4 kb	Kmrcn	within_type_r	0.3594	0.3280	0.3851	6943
+autosomes, 1-4 kb	Kmrcn	within_type_r2	0.1276	0.1030	0.1449	6943
+autosomes, none within 4 kb	Kmrcn	within_type_cn_r	0.2268	0.1996	0.2479	15916
+autosomes, none within 4 kb	Kmrcn	across_peak_r	0.8374	0.8290	0.8485	15916
+autosomes, none within 4 kb	Kmrcn	across_peak_meansub_r	0.7140	0.6925	0.7339	15916
+autosomes, none within 4 kb	Kmrcn	across_tumor_r	0.6243	0.5960	0.6442	15916
+autosomes, none within 4 kb	Kmrcn	within_type_r	0.3272	0.2958	0.3500	15916
+autosomes, none within 4 kb	Kmrcn	within_type_r2	0.1049	0.0810	0.1192	15916
+all	M1	within_type_cn_r	0.0681	0.0578	0.0870	40426
+all	M1	across_peak_r	0.9042	0.8974	0.9092	40426
+all	M1	across_peak_meansub_r	0.6775	0.6554	0.7091	40426
+all	M1	across_tumor_r	0.5698	0.5354	0.5946	40426
+all	M1	within_type_r	0.0756	0.0640	0.0954	40426
+all	M1	within_type_r2	0.0038	0.0010	0.0065	40426
+autosomes	M1	within_type_cn_r	0.0710	0.0605	0.0895	36224
+autosomes	M1	across_peak_r	0.9039	0.8986	0.9106	36224
+autosomes	M1	across_peak_meansub_r	0.6780	0.6550	0.7098	36224
+autosomes	M1	across_tumor_r	0.5679	0.5341	0.5933	36224
+autosomes	M1	within_type_r	0.0799	0.0680	0.0993	36224
+autosomes	M1	within_type_r2	0.0045	0.0014	0.0074	36224
+promoter	M1	within_type_cn_r	0.1722	0.1453	0.2006	4222
+promoter	M1	across_peak_r	0.9548	0.9511	0.9577	4222
+promoter	M1	across_peak_meansub_r	0.6844	0.6581	0.7059	4222
+promoter	M1	across_tumor_r	0.5484	0.5152	0.5753	4222
+promoter	M1	within_type_r	0.1943	0.1657	0.2240	4222
+promoter	M1	within_type_r2	0.0359	0.0218	0.0446	4222
+distal	M1	within_type_cn_r	0.0591	0.0493	0.0766	36204
+distal	M1	across_peak_r	0.8698	0.8607	0.8778	36204
+distal	M1	across_peak_meansub_r	0.6774	0.6536	0.7067	36204
+distal	M1	across_tumor_r	0.5721	0.5377	0.5967	36204
+distal	M1	within_type_r	0.0651	0.0540	0.0833	36204
+distal	M1	within_type_r2	0.0023	0.0000	0.0047	36204
+autosomes, inside peak	M1	within_type_cn_r	0.2367	0.2113	0.2624	6648
+autosomes, inside peak	M1	across_peak_r	0.9477	0.9420	0.9505	6648
+autosomes, inside peak	M1	across_peak_meansub_r	0.6941	0.6726	0.7181	6648
+autosomes, inside peak	M1	across_tumor_r	0.5773	0.5462	0.6036	6648
+autosomes, inside peak	M1	within_type_r	0.2538	0.2256	0.2788	6648
+autosomes, inside peak	M1	within_type_r2	0.0619	0.0455	0.0716	6648
+autosomes, <1 kb	M1	within_type_cn_r	0.1400	0.1255	0.1607	6717
+autosomes, <1 kb	M1	across_peak_r	0.8750	0.8665	0.8838	6717
+autosomes, <1 kb	M1	across_peak_meansub_r	0.6816	0.6499	0.7139	6717
+autosomes, <1 kb	M1	across_tumor_r	0.5829	0.5493	0.6094	6717
+autosomes, <1 kb	M1	within_type_r	0.1588	0.1405	0.1790	6717
+autosomes, <1 kb	M1	within_type_r2	0.0229	0.0153	0.0287	6717
+autosomes, 1-4 kb	M1	within_type_cn_r	0.0729	0.0610	0.0858	6943
+autosomes, 1-4 kb	M1	across_peak_r	0.8300	0.8163	0.8399	6943
+autosomes, 1-4 kb	M1	across_peak_meansub_r	0.6813	0.6459	0.7066	6943
+autosomes, 1-4 kb	M1	across_tumor_r	0.5727	0.5382	0.5988	6943
+autosomes, 1-4 kb	M1	within_type_r	0.0834	0.0710	0.0976	6943
+autosomes, 1-4 kb	M1	within_type_r2	0.0047	0.0009	0.0072	6943
+autosomes, none within 4 kb	M1	within_type_cn_r	0.0151	0.0053	0.0272	15916
+autosomes, none within 4 kb	M1	across_peak_r	0.8137	0.8026	0.8271	15916
+autosomes, none within 4 kb	M1	across_peak_meansub_r	0.6763	0.6389	0.7026	15916
+autosomes, none within 4 kb	M1	across_tumor_r	0.5536	0.5192	0.5805	15916
+autosomes, none within 4 kb	M1	within_type_r	0.0162	0.0056	0.0286	15916
+autosomes, none within 4 kb	M1	within_type_r2	-0.0016	-0.0032	-0.0006	15916
+all	M1pc	within_type_cn_r	0.1882	0.1664	0.2097	40426
+all	M1pc	across_peak_r	0.9058	0.8990	0.9132	40426
+all	M1pc	across_peak_meansub_r	0.6932	0.6670	0.7144	40426
+all	M1pc	across_tumor_r	0.5870	0.5559	0.6095	40426
+all	M1pc	within_type_r	0.1971	0.1734	0.2193	40426
+all	M1pc	within_type_r2	0.0374	0.0270	0.0456	40426
+autosomes	M1pc	within_type_cn_r	0.1795	0.1579	0.2006	36224
+autosomes	M1pc	across_peak_r	0.9062	0.8998	0.9127	36224
+autosomes	M1pc	across_peak_meansub_r	0.6920	0.6664	0.7144	36224
+autosomes	M1pc	across_tumor_r	0.5836	0.5522	0.6067	36224
+autosomes	M1pc	within_type_r	0.1896	0.1651	0.2117	36224
+autosomes	M1pc	within_type_r2	0.0346	0.0241	0.0425	36224
+promoter	M1pc	within_type_cn_r	0.2383	0.2127	0.2636	4222
+promoter	M1pc	across_peak_r	0.9558	0.9522	0.9587	4222
+promoter	M1pc	across_peak_meansub_r	0.6927	0.6677	0.7201	4222
+promoter	M1pc	across_tumor_r	0.5664	0.5329	0.5902	4222
+promoter	M1pc	within_type_r	0.2587	0.2292	0.2876	4222
+promoter	M1pc	within_type_r2	0.0650	0.0491	0.0775	4222
+distal	M1pc	within_type_cn_r	0.1834	0.1615	0.2038	36204
+distal	M1pc	across_peak_r	0.8741	0.8631	0.8835	36204
+distal	M1pc	across_peak_meansub_r	0.6931	0.6685	0.7131	36204
+distal	M1pc	across_tumor_r	0.5892	0.5581	0.6121	36204
+distal	M1pc	within_type_r	0.1910	0.1667	0.2117	36204
+distal	M1pc	within_type_r2	0.0352	0.0251	0.0428	36204
+autosomes, inside peak	M1pc	within_type_cn_r	0.2801	0.2566	0.3084	6648
+autosomes, inside peak	M1pc	across_peak_r	0.9485	0.9440	0.9516	6648
+autosomes, inside peak	M1pc	across_peak_meansub_r	0.7030	0.6893	0.7265	6648
+autosomes, inside peak	M1pc	across_tumor_r	0.5893	0.5605	0.6156	6648
+autosomes, inside peak	M1pc	within_type_r	0.2965	0.2724	0.3231	6648
+autosomes, inside peak	M1pc	within_type_r2	0.0858	0.0697	0.0991	6648
+autosomes, <1 kb	M1pc	within_type_cn_r	0.2131	0.1900	0.2379	6717
+autosomes, <1 kb	M1pc	across_peak_r	0.8788	0.8688	0.8860	6717
+autosomes, <1 kb	M1pc	across_peak_meansub_r	0.6961	0.6591	0.7159	6717
+autosomes, <1 kb	M1pc	across_tumor_r	0.5959	0.5653	0.6217	6717
+autosomes, <1 kb	M1pc	within_type_r	0.2274	0.2033	0.2510	6717
+autosomes, <1 kb	M1pc	within_type_r2	0.0504	0.0377	0.0601	6717
+autosomes, 1-4 kb	M1pc	within_type_cn_r	0.1692	0.1464	0.1874	6943
+autosomes, 1-4 kb	M1pc	across_peak_r	0.8334	0.8212	0.8476	6943
+autosomes, 1-4 kb	M1pc	across_peak_meansub_r	0.6939	0.6653	0.7173	6943
+autosomes, 1-4 kb	M1pc	across_tumor_r	0.5886	0.5577	0.6120	6943
+autosomes, 1-4 kb	M1pc	within_type_r	0.1787	0.1543	0.1986	6943
+autosomes, 1-4 kb	M1pc	within_type_r2	0.0304	0.0203	0.0376	6943
+autosomes, none within 4 kb	M1pc	within_type_cn_r	0.1415	0.1164	0.1586	15916
+autosomes, none within 4 kb	M1pc	across_peak_r	0.8195	0.8060	0.8335	15916
+autosomes, none within 4 kb	M1pc	across_peak_meansub_r	0.6887	0.6555	0.7096	15916
+autosomes, none within 4 kb	M1pc	across_tumor_r	0.5724	0.5402	0.5951	15916
+autosomes, none within 4 kb	M1pc	within_type_r	0.1443	0.1192	0.1634	15916
+autosomes, none within 4 kb	M1pc	within_type_r2	0.0194	0.0110	0.0254	15916
+all	M1pccn	within_type_cn_r	0.1725	0.1512	0.1953	40426
+all	M1pccn	across_peak_r	0.9112	0.9047	0.9173	40426
+all	M1pccn	across_peak_meansub_r	0.7063	0.6905	0.7312	40426
+all	M1pccn	across_tumor_r	0.6243	0.5981	0.6453	40426
+all	M1pccn	within_type_r	0.3130	0.2867	0.3393	40426
+all	M1pccn	within_type_r2	0.0956	0.0778	0.1099	40426
+autosomes	M1pccn	within_type_cn_r	0.1641	0.1424	0.1878	36224
+autosomes	M1pccn	across_peak_r	0.9106	0.9060	0.9166	36224
+autosomes	M1pccn	across_peak_meansub_r	0.7048	0.6912	0.7276	36224
+autosomes	M1pccn	across_tumor_r	0.6247	0.5990	0.6456	36224
+autosomes	M1pccn	within_type_r	0.3183	0.2896	0.3461	36224
+autosomes	M1pccn	within_type_r2	0.0991	0.0795	0.1150	36224
+promoter	M1pccn	within_type_cn_r	0.2309	0.2045	0.2585	4222
+promoter	M1pccn	across_peak_r	0.9594	0.9565	0.9625	4222
+promoter	M1pccn	across_peak_meansub_r	0.7292	0.7178	0.7454	4222
+promoter	M1pccn	across_tumor_r	0.6559	0.6341	0.6777	4222
+promoter	M1pccn	within_type_r	0.4428	0.4101	0.4785	4222
+promoter	M1pccn	within_type_r2	0.1939	0.1624	0.2210	4222
+distal	M1pccn	within_type_cn_r	0.1666	0.1450	0.1888	36204
+distal	M1pccn	across_peak_r	0.8810	0.8722	0.8889	36204
+distal	M1pccn	across_peak_meansub_r	0.7050	0.6857	0.7285	36204
+distal	M1pccn	across_tumor_r	0.6196	0.5935	0.6412	36204
+distal	M1pccn	within_type_r	0.3020	0.2754	0.3273	36204
+distal	M1pccn	within_type_r2	0.0891	0.0719	0.1025	36204
+autosomes, inside peak	M1pccn	within_type_cn_r	0.2773	0.2509	0.3051	6648
+autosomes, inside peak	M1pccn	across_peak_r	0.9520	0.9495	0.9551	6648
+autosomes, inside peak	M1pccn	across_peak_meansub_r	0.7414	0.7272	0.7561	6648
+autosomes, inside peak	M1pccn	across_tumor_r	0.6665	0.6441	0.6878	6648
+autosomes, inside peak	M1pccn	within_type_r	0.4708	0.4343	0.5011	6648
+autosomes, inside peak	M1pccn	within_type_r2	0.2196	0.1834	0.2444	6648
+autosomes, <1 kb	M1pccn	within_type_cn_r	0.2007	0.1777	0.2270	6717
+autosomes, <1 kb	M1pccn	across_peak_r	0.8854	0.8782	0.8926	6717
+autosomes, <1 kb	M1pccn	across_peak_meansub_r	0.7143	0.6951	0.7372	6717
+autosomes, <1 kb	M1pccn	across_tumor_r	0.6326	0.6079	0.6556	6717
+autosomes, <1 kb	M1pccn	within_type_r	0.3562	0.3241	0.3865	6717
+autosomes, <1 kb	M1pccn	within_type_r2	0.1253	0.1012	0.1441	6717
+autosomes, 1-4 kb	M1pccn	within_type_cn_r	0.1541	0.1314	0.1739	6943
+autosomes, 1-4 kb	M1pccn	across_peak_r	0.8445	0.8332	0.8539	6943
+autosomes, 1-4 kb	M1pccn	across_peak_meansub_r	0.7049	0.6876	0.7266	6943
+autosomes, 1-4 kb	M1pccn	across_tumor_r	0.6190	0.5922	0.6404	6943
+autosomes, 1-4 kb	M1pccn	within_type_r	0.3026	0.2728	0.3273	6943
+autosomes, 1-4 kb	M1pccn	within_type_r2	0.0898	0.0703	0.1036	6943
+autosomes, none within 4 kb	M1pccn	within_type_cn_r	0.1204	0.0978	0.1402	15916
+autosomes, none within 4 kb	M1pccn	across_peak_r	0.8270	0.8175	0.8396	15916
+autosomes, none within 4 kb	M1pccn	across_peak_meansub_r	0.6966	0.6784	0.7203	15916
+autosomes, none within 4 kb	M1pccn	across_tumor_r	0.5998	0.5723	0.6206	15916
+autosomes, none within 4 kb	M1pccn	within_type_r	0.2662	0.2371	0.2895	15916
+autosomes, none within 4 kb	M1pccn	within_type_r2	0.0696	0.0528	0.0806	15916
+all	M1acc	within_type_cn_r	0.3687	0.3518	0.3841	40426
+all	M1acc	across_peak_r	0.9178	0.9116	0.9234	40426
+all	M1acc	across_peak_meansub_r	0.7319	0.7081	0.7497	40426
+all	M1acc	across_tumor_r	0.6426	0.6167	0.6621	40426
+all	M1acc	within_type_r	0.3699	0.3514	0.3878	40426
+all	M1acc	within_type_r2	0.1333	0.1168	0.1453	40426
+autosomes	M1acc	within_type_cn_r	0.3689	0.3526	0.3845	36224
+autosomes	M1acc	across_peak_r	0.9175	0.9127	0.9239	36224
+autosomes	M1acc	across_peak_meansub_r	0.7326	0.7065	0.7517	36224
+autosomes	M1acc	across_tumor_r	0.6408	0.6148	0.6606	36224
+autosomes	M1acc	within_type_r	0.3704	0.3516	0.3890	36224
+autosomes	M1acc	within_type_r2	0.1337	0.1170	0.1462	36224
+promoter	M1acc	within_type_cn_r	0.4055	0.3849	0.4246	4222
+promoter	M1acc	across_peak_r	0.9604	0.9578	0.9636	4222
+promoter	M1acc	across_peak_meansub_r	0.7310	0.7038	0.7493	4222
+promoter	M1acc	across_tumor_r	0.6183	0.5935	0.6412	4222
+promoter	M1acc	within_type_r	0.4009	0.3810	0.4268	4222
+promoter	M1acc	within_type_r2	0.1577	0.1375	0.1780	4222
+distal	M1acc	within_type_cn_r	0.3640	0.3471	0.3795	36204
+distal	M1acc	across_peak_r	0.8898	0.8818	0.8969	36204
+distal	M1acc	across_peak_meansub_r	0.7315	0.7097	0.7514	36204
+distal	M1acc	across_tumor_r	0.6452	0.6193	0.6646	36204
+distal	M1acc	within_type_r	0.3654	0.3473	0.3831	36204
+distal	M1acc	within_type_r2	0.1303	0.1140	0.1417	36204
+autosomes, inside peak	M1acc	within_type_cn_r	0.4284	0.4121	0.4490	6648
+autosomes, inside peak	M1acc	across_peak_r	0.9544	0.9495	0.9571	6648
+autosomes, inside peak	M1acc	across_peak_meansub_r	0.7373	0.7144	0.7587	6648
+autosomes, inside peak	M1acc	across_tumor_r	0.6427	0.6189	0.6637	6648
+autosomes, inside peak	M1acc	within_type_r	0.4266	0.4094	0.4499	6648
+autosomes, inside peak	M1acc	within_type_r2	0.1792	0.1619	0.1982	6648
+autosomes, <1 kb	M1acc	within_type_cn_r	0.3974	0.3825	0.4151	6717
+autosomes, <1 kb	M1acc	across_peak_r	0.8920	0.8873	0.9003	6717
+autosomes, <1 kb	M1acc	across_peak_meansub_r	0.7389	0.7125	0.7555	6717
+autosomes, <1 kb	M1acc	across_tumor_r	0.6571	0.6303	0.6774	6717
+autosomes, <1 kb	M1acc	within_type_r	0.3991	0.3828	0.4184	6717
+autosomes, <1 kb	M1acc	within_type_r2	0.1568	0.1406	0.1707	6717
+autosomes, 1-4 kb	M1acc	within_type_cn_r	0.3649	0.3483	0.3819	6943
+autosomes, 1-4 kb	M1acc	across_peak_r	0.8566	0.8474	0.8675	6943
+autosomes, 1-4 kb	M1acc	across_peak_meansub_r	0.7299	0.7118	0.7554	6943
+autosomes, 1-4 kb	M1acc	across_tumor_r	0.6486	0.6214	0.6674	6943
+autosomes, 1-4 kb	M1acc	within_type_r	0.3687	0.3500	0.3885	6943
+autosomes, 1-4 kb	M1acc	within_type_r2	0.1333	0.1168	0.1463	6943
+autosomes, none within 4 kb	M1acc	within_type_cn_r	0.3306	0.3105	0.3459	15916
+autosomes, none within 4 kb	M1acc	across_peak_r	0.8421	0.8305	0.8528	15916
+autosomes, none within 4 kb	M1acc	across_peak_meansub_r	0.7219	0.6982	0.7456	15916
+autosomes, none within 4 kb	M1acc	across_tumor_r	0.6276	0.6014	0.6480	15916
+autosomes, none within 4 kb	M1acc	within_type_r	0.3310	0.3104	0.3489	15916
+autosomes, none within 4 kb	M1acc	within_type_r2	0.1056	0.0895	0.1158	15916
+all	full	within_type_cn_r	0.1448	0.1274	0.1654	40426
+all	full	across_peak_r	0.8111	0.8079	0.8146	40426
+all	full	across_peak_meansub_r	0.4657	0.4454	0.4885	40426
+all	full	across_tumor_r	0.3947	0.3722	0.4135	40426
+all	full	within_type_r	0.1442	0.1277	0.1644	40426
+all	full	within_type_r2	0.0057	-0.0029	0.0156	40426
+autosomes	full	within_type_cn_r	0.1463	0.1293	0.1679	36224
+autosomes	full	across_peak_r	0.8150	0.8112	0.8207	36224
+autosomes	full	across_peak_meansub_r	0.4675	0.4473	0.4921	36224
+autosomes	full	across_tumor_r	0.3945	0.3715	0.4130	36224
+autosomes	full	within_type_r	0.1458	0.1300	0.1673	36224
+autosomes	full	within_type_r2	0.0068	-0.0013	0.0172	36224
+promoter	full	within_type_cn_r	0.1787	0.1571	0.2105	4222
+promoter	full	across_peak_r	0.8955	0.8927	0.8980	4222
+promoter	full	across_peak_meansub_r	0.4830	0.4601	0.5003	4222
+promoter	full	across_tumor_r	0.3754	0.3479	0.3999	4222
+promoter	full	within_type_r	0.1767	0.1559	0.2033	4222
+promoter	full	within_type_r2	0.0116	-0.0010	0.0271	4222
+distal	full	within_type_cn_r	0.1406	0.1240	0.1613	36204
+distal	full	across_peak_r	0.7471	0.7396	0.7541	36204
+distal	full	across_peak_meansub_r	0.4631	0.4462	0.4895	36204
+distal	full	across_tumor_r	0.3972	0.3741	0.4158	36204
+distal	full	within_type_r	0.1407	0.1244	0.1610	36204
+distal	full	within_type_r2	0.0051	-0.0032	0.0147	36204
+autosomes, inside peak	full	within_type_cn_r	0.2376	0.2117	0.2643	6648
+autosomes, inside peak	full	across_peak_r	0.8835	0.8802	0.8846	6648
+autosomes, inside peak	full	across_peak_meansub_r	0.5275	0.5127	0.5448	6648
+autosomes, inside peak	full	across_tumor_r	0.4290	0.4042	0.4528	6648
+autosomes, inside peak	full	within_type_r	0.2384	0.2142	0.2599	6648
+autosomes, inside peak	full	within_type_r2	0.0412	0.0261	0.0557	6648
+autosomes, <1 kb	full	within_type_cn_r	0.1623	0.1423	0.1877	6717
+autosomes, <1 kb	full	across_peak_r	0.7487	0.7395	0.7558	6717
+autosomes, <1 kb	full	across_peak_meansub_r	0.4682	0.4543	0.4944	6717
+autosomes, <1 kb	full	across_tumor_r	0.4014	0.3780	0.4256	6717
+autosomes, <1 kb	full	within_type_r	0.1623	0.1434	0.1892	6717
+autosomes, <1 kb	full	within_type_r2	0.0126	0.0009	0.0257	6717
+autosomes, 1-4 kb	full	within_type_cn_r	0.1328	0.1138	0.1538	6943
+autosomes, 1-4 kb	full	across_peak_r	0.6606	0.6475	0.6731	6943
+autosomes, 1-4 kb	full	across_peak_meansub_r	0.4477	0.4294	0.4697	6943
+autosomes, 1-4 kb	full	across_tumor_r	0.3885	0.3641	0.4086	6943
+autosomes, 1-4 kb	full	within_type_r	0.1338	0.1160	0.1552	6943
+autosomes, 1-4 kb	full	within_type_r2	0.0044	-0.0048	0.0144	6943
+autosomes, none within 4 kb	full	within_type_cn_r	0.1191	0.1010	0.1381	15916
+autosomes, none within 4 kb	full	across_peak_r	0.6465	0.6374	0.6573	15916
+autosomes, none within 4 kb	full	across_peak_meansub_r	0.4563	0.4405	0.4762	15916
+autosomes, none within 4 kb	full	across_tumor_r	0.3792	0.3565	0.3973	15916
+autosomes, none within 4 kb	full	within_type_r	0.1186	0.1025	0.1381	15916
+autosomes, none within 4 kb	full	within_type_r2	-0.0009	-0.0087	0.0079	15916
+all	fullcn	within_type_cn_r	0.1427	0.1264	0.1631	40426
+all	fullcn	across_peak_r	0.8206	0.8152	0.8249	40426
+all	fullcn	across_peak_meansub_r	0.5024	0.4894	0.5281	40426
+all	fullcn	across_tumor_r	0.4673	0.4477	0.4830	40426
+all	fullcn	within_type_r	0.2820	0.2566	0.3083	40426
+all	fullcn	within_type_r2	0.0686	0.0506	0.0848	40426
+autosomes	fullcn	within_type_cn_r	0.1435	0.1271	0.1653	36224
+autosomes	fullcn	across_peak_r	0.8254	0.8202	0.8300	36224
+autosomes	fullcn	across_peak_meansub_r	0.5099	0.4938	0.5313	36224
+autosomes	fullcn	across_tumor_r	0.4717	0.4523	0.4883	36224
+autosomes	fullcn	within_type_r	0.2918	0.2663	0.3193	36224
+autosomes	fullcn	within_type_r2	0.0747	0.0564	0.0924	36224
+promoter	fullcn	within_type_cn_r	0.1773	0.1546	0.2087	4222
+promoter	fullcn	across_peak_r	0.9002	0.8976	0.9033	4222
+promoter	fullcn	across_peak_meansub_r	0.5379	0.5215	0.5589	4222
+promoter	fullcn	across_tumor_r	0.5295	0.5072	0.5495	4222
+promoter	fullcn	within_type_r	0.3972	0.3647	0.4308	4222
+promoter	fullcn	within_type_r2	0.1477	0.1152	0.1744	4222
+distal	fullcn	within_type_cn_r	0.1388	0.1226	0.1587	36204
+distal	fullcn	across_peak_r	0.7597	0.7542	0.7643	36204
+distal	fullcn	across_peak_meansub_r	0.4998	0.4825	0.5251	36204
+distal	fullcn	across_tumor_r	0.4595	0.4394	0.4753	36204
+distal	fullcn	within_type_r	0.2724	0.2463	0.2977	36204
+distal	fullcn	within_type_r2	0.0633	0.0457	0.0782	36204
+autosomes, inside peak	fullcn	within_type_cn_r	0.2362	0.2111	0.2633	6648
+autosomes, inside peak	fullcn	across_peak_r	0.8874	0.8854	0.8897	6648
+autosomes, inside peak	fullcn	across_peak_meansub_r	0.5818	0.5638	0.6026	6648
+autosomes, inside peak	fullcn	across_tumor_r	0.5525	0.5321	0.5724	6648
+autosomes, inside peak	fullcn	within_type_r	0.4298	0.3976	0.4602	6648
+autosomes, inside peak	fullcn	within_type_r2	0.1756	0.1419	0.2023	6648
+autosomes, <1 kb	fullcn	within_type_cn_r	0.1592	0.1388	0.1849	6717
+autosomes, <1 kb	fullcn	across_peak_r	0.7629	0.7582	0.7677	6717
+autosomes, <1 kb	fullcn	across_peak_meansub_r	0.5230	0.5054	0.5399	6717
+autosomes, <1 kb	fullcn	across_tumor_r	0.4791	0.4578	0.4997	6717
+autosomes, <1 kb	fullcn	within_type_r	0.3174	0.2873	0.3445	6717
+autosomes, <1 kb	fullcn	within_type_r2	0.0901	0.0676	0.1098	6717
+autosomes, 1-4 kb	fullcn	within_type_cn_r	0.1306	0.1119	0.1505	6943
+autosomes, 1-4 kb	fullcn	across_peak_r	0.6788	0.6719	0.6878	6943
+autosomes, 1-4 kb	fullcn	across_peak_meansub_r	0.4868	0.4691	0.5081	6943
+autosomes, 1-4 kb	fullcn	across_tumor_r	0.4519	0.4324	0.4694	6943
+autosomes, 1-4 kb	fullcn	within_type_r	0.2733	0.2487	0.2993	6943
+autosomes, 1-4 kb	fullcn	within_type_r2	0.0652	0.0470	0.0806	6943
+autosomes, none within 4 kb	fullcn	within_type_cn_r	0.1158	0.0983	0.1347	15916
+autosomes, none within 4 kb	fullcn	across_peak_r	0.6631	0.6535	0.6714	15916
+autosomes, none within 4 kb	fullcn	across_peak_meansub_r	0.4892	0.4750	0.5079	15916
+autosomes, none within 4 kb	fullcn	across_tumor_r	0.4347	0.4154	0.4511	15916
+autosomes, none within 4 kb	fullcn	within_type_r	0.2478	0.2212	0.2707	15916
+autosomes, none within 4 kb	fullcn	within_type_r2	0.0505	0.0339	0.0637	15916

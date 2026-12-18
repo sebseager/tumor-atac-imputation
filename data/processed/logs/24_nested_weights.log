@@ -1,0 +1,14 @@
+fold 0 | Km                     | w_meth 1, w_rna 0, theta_cis 0.1  [16 s]
+fold 0 | Kmrcn + nearest gene   | w_meth 0.3, w_rna 1, theta_cis 0.1, nearest gene 0.1  [44 s]
+fold 1 | Km                     | w_meth 1, w_rna 0, theta_cis 0.1  [57 s]
+fold 1 | Kmrcn + nearest gene   | w_meth 0.3, w_rna 1, theta_cis 0.1, nearest gene 0.1  [85 s]
+fold 2 | Km                     | w_meth 1, w_rna 0, theta_cis 0.1  [95 s]
+fold 2 | Kmrcn + nearest gene   | w_meth 0.3, w_rna 1, theta_cis 0.1, nearest gene 0.1  [123 s]
+fold 3 | Km                     | w_meth 1, w_rna 0, theta_cis 0.1  [135 s]
+fold 3 | Kmrcn + nearest gene   | w_meth 0.3, w_rna 1, theta_cis 0.1, nearest gene 0.1  [163 s]
+fold 4 | Km                     | w_meth 1, w_rna 0, theta_cis 0.1  [173 s]
+fold 4 | Kmrcn + nearest gene   | w_meth 0.3, w_rna 1, theta_cis 0.1, nearest gene 0.1  [200 s]
+test | Km                     | nested 0.2637 (0.2364 to 0.2868) | as reported 0.2728 | difference -0.0091 (-0.0118 to -0.0056)
+test | Kmrcn + nearest gene   | nested 0.3900 (0.3587 to 0.4168) | as reported 0.3900 | difference +0.0000 (+0.0000 to +0.0000)
+done  [206 s]
+exit 0

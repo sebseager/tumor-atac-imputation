@@ -1,0 +1,193 @@
+split	check	run	peak_set	metric	full	noprobe	gap	n_peaks
+fold	fold	0	all	within_type_r	0.1751	0.1481	0.0270	40426
+fold	fold	0	all	across_tumor_r	0.4030	0.3829	0.0200	40426
+fold	fold	0	autosomes	within_type_r	0.1772	0.1469	0.0302	36224
+fold	fold	0	autosomes	across_tumor_r	0.4019	0.3803	0.0215	36224
+fold	fold	0	inside peak	within_type_r	0.2800	0.1661	0.1138	7268
+fold	fold	0	inside peak	across_tumor_r	0.4364	0.3495	0.0869	7268
+fold	fold	0	<1 kb	within_type_r	0.1936	0.1402	0.0534	7058
+fold	fold	0	<1 kb	across_tumor_r	0.4119	0.3807	0.0313	7058
+fold	fold	0	1-4 kb	within_type_r	0.1506	0.1435	0.0070	7219
+fold	fold	0	1-4 kb	across_tumor_r	0.3968	0.3938	0.0030	7219
+fold	fold	0	none within 4 kb	within_type_r	0.1382	0.1452	-0.0070	18881
+fold	fold	0	none within 4 kb	across_tumor_r	0.3908	0.3931	-0.0023	18881
+fold	fold	1	all	within_type_r	0.1451	0.1202	0.0250	40426
+fold	fold	1	all	across_tumor_r	0.4379	0.4159	0.0221	40426
+fold	fold	1	autosomes	within_type_r	0.1508	0.1223	0.0285	36224
+fold	fold	1	autosomes	across_tumor_r	0.4397	0.4149	0.0249	36224
+fold	fold	1	inside peak	within_type_r	0.2177	0.1162	0.1014	7268
+fold	fold	1	inside peak	across_tumor_r	0.4728	0.3870	0.0858	7268
+fold	fold	1	<1 kb	within_type_r	0.1622	0.1216	0.0406	7058
+fold	fold	1	<1 kb	across_tumor_r	0.4540	0.4248	0.0293	7058
+fold	fold	1	1-4 kb	within_type_r	0.1328	0.1240	0.0087	7219
+fold	fold	1	1-4 kb	across_tumor_r	0.4307	0.4263	0.0044	7219
+fold	fold	1	none within 4 kb	within_type_r	0.1195	0.1201	-0.0005	18881
+fold	fold	1	none within 4 kb	across_tumor_r	0.4202	0.4212	-0.0010	18881
+fold	fold	2	all	within_type_r	0.1093	0.0848	0.0245	40426
+fold	fold	2	all	across_tumor_r	0.3820	0.3642	0.0178	40426
+fold	fold	2	autosomes	within_type_r	0.1078	0.0813	0.0266	36224
+fold	fold	2	autosomes	across_tumor_r	0.3812	0.3614	0.0198	36224
+fold	fold	2	inside peak	within_type_r	0.1817	0.0848	0.0969	7268
+fold	fold	2	inside peak	across_tumor_r	0.4094	0.3389	0.0705	7268
+fold	fold	2	<1 kb	within_type_r	0.1093	0.0716	0.0376	7058
+fold	fold	2	<1 kb	across_tumor_r	0.3791	0.3560	0.0231	7058
+fold	fold	2	1-4 kb	within_type_r	0.0946	0.0856	0.0090	7219
+fold	fold	2	1-4 kb	across_tumor_r	0.3703	0.3680	0.0023	7219
+fold	fold	2	none within 4 kb	within_type_r	0.0928	0.0897	0.0031	18881
+fold	fold	2	none within 4 kb	across_tumor_r	0.3767	0.3755	0.0012	18881
+fold	fold	3	all	within_type_r	0.1560	0.1441	0.0119	40426
+fold	fold	3	all	across_tumor_r	0.4076	0.3911	0.0165	40426
+fold	fold	3	autosomes	within_type_r	0.1601	0.1443	0.0157	36224
+fold	fold	3	autosomes	across_tumor_r	0.4087	0.3902	0.0185	36224
+fold	fold	3	inside peak	within_type_r	0.2257	0.1107	0.1150	7268
+fold	fold	3	inside peak	across_tumor_r	0.4197	0.3266	0.0931	7268
+fold	fold	3	<1 kb	within_type_r	0.1815	0.1590	0.0225	7058
+fold	fold	3	<1 kb	across_tumor_r	0.4155	0.3940	0.0215	7058
+fold	fold	3	1-4 kb	within_type_r	0.1510	0.1625	-0.0115	7219
+fold	fold	3	1-4 kb	across_tumor_r	0.4083	0.4100	-0.0016	7219
+fold	fold	3	none within 4 kb	within_type_r	0.1288	0.1438	-0.0151	18881
+fold	fold	3	none within 4 kb	across_tumor_r	0.4013	0.4046	-0.0033	18881
+fold	fold	4	all	within_type_r	0.1757	0.1545	0.0212	40426
+fold	fold	4	all	across_tumor_r	0.4024	0.3808	0.0216	40426
+fold	fold	4	autosomes	within_type_r	0.1785	0.1548	0.0237	36224
+fold	fold	4	autosomes	across_tumor_r	0.4027	0.3799	0.0229	36224
+fold	fold	4	inside peak	within_type_r	0.2685	0.1778	0.0907	7268
+fold	fold	4	inside peak	across_tumor_r	0.4386	0.3532	0.0855	7268
+fold	fold	4	<1 kb	within_type_r	0.2008	0.1646	0.0362	7058
+fold	fold	4	<1 kb	across_tumor_r	0.4174	0.3885	0.0289	7058
+fold	fold	4	1-4 kb	within_type_r	0.1717	0.1681	0.0036	7219
+fold	fold	4	1-4 kb	across_tumor_r	0.3997	0.3957	0.0040	7219
+fold	fold	4	none within 4 kb	within_type_r	0.1346	0.1345	0.0001	18881
+fold	fold	4	none within 4 kb	across_tumor_r	0.3836	0.3832	0.0005	18881
+fold	seed	0	all	within_type_r	0.1751	0.1481	0.0270	40426
+fold	seed	0	all	across_tumor_r	0.4030	0.3829	0.0200	40426
+fold	seed	0	autosomes	within_type_r	0.1772	0.1469	0.0302	36224
+fold	seed	0	autosomes	across_tumor_r	0.4019	0.3803	0.0215	36224
+fold	seed	0	inside peak	within_type_r	0.2800	0.1661	0.1138	7268
+fold	seed	0	inside peak	across_tumor_r	0.4364	0.3495	0.0869	7268
+fold	seed	0	<1 kb	within_type_r	0.1936	0.1402	0.0534	7058
+fold	seed	0	<1 kb	across_tumor_r	0.4119	0.3807	0.0313	7058
+fold	seed	0	1-4 kb	within_type_r	0.1506	0.1435	0.0070	7219
+fold	seed	0	1-4 kb	across_tumor_r	0.3968	0.3938	0.0030	7219
+fold	seed	0	none within 4 kb	within_type_r	0.1382	0.1452	-0.0070	18881
+fold	seed	0	none within 4 kb	across_tumor_r	0.3908	0.3931	-0.0023	18881
+fold	seed	1	all	within_type_r	0.1794	0.1571	0.0224	40426
+fold	seed	1	all	across_tumor_r	0.4081	0.3872	0.0209	40426
+fold	seed	1	autosomes	within_type_r	0.1833	0.1579	0.0254	36224
+fold	seed	1	autosomes	across_tumor_r	0.4073	0.3845	0.0228	36224
+fold	seed	1	inside peak	within_type_r	0.2780	0.1635	0.1145	7268
+fold	seed	1	inside peak	across_tumor_r	0.4433	0.3526	0.0907	7268
+fold	seed	1	<1 kb	within_type_r	0.1900	0.1510	0.0391	7058
+fold	seed	1	<1 kb	across_tumor_r	0.4142	0.3854	0.0288	7058
+fold	seed	1	1-4 kb	within_type_r	0.1501	0.1517	-0.0016	7219
+fold	seed	1	1-4 kb	across_tumor_r	0.3983	0.3972	0.0011	7219
+fold	seed	1	none within 4 kb	within_type_r	0.1523	0.1584	-0.0061	18881
+fold	seed	1	none within 4 kb	across_tumor_r	0.3981	0.3991	-0.0010	18881
+fold	seed	2	all	within_type_r	0.1768	0.1550	0.0218	40426
+fold	seed	2	all	across_tumor_r	0.4072	0.3903	0.0168	40426
+fold	seed	2	autosomes	within_type_r	0.1787	0.1541	0.0246	36224
+fold	seed	2	autosomes	across_tumor_r	0.4057	0.3868	0.0189	36224
+fold	seed	2	inside peak	within_type_r	0.2736	0.1715	0.1021	7268
+fold	seed	2	inside peak	across_tumor_r	0.4438	0.3642	0.0796	7268
+fold	seed	2	<1 kb	within_type_r	0.1883	0.1472	0.0411	7058
+fold	seed	2	<1 kb	across_tumor_r	0.4095	0.3890	0.0205	7058
+fold	seed	2	1-4 kb	within_type_r	0.1539	0.1506	0.0032	7219
+fold	seed	2	1-4 kb	across_tumor_r	0.3984	0.3978	0.0006	7219
+fold	seed	2	none within 4 kb	within_type_r	0.1474	0.1536	-0.0062	18881
+fold	seed	2	none within 4 kb	across_tumor_r	0.3952	0.4003	-0.0051	18881
+type_fold	fold	0	all	within_type_r	0.0623	0.0453	0.0171	40426
+type_fold	fold	0	all	across_tumor_r	0.0809	0.0645	0.0164	40426
+type_fold	fold	0	autosomes	within_type_r	0.0621	0.0459	0.0162	36224
+type_fold	fold	0	autosomes	across_tumor_r	0.0805	0.0619	0.0186	36224
+type_fold	fold	0	inside peak	within_type_r	0.1441	0.0530	0.0911	7268
+type_fold	fold	0	inside peak	across_tumor_r	0.1552	0.0620	0.0933	7268
+type_fold	fold	0	<1 kb	within_type_r	0.0734	0.0478	0.0257	7058
+type_fold	fold	0	<1 kb	across_tumor_r	0.0890	0.0646	0.0244	7058
+type_fold	fold	0	1-4 kb	within_type_r	0.0420	0.0430	-0.0009	7219
+type_fold	fold	0	1-4 kb	across_tumor_r	0.0637	0.0623	0.0015	7219
+type_fold	fold	0	none within 4 kb	within_type_r	0.0382	0.0423	-0.0042	18881
+type_fold	fold	0	none within 4 kb	across_tumor_r	0.0593	0.0666	-0.0072	18881
+type_fold	fold	1	all	within_type_r	0.1435	0.1282	0.0152	40426
+type_fold	fold	1	all	across_tumor_r	0.1640	0.1343	0.0297	40426
+type_fold	fold	1	autosomes	within_type_r	0.1439	0.1278	0.0160	36224
+type_fold	fold	1	autosomes	across_tumor_r	0.1631	0.1318	0.0313	36224
+type_fold	fold	1	inside peak	within_type_r	0.2409	0.1504	0.0905	7268
+type_fold	fold	1	inside peak	across_tumor_r	0.2684	0.1572	0.1112	7268
+type_fold	fold	1	<1 kb	within_type_r	0.1663	0.1326	0.0337	7058
+type_fold	fold	1	<1 kb	across_tumor_r	0.1958	0.1380	0.0578	7058
+type_fold	fold	1	1-4 kb	within_type_r	0.1248	0.1212	0.0036	7219
+type_fold	fold	1	1-4 kb	across_tumor_r	0.1491	0.1389	0.0101	7219
+type_fold	fold	1	none within 4 kb	within_type_r	0.1140	0.1194	-0.0054	18881
+type_fold	fold	1	none within 4 kb	across_tumor_r	0.1254	0.1217	0.0036	18881
+type_fold	fold	2	all	within_type_r	0.1030	0.0709	0.0321	40426
+type_fold	fold	2	all	across_tumor_r	0.1457	0.1167	0.0290	40426
+type_fold	fold	2	autosomes	within_type_r	0.1082	0.0711	0.0371	36224
+type_fold	fold	2	autosomes	across_tumor_r	0.1522	0.1180	0.0342	36224
+type_fold	fold	2	inside peak	within_type_r	0.1949	0.0764	0.1185	7268
+type_fold	fold	2	inside peak	across_tumor_r	0.2660	0.1457	0.1203	7268
+type_fold	fold	2	<1 kb	within_type_r	0.1376	0.0888	0.0488	7058
+type_fold	fold	2	<1 kb	across_tumor_r	0.1975	0.1482	0.0493	7058
+type_fold	fold	2	1-4 kb	within_type_r	0.0968	0.0796	0.0172	7219
+type_fold	fold	2	1-4 kb	across_tumor_r	0.1406	0.1302	0.0104	7219
+type_fold	fold	2	none within 4 kb	within_type_r	0.0694	0.0593	0.0101	18881
+type_fold	fold	2	none within 4 kb	across_tumor_r	0.0924	0.0892	0.0032	18881
+type_fold	fold	3	all	within_type_r	0.0825	0.0606	0.0219	40426
+type_fold	fold	3	all	across_tumor_r	0.1287	0.1053	0.0234	40426
+type_fold	fold	3	autosomes	within_type_r	0.0850	0.0603	0.0247	36224
+type_fold	fold	3	autosomes	across_tumor_r	0.1328	0.1053	0.0275	36224
+type_fold	fold	3	inside peak	within_type_r	0.1698	0.0769	0.0930	7268
+type_fold	fold	3	inside peak	across_tumor_r	0.2080	0.0988	0.1093	7268
+type_fold	fold	3	<1 kb	within_type_r	0.0927	0.0500	0.0427	7058
+type_fold	fold	3	<1 kb	across_tumor_r	0.1317	0.0865	0.0452	7058
+type_fold	fold	3	1-4 kb	within_type_r	0.0595	0.0497	0.0097	7219
+type_fold	fold	3	1-4 kb	across_tumor_r	0.1089	0.1038	0.0051	7219
+type_fold	fold	3	none within 4 kb	within_type_r	0.0628	0.0629	-0.0002	18881
+type_fold	fold	3	none within 4 kb	across_tumor_r	0.1084	0.1145	-0.0061	18881
+type_fold	fold	4	all	within_type_r	0.1173	0.0977	0.0197	40426
+type_fold	fold	4	all	across_tumor_r	0.2183	0.2059	0.0124	40426
+type_fold	fold	4	autosomes	within_type_r	0.1231	0.0992	0.0239	36224
+type_fold	fold	4	autosomes	across_tumor_r	0.2236	0.2071	0.0165	36224
+type_fold	fold	4	inside peak	within_type_r	0.2231	0.1277	0.0954	7268
+type_fold	fold	4	inside peak	across_tumor_r	0.3290	0.2198	0.1091	7268
+type_fold	fold	4	<1 kb	within_type_r	0.1473	0.1065	0.0408	7058
+type_fold	fold	4	<1 kb	across_tumor_r	0.2624	0.2295	0.0329	7058
+type_fold	fold	4	1-4 kb	within_type_r	0.0991	0.0962	0.0029	7219
+type_fold	fold	4	1-4 kb	across_tumor_r	0.2064	0.2070	-0.0006	7219
+type_fold	fold	4	none within 4 kb	within_type_r	0.0817	0.0837	-0.0020	18881
+type_fold	fold	4	none within 4 kb	across_tumor_r	0.1684	0.1913	-0.0228	18881
+type_fold	seed	0	all	within_type_r	0.0623	0.0453	0.0171	40426
+type_fold	seed	0	all	across_tumor_r	0.0809	0.0645	0.0164	40426
+type_fold	seed	0	autosomes	within_type_r	0.0621	0.0459	0.0162	36224
+type_fold	seed	0	autosomes	across_tumor_r	0.0805	0.0619	0.0186	36224
+type_fold	seed	0	inside peak	within_type_r	0.1441	0.0530	0.0911	7268
+type_fold	seed	0	inside peak	across_tumor_r	0.1552	0.0620	0.0933	7268
+type_fold	seed	0	<1 kb	within_type_r	0.0734	0.0478	0.0257	7058
+type_fold	seed	0	<1 kb	across_tumor_r	0.0890	0.0646	0.0244	7058
+type_fold	seed	0	1-4 kb	within_type_r	0.0420	0.0430	-0.0009	7219
+type_fold	seed	0	1-4 kb	across_tumor_r	0.0637	0.0623	0.0015	7219
+type_fold	seed	0	none within 4 kb	within_type_r	0.0382	0.0423	-0.0042	18881
+type_fold	seed	0	none within 4 kb	across_tumor_r	0.0593	0.0666	-0.0072	18881
+type_fold	seed	1	all	within_type_r	0.0624	0.0468	0.0156	40426
+type_fold	seed	1	all	across_tumor_r	0.0921	0.0678	0.0243	40426
+type_fold	seed	1	autosomes	within_type_r	0.0625	0.0464	0.0161	36224
+type_fold	seed	1	autosomes	across_tumor_r	0.0869	0.0661	0.0208	36224
+type_fold	seed	1	inside peak	within_type_r	0.1421	0.0633	0.0788	7268
+type_fold	seed	1	inside peak	across_tumor_r	0.1702	0.0816	0.0887	7268
+type_fold	seed	1	<1 kb	within_type_r	0.0724	0.0452	0.0272	7058
+type_fold	seed	1	<1 kb	across_tumor_r	0.1051	0.0650	0.0401	7058
+type_fold	seed	1	1-4 kb	within_type_r	0.0436	0.0420	0.0016	7219
+type_fold	seed	1	1-4 kb	across_tumor_r	0.0708	0.0630	0.0078	7219
+type_fold	seed	1	none within 4 kb	within_type_r	0.0416	0.0434	-0.0018	18881
+type_fold	seed	1	none within 4 kb	across_tumor_r	0.0702	0.0657	0.0045	18881
+type_fold	seed	2	all	within_type_r	0.0696	0.0550	0.0146	40426
+type_fold	seed	2	all	across_tumor_r	0.0927	0.0708	0.0219	40426
+type_fold	seed	2	autosomes	within_type_r	0.0697	0.0540	0.0157	36224
+type_fold	seed	2	autosomes	across_tumor_r	0.0943	0.0753	0.0190	36224
+type_fold	seed	2	inside peak	within_type_r	0.1523	0.0663	0.0860	7268
+type_fold	seed	2	inside peak	across_tumor_r	0.1679	0.0844	0.0835	7268
+type_fold	seed	2	<1 kb	within_type_r	0.0850	0.0523	0.0327	7058
+type_fold	seed	2	<1 kb	across_tumor_r	0.1039	0.0616	0.0423	7058
+type_fold	seed	2	1-4 kb	within_type_r	0.0482	0.0475	0.0007	7219
+type_fold	seed	2	1-4 kb	across_tumor_r	0.0703	0.0618	0.0086	7219
+type_fold	seed	2	none within 4 kb	within_type_r	0.0455	0.0529	-0.0073	18881
+type_fold	seed	2	none within 4 kb	across_tumor_r	0.0709	0.0717	-0.0008	18881

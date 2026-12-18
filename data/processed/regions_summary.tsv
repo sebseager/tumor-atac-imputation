@@ -1,0 +1,37 @@
+analysis	level	measure	n_patients	value	lo	hi	patients_at_least_0.8	patients_at_most_0.5	min	max
+regions	raw	ratio	30	0.40774	0.37926	0.49723	2.00000	20.00000	0.16785	0.86687
+regions	raw	ratio_glands_only	30	0.39141	0.35291	0.45608	2.00000	21.00000	0.12629	0.85158
+regions	local	ratio	30	0.36867	0.33525	0.46940	2.00000	22.00000	0.11163	0.86871
+regions	local	ratio_glands_only	30	0.37666	0.31231	0.41997	2.00000	23.00000	0.12458	0.85010
+regions	local_pur	ratio	30	0.39360	0.28685	0.46171	1.00000	23.00000	0.14977	0.81770
+regions	local_pur	ratio_glands_only	30	0.38859	0.28508	0.43686	0.00000	23.00000	0.11608	0.79853
+cross-assay, real	raw	same_gland, median over patients	18	0.02065	0.01251	0.03257				
+cross-assay, real	raw	same_region, median over patients	18	0.01923	0.00903	0.03095				
+cross-assay, real	raw	other_region, median over patients	18	0.01586	0.00754	0.02166				
+cross-assay, real	raw	ratio_same_region, median over patients	18	0.94894	0.83462	1.01223				
+cross-assay, real	raw	ratio_other_region, median over patients	18	0.62113	0.45591	0.87173				
+cross-assay, real	local	same_gland, median over patients	18	0.00754	0.00106	0.01094				
+cross-assay, real	local	same_region, median over patients	18	0.00607	-0.00051	0.01039				
+cross-assay, real	local	other_region, median over patients	18	0.00284	0.00023	0.00789				
+cross-assay, real	local	ratio_same_region, median over patients	18	0.86837	0.50952	1.04825				
+cross-assay, real	local	ratio_other_region, median over patients	18	0.42885	0.35526	0.94919				
+cross-assay, real	local_pur	same_gland, median over patients	18	0.00722	0.00062	0.00898				
+cross-assay, real	local_pur	same_region, median over patients	18	0.00506	-0.00019	0.00852				
+cross-assay, real	local_pur	other_region, median over patients	18	0.00289	0.00046	0.00562				
+cross-assay, real	local_pur	ratio_same_region, median over patients	18	0.85351	0.40776	0.95559				
+cross-assay, real	local_pur	ratio_other_region, median over patients	18	0.40805	0.32511	0.89519				
+cross-assay, genes shuffled	raw	same_gland, median over patients	18	0.00099	-0.00060	0.00319				
+cross-assay, genes shuffled	raw	same_region, median over patients	18	0.00094	-0.00072	0.00171				
+cross-assay, genes shuffled	raw	other_region, median over patients	18	0.00018	-0.00057	0.00131				
+cross-assay, genes shuffled	local	same_gland, median over patients	18	0.00142	-0.00074	0.00277				
+cross-assay, genes shuffled	local	same_region, median over patients	18	0.00042	-0.00014	0.00106				
+cross-assay, genes shuffled	local	other_region, median over patients	18	-0.00003	-0.00079	0.00059				
+cross-assay, genes shuffled	local_pur	same_gland, median over patients	18	0.00106	-0.00033	0.00341				
+cross-assay, genes shuffled	local_pur	same_region, median over patients	18	0.00038	-0.00007	0.00125				
+cross-assay, genes shuffled	local_pur	other_region, median over patients	18	-0.00001	-0.00067	0.00058				
+cross-assay, real	raw	ratio_same_region, pooled over patients (sum over sum)	18	0.91046	0.80284	0.99100				
+cross-assay, real	raw	ratio_other_region, pooled over patients (sum over sum)	18	0.64968	0.57207	0.76759				
+cross-assay, real	local	ratio_same_region, pooled over patients (sum over sum)	18	0.75533	0.46655	1.04820				
+cross-assay, real	local	ratio_other_region, pooled over patients (sum over sum)	18	0.51190	0.27770	0.80636				
+cross-assay, real	local_pur	ratio_same_region, pooled over patients (sum over sum)	18	0.73238	0.48071	1.00782				
+cross-assay, real	local_pur	ratio_other_region, pooled over patients (sum over sum)	18	0.41203	0.15929	0.62584				

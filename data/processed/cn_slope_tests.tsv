@@ -1,0 +1,5 @@
+test	estimate	lo	hi	n_bins	note
+promoter - other, 20 level bins (the test)	0.0034	-0.0002	0.0095	20	
+promoter - other, 100 level bins	0.0025	-0.0013	0.0083	100	
+promoter - other, 20 level bins x 5 sd(accessibility) bins	0.0026	-0.0018	0.0083	100	
+OLS promoter coefficient (+level, sd acc, sd cn) per bin, mean	0.0048	-0.0003	0.0092	20	means, not medians

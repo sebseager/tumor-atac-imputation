@@ -1,0 +1,201 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage[style=nature,url=false,doi=true]{biblatex}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titling}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,fit}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{1.6ex plus .4ex minus .2ex}{0.8ex plus .2ex}
+\titlespacing*{\paragraph}{0pt}{1.1ex plus .3ex minus .2ex}{1em}
+
+\setlength{\droptitle}{-5em}
+\setlist{nosep,leftmargin=*}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{4pt}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\graphicspath{{../figures/}}
+
+\addbibresource{references.bib}
+
+% The public repository of this paper. Set it once here.
+\newcommand{\repourl}{https://github.com/sebseager/tumor-atac-imputation}
+
+\title{Predicting Within-Cancer-Type Variation in Tumor Chromatin Accessibility}
+\author{Sebastian Seager, Nikhil Aluru}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-3.5em}
+
+\begin{abstract}
+  \noindent Chromatin accessibility has been measured in about 400 tumors of The Cancer Genome Atlas (TCGA), whereas methylation arrays, RNA sequencing (RNA-seq), and copy-number arrays exist for thousands more. We explore how well these assays predict the accessibility of a regulatory element in a new tumor, relative to other tumors of its cancer type. A network that conditions frozen Enformer embeddings on nearby methylation probes reaches a median within-cancer-type correlation of 0.15 for held-out patients. Per-element kernel ridge regression on the whole methylome, the transcriptome, local copy number, and nearest-gene expression reaches 0.39 for held-out patients and 0.30 for held-out cancer types, against a technical-replicate ceiling of 0.88. The contribution of copy number reflects DNA dosage rather than regulation, and local methylation is informative only within about 1\,kb of an element, where probes of the Illumina 450K array are sparse.
+\end{abstract}
+
+\section{Introduction}
+
+Enhancers and their transcription factors have a leading role in regulating gene expression, and enhancers may be located far from the genes they control~\autocite{spitz2012transcription}. The assay for transposase-accessible chromatin using sequencing (ATAC-seq) maps active regulatory elements genome-wide. Corces et al.~\autocite{corces2018atac} applied it to about 400 tumors of 23 cancer types in The Cancer Genome Atlas (TCGA). In contrast, Illumina HumanMethylation450 (450K) methylation arrays and RNA sequencing (RNA-seq) are each available for more than 9,000 TCGA samples, along with copy-number arrays. A model that predicts accessibility from these assays would extend regulatory maps to the rest of the cohort.
+
+Sequence models such as Enformer~\autocite{avsec2021enformer} and Borzoi~\autocite{linder2025borzoi} predict accessibility from DNA alone, so they give one value per element per training cell type. Given personal genomes, such models predict expression differences between individuals poorly~\autocite{huang2023personal,sasse2023personal}. MethylSeqNet~\autocite{dixonluinenburg2026methylseqnet} conditions a sequence model on dense bisulfite methylation, which improves its prediction of accessibility across healthy cell types. BIRD predicts DNase I hypersensitivity from gene expression across cell types~\autocite{zhou2017bird}. A sequence model conditioned on RNA-seq has been applied to TCGA tumors~\autocite{wnuk2019accessibility}, and tumor accessibility has also been imputed from histology~\autocite{probert2023histology}. In evaluations across cell types, a baseline that predicts the average activity of each element can match trained models~\autocite{schreiber2020pitfall}. The analogous baseline for a tumor is the mean profile of its cancer type, which is known and can be computed without a model. The useful target is therefore the difference between tumors of one cancer type. To our knowledge, prediction of tumor accessibility has not been scored on this target.
+
+We measured how well these assays predict accessibility within a cancer type (Figure~\ref{fig:overview}) with two families of models: (1) a network that conditions a frozen sequence embedding on the methylation probes near an element; (2) per-peak kernel ridge regression, a standard method for prediction from whole omics profiles~\autocite{wheeler2014omickriging,vazquez2016multiomic}, applied to the methylome, the transcriptome, and local copy number. We also tested whether the contribution of copy number reflects DNA dosage, and compared both families with reference models that receive the tumor's own accessibility at other elements. Enformer and MethylSeqNet were used as released, and all other models and analyses are our own.
+
+\begin{figure}[t]
+  \centering
+  \resizebox{\textwidth}{!}{\input{fig_overview}}
+  \caption{Overview. Methylation, RNA-seq, and copy number were measured on one tissue portion of each tumor, and ATAC-seq on another. Two families of models predicted accessibility, and reference models received the tumor's own accessibility at other peaks.}
+  \label{fig:overview}
+\end{figure}
+
+\section{Methods}
+
+\paragraph{Data.}
+We used the log2 normalized ATAC-seq matrix of Corces et al.~\autocite{corces2018atac}, which covers 562,709 accessible regions, or peaks (45,782 promoter and 516,927 distal), each 501\,bp wide on the GRCh38 (hg38) genome assembly. Of the 404 donors, 332 have a primary tumor with both ATAC-seq and a 450K array in the matrix of beta values (methylated fractions) of the TCGA Pan-Cancer Atlas. These tumors span 23 cancer types. A purity estimate from ABSOLUTE~\autocite{carter2012absolute} is available for 317 of them, RNA-seq for 321, and copy-number segments from single-nucleotide polymorphism arrays in the Genomic Data Commons~\autocite{grossman2016gdc} for 329. The models used the 393,915 probes of cytosine--guanine (CpG) sites on chromosomes 1 to 22 and X, with hg38 coordinates from Zhou et al.~\autocite{zhou2017infinium}. Copy number at a peak is the log2 ratio of the segment containing it. The methylation, RNA-seq, and copy-number assays of each tumor used the same tissue portion in all cases recorded in the TCGA barcodes, whereas ATAC-seq used a different portion in 330 of 332 tumors. We refer to the methylation, RNA-seq, and copy-number data together as \emph{the arrays}.
+
+\paragraph{Evaluation.}
+Tumors were split into five folds in two ways: by patient, stratified by cancer type (\emph{held-out patients}), and by whole cancer type (\emph{held-out cancer types}). Peaks were also held out, following Enformer's splits of the genome. We fit the models that use sequence on the 470,264 peaks in Enformer's training regions, chose hyperparameters on the 34,332 autosomal peaks in its validation regions, and report all scores on the 36,224 autosomal peaks in its test regions. For each test peak, predicted and observed accessibility were centered within groups of held-out tumors of one cancer type and fold, and the Pearson correlation $r$ was computed across tumors. The median over peaks is the within-cancer-type $r$, or \emph{within-type $r$}. Groups of held-out patients contained 2 to 9 tumors. The 23 tumors that were the sole member of their group were excluded from scoring. We computed 95\% bootstrap intervals by resampling tumor groups. Every model was scored on the same resamples, which gives paired intervals for the differences between models.
+
+\paragraph{Sequence network.}
+We ran a frozen Enformer~\autocite{avsec2021enformer} on a 196,608\,bp window centered on each peak and averaged the 3,072-dimensional embeddings of the four 128\,bp bins that overlap the peak. This embedding is mapped to a 512-dimensional peak vector by a linear layer with a Gaussian error linear unit (GELU) activation. A second such layer produces a 64-dimensional tumor vector from cancer type, purity, and the top 20 principal components (PCs) of the 20,000 most variable probes. Each of up to 10 probes within 4\,kb of the peak is a token, and one transformer layer reduces the tokens to a 64-dimensional probe summary. Each dimension of the peak vector is then scaled and shifted by amounts computed from the tumor vector and the probe summary, as in feature-wise linear modulation~\autocite{perez2018film}. A perceptron with one hidden layer converts the modulated peak vector into the predicted accessibility. The network has 2.0 million parameters and was trained for one epoch on squared error with the AdamW optimizer (layer sizes and training settings in Appendix~\ref{app:methods}). Three ablations each removed one input: the sequence, the probes, or the PCs. A further variant added a copy-number term $s\,x$ to the output, where $x$ is the log ratio at the peak and the slope $s$ is a linear function of the peak vector.
+
+\paragraph{Per-peak ridge and kernel models.}
+The \emph{ridge on nearest probes} is a ridge regression, fit for each peak across the training tumors, of accessibility on one-hot cancer type, purity, and the beta values of up to 10 probes within 4\,kb. Variants added the 20 methylation PCs or the copy-number log ratio at the peak. In the absence of a published within-type score, we used the ridge on nearest probes and 20 PCs as the baseline. Per-peak models were fit at each test peak in the training tumors and had to generalize only to new tumors, which is the setting of imputation, whereas the network also had to generalize to new peaks. For a direct comparison, we also trained the network with the test peaks added to its training peaks so that only tumors were held out. The kernel models extended the ridge with the similarity between tumors over a whole profile. For a peak with accessibility $y$ in the training tumors, the prediction for a new tumor $t$ is
+\begin{equation*}
+  \hat{y}_t = \bar{y} + k_t^{\top}(K + I)^{-1}(y - \bar{y}), \qquad
+  K = \alpha^{-1}XX^{\top} + w_m K_{\mathrm{meth}} + w_r K_{\mathrm{rna}} + \theta K_{\mathrm{cis}} + w_g K_{\mathrm{gene}},
+\end{equation*}
+where $X$ contains the inputs of the ridge on nearest probes, $k_t$ is the corresponding kernel between tumor $t$ and the training tumors, and $\alpha$ is the ridge penalty. In the models with copy number, the log ratio at the peak is an additional column of $X$. The other terms are linear kernels: $K_{\mathrm{meth}}$ on the 374,993 probes without missing values, $K_{\mathrm{rna}}$ on the log expression of 17,428 genes, $K_{\mathrm{cis}}$ on all probes within 100\,kb of the peak, and $K_{\mathrm{gene}}$ on the expression of the gene with the nearest transcription start site (TSS). The weights were chosen from small grids by squared error on 5,000 validation peaks in the held-out tumors (grids in Appendix~\ref{app:methods}, and a control excluding held-out tumors in Appendix~\ref{app:results}). Every kernel model retained $K_{\mathrm{cis}}$, so we name the models by their other terms. The \emph{full array model} has methylation, RNA-seq, and nearest-gene kernels with copy number.
+
+\paragraph{Reference scores and replicate ceiling.}
+Two reference models received the held-out tumor's own measured accessibility in place of the array kernels. The first used a linear kernel on its accessibility at all training-region peaks on chromosomes other than that of the scored peak. The second added a kernel on its other peaks within 10\,kb of the scored peak. These models indicate what an input that describes the ATAC-seq sample itself could reach. They are not upper bounds, because the model is linear and the cohort is small. Two technical replicates (separate libraries from one nuclei preparation) are available for 313 tumors. The within-type correlation $r_{12}$ between the replicates gives the reliability of their mean by the Spearman--Brown formula, $2r_{12}/(1+r_{12})$. The square root of this reliability is the score of a perfect predictor, which we call the \emph{replicate ceiling}. We also report the share of the repeatable within-type variance that a model explains, where the repeatable variance of a peak is the covariance of its two replicates. This share is pooled over peaks and thus weights them by their variance.
+
+\paragraph{Dosage analysis.}
+If accessibility at a peak scales with the number of DNA copies, a copy-number log ratio $x$ shifts the log2 signal by $\log_2(1 + e\,(2^{x} - 1))$, where $e$ is the share of the peak's normalized count above the pseudocount added during normalization. We compared the observed response with this expectation at copy-number breakpoints between long segments of one tumor. We also estimated the cancer-cell fraction of each ATAC-seq sample from its dosage response alone, without the array purity, which was possible for 230 tumors (Appendix~\ref{app:methods}).
+
+\section{Results}
+
+\paragraph{Methylation near a peak was informative only within about 1\,kb.}
+The sequence network reproduced the mean accessibility profile ($r=0.815$ across peaks within a tumor), but its within-type $r$ was 0.146 (0.130 to 0.167) for held-out patients and 0.102 for held-out cancer types. The ridge on nearest probes reached 0.080, and 0.190 (0.165 to 0.212) with the 20 PCs. Two observations explain the small contribution of nearby probes. First, 450K probes are sparse near distal peaks (Figure~\ref{fig:local}a). Of the distal peaks, 11.7\% contain a probe, and 52.7\% lack a probe within 4\,kb. With the full design of the newer Infinium MethylationEPIC (EPIC) array~\autocite{pidsley2016epic}, 29.9\% of distal peaks contain a probe, against 14.0\% with the full 450K design. Second, methylation at a probe and accessibility at a peak were coupled mainly at short range (Figure~\ref{fig:local}b). At distal peaks, their mean within-type correlation was $-0.234$ for a probe inside the peak, $-0.064$ at 1 to 2\,kb, and $-0.002$ beyond 100\,kb. Accordingly, probes improved the network only where a probe was close (Figure~\ref{fig:local}c). Relative to the network without probes, the gain was $+0.117$ (0.101 to 0.126) at peaks containing a probe, $+0.040$ (0.033 to 0.050) at peaks with a probe within 1\,kb, and indistinguishable from zero beyond 1\,kb. MethylSeqNet also depended on methylation close to the element (Appendix~\ref{app:methods}, Figure~\ref{fig:msn}). With its input reduced to 450K positions, its correlation for differences between cell types fell from 0.645 to 0.394 overall, but only from 0.639 to 0.606 in bins with a probe. EPIC positions recovered 48\% of the overall loss.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{local_methylation.pdf}
+  \caption{Local methylation. (a) Share of promoter and distal peaks with a probe inside the peak or within 1\,kb, for the 450K probes used here and for the full designs of the EPIC array and its version 2. (b) Mean within-type correlation between the beta value of a probe and the accessibility of a peak, by the distance between them (dashed: probes on another chromosome). (c) Within-type $r$ of the sequence network, two of its ablations, and the ridge on nearest probes with and without the 20 PCs, by distance from the peak to its nearest probe (held-out patients). Error bars: 95\% intervals.}
+  \label{fig:local}
+\end{figure}
+
+\paragraph{Whole-profile kernels and copy number raised the score to 0.39.}
+Replacing the 20 PCs with a kernel on the whole methylome raised the within-type $r$ from 0.190 to 0.273 (paired gain 0.083, 0.068 to 0.095, Figure~\ref{fig:ladder}a), and the gain grew with the rank of the methylation input (Appendix~\ref{app:results}). The RNA-seq kernel raised the score by 0.025 (0.016 to 0.033) to 0.298. The signal captured by the PCs was not specific to methylation, because the ridge scored 0.188 with 20 RNA-seq PCs and 0.187 with the 20 methylation PCs (on the 321 tumors with RNA-seq). Copy number alone, used directly as the prediction, gave 0.245 (0.221 to 0.270), and the methylation and RNA-seq kernels with copy number reached 0.375 (0.343 to 0.402). The nearest-gene kernel added a further 0.015 (0.013 to 0.017). The full array model thus reached 0.390 (0.359 to 0.417), about twice the score of the ridge on nearest probes and 20 PCs. That ridge reached 0.318 with the copy-number term, and the sequence network 0.292 (0.266 to 0.319). The sequence network scored 0.151 (0.134 to 0.173) with only tumors held out, and 0.294 with the copy-number term, so the held-out peaks do not explain its gap to the per-peak models.
+
+About 90\% of the test peaks are on four chromosomes, so we refit every per-peak model at 20,000 random peaks outside the test regions (open circles in Figure~\ref{fig:ladder}a). There, the full array model reached 0.379 (0.349 to 0.406), and each of these models was within 0.02 of its test score (Appendix~\ref{app:results}). When only tumor groups of at least four or at least five tumors were scored, the methylation and RNA-seq kernels with copy number reached 0.362 and 0.343, against 0.375 for all groups, and the order of the models was unchanged (Table~\ref{tab:models}). Scores were lower for held-out cancer types, where copy number dominated (Figure~\ref{fig:ladder}b). The methylation kernel reached 0.161, copy number alone 0.239, and the full array model 0.297.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{ladder.pdf}
+  \caption{Within-type $r$ on the 36,224 autosomal test peaks for (a) held-out patients and (b) held-out cancer types. Gray: replicate ceiling and reference models. Orange: the ridge on nearest probes and the kernel models, fit per peak on the arrays (green: copy number used directly as the prediction). Blue: sequence network. Open circles: models refit at other peaks. (c) Share of the repeatable within-type variance explained by five of the models. Hatched: input and target from different libraries. Error bars: 95\% intervals.}
+  \label{fig:ladder}
+\end{figure}
+
+\paragraph{The copy-number signal followed DNA dosage.}
+ATAC-seq signal is known to scale with the DNA copy number of a locus~\autocite{su2025cnnorm,vroland2026dosage}, and we tested whether this dosage accounts for the copy-number term. The mean accessibility of a chromosome followed its mean copy number within a cancer type (median $r=0.786$ over the 22 autosomes, Figure~\ref{fig:dosage}a). At 4,841 breakpoints in 270 tumors, peaks within 10\,kb on the high-copy side already exceeded the low-copy side by 0.487 (0.424 to 0.556) per unit of log ratio (Figure~\ref{fig:dosage}b), which is 89\% of the excess 0.2 to 1\,Mb from the breakpoint. Averaged over the high-copy side to 1\,Mb, the change was 0.813 (0.736 to 0.895) times the dosage expectation, 0.964 at gains and 0.678 at losses (Figure~\ref{fig:dosage}c), and a control tumor of the same cancer type did not change ($-0.010$). Such a shortfall is expected where the ATAC-seq sample contains fewer cancer cells than the array sample, as examined below. After copy number was regressed out of predictions and observations, the methylation and RNA-seq kernels scored nearly the same with and without the copy-number term (0.259 and 0.263). The copy-number term therefore supplied DNA dosage rather than a better model of regulation.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{dosage.pdf}
+  \caption{Accessibility and copy number. (a) Within-type correlation across tumors between the mean accessibility of a chromosome and its mean copy number (blue), or the mean copy number of other chromosomes (gray, median). (b) Accessibility around copy-number breakpoints, relative to the low-copy side 0.2 to 1\,Mb away, per unit of log ratio, in the tumor with the breakpoint (blue) and in another tumor of its cancer type (gray). Dashed: linear form of the dosage expectation, $e\,x$. Dotted: breakpoint. (c) Observed change at breakpoints relative to the dosage expectation (dashed: 1). Error bars in (b) and (c): 95\% intervals.}
+  \label{fig:dosage}
+\end{figure}
+
+\paragraph{The tumor's own accessibility at other peaks outperformed the arrays.}
+Technical replicates agreed with a within-type $r_{12}$ of 0.62, which gives a replicate ceiling of 0.876 (0.866 to 0.888). The reference model on other chromosomes reached 0.543 (0.527 to 0.559), and 0.702 when the tumor's own peaks within 10\,kb were added (Figure~\ref{fig:ladder}a). Of the repeatable within-type variance, the ridge on nearest probes and 20 PCs explained 10\%, the methylation and RNA-seq kernels 17\%, the same kernels with copy number 23\%, the tumor's own accessibility on other chromosomes 41\%, and the same with nearby peaks 63\% (Figure~\ref{fig:ladder}c, with input and target from different libraries for the last two). Adding the methylation and RNA-seq kernels did not improve the reference model on other chromosomes (difference 0.0001, interval includes zero), whereas adding copy number raised its score to 0.583. What the methylation and RNA-seq kernels predicted was therefore contained in the genome-wide accessibility signal of the ATAC-seq sample itself. A per-tumor effect of guanine--cytosine (GC) content or peak strength does not explain these scores (Appendix~\ref{app:results}).
+
+\paragraph{The arrays and ATAC-seq described different samples.}
+The cancer-cell fraction estimated from the ATAC-seq sample agreed only weakly with the ABSOLUTE purity of the array sample (correlation within cancer type 0.362, 0.263 to 0.447, Figure~\ref{fig:samples}a). The ATAC-seq fraction was below 0.6 of the array purity in 40 of the 230 fitted tumors. In these \emph{low-ratio tumors}, the methylation and RNA-seq kernels scored 0.192, which is 0.106 (0.044 to 0.154) below their score in the whole cohort, whereas the reference model on other chromosomes scored 0.597 (Figure~\ref{fig:samples}b). The data do not separate two explanations: a difference between the two tissue portions, and a low cancer-cell content of the ATAC-seq sample itself. Multi-region data from colorectal cancers~\autocite{heide2022crc} show that differences of this kind occur between regions of one tumor (Appendix~\ref{app:methods}). Relative to the covariance within one sample, the covariance between expression and promoter accessibility was 0.910 (0.803 to 0.991) between two samples of the same region and 0.650 (0.572 to 0.768) between samples of different regions (Figure~\ref{fig:samples}c).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{samples.pdf}
+  \caption{The two samples of a tumor. (a) Cancer-cell fraction estimated from the ATAC-seq sample against the ABSOLUTE purity of the array sample ($r$: correlation within cancer type). Dashed: identity. Orange: low-ratio tumors. Blue: other fitted tumors. (b) Within-type $r$ of four models by the ratio of the two fractions. (c) Covariance between expression and promoter accessibility in multi-region colorectal samples (blue), relative to the covariance within one sample (gray). Error bars: 95\% intervals.}
+  \label{fig:samples}
+\end{figure}
+
+\section{Discussion}
+
+We expected methylation near a regulatory element to supply the tumor-specific signal absent from a sequence model. The results did not support this expectation for 450K arrays. Methylation was informative only within about 1\,kb of an element, and most distal elements lack a probe at that range. The arrays predicted two other kinds of variation. One is DNA dosage, which follows the copy-number profile to within 10\,kb of a breakpoint and is a property of the template rather than of regulation. The other is a tumor-wide state, which the methylome and the transcriptome described about equally well and which a full-profile kernel captured better than a few PCs.
+
+These results bound what an imputation of accessibility from the TCGA arrays can provide. For a new patient of a known cancer type, the full array model reached a within-type $r$ of 0.39, or about 15\% of the within-type variance at a typical peak ($r^2$). Pooled over peaks, the methylation and RNA-seq kernels with copy number explained 23\% of the variance that technical replicates share. An imputed profile would thus consist of the cancer-type mean, the tumor's copy-number profile, and a tumor-wide component, and an association found in imputed data could reflect copy number alone. For cancer types absent from training, most of the predictable variation was copy number. Imputed accessibility from 450K arrays therefore appears suited to analyses of copy-number dosage and of broad tumor programs, rather than to element-level comparisons within a cancer type.
+
+The cohort is small (332 tumors, scored in groups of 2 to 9), and the kernel models were still improving with the number of training tumors (Appendix~\ref{app:results}). The arrays and ATAC-seq sampled different portions of each tumor, and the low-ratio tumors were predicted worse from the arrays, so part of the gap to the replicate ceiling may reflect the samples rather than the models. The replicate ceiling and the reference scores also include technical variation of the nuclei preparation, which an array cannot predict.
+
+As a first next step, assays run on the same tissue portion, or on the same nuclei, would show how much of the gap reflects the sampling of the tumor. Second, denser methylation from EPIC arrays or bisulfite sequencing would measure more elements. Third, the sequence network should receive a tumor representation of higher rank than 20 PCs in addition to its copy-number term, since these two changes produced most of the gain of the kernel models.
+
+\paragraph{Code and data.}
+Repository: \url{\repourl}. It contains the code, result tables, and run logs, and the processed data are attached to its \href{\repourl/releases/tag/v1.0}{release v1.0}.
+
+{\footnotesize\setlength{\bibitemsep}{1pt}\printbibliography}
+
+\clearpage
+\appendix
+\renewcommand{\thefigure}{A\arabic{figure}}
+\renewcommand{\thetable}{A\arabic{table}}
+\setcounter{figure}{0}
+\setcounter{table}{0}
+
+\section{Additional methods}
+\label{app:methods}
+
+\paragraph{Folds and scored groups.}
+For held-out cancer types, cancer types whose mean accessibility profiles correlate above 0.4 share a fold, which keeps similar types out of the training set of a held-out type. For held-out patients, 85 groups with 309 tumors were scored. Four cancer types with two to five tumors each (TCGA codes CESC, CHOL, SKCM, and UCEC) had fewer than two tumors in every fold and were not scored.
+
+\paragraph{Network.}
+The Enformer embedding was standardized per channel and clipped at 100 standard deviations. The peak vector is the output of a linear layer (3,072 to 512) with a GELU. The tumor vector is the output of a second such layer (to 64 dimensions) applied to one-hot cancer type, purity centered on the training median, a flag for missing purity, and the 20 PCs, which were fit on training tumors. Each probe token is the output of a two-layer perceptron (5 to 64 to 64) applied to the beta value, a flag for a missing value, the signed and the absolute offset from the peak midpoint, and a flag for a probe inside the peak. One pre-norm transformer encoder layer (width 64, four heads, feed-forward width 128, no dropout) processes a learned summary token and the probe tokens, and its output at the summary token is the probe summary. A linear layer (128 to 1,024) converts the tumor vector and the probe summary into a scale $\gamma$ and a shift $\beta$. The peak vector $h$ becomes $h(1+\gamma)+\beta$, and a perceptron (512 to 512 to 1, GELU) outputs the predicted accessibility. Training used squared error, AdamW (weight decay 0.01), one epoch of 3,673 steps (3,989 with the test peaks added), batches of 128 peaks by all training tumors, a one-cycle learning-rate schedule with a peak of $3\times10^{-4}$ after 5\% of the steps, and mixed precision. The number of epochs (1, 3, or 5) and the peak learning rate ($10^{-3}$, $3\times10^{-4}$, or $10^{-4}$) were chosen once, on validation peaks in an inner split of the training tumors of fold 0, and reused for every fold. Each reported network was trained with one seed, and two further seeds changed the within-type $r$ by at most 0.014. The cancer-type input was dropped for held-out cancer types. In the variant with a copy-number term, the three tumors without copy-number segments received a log ratio of zero.
+
+\paragraph{Per-peak models.}
+Missing purity was set to the training median. Missing beta values (0.09\% of all values) were set to the training mean in the ridge inputs and to the mean over all tumors in $K_{\mathrm{cis}}$. Copy number at a peak is the log ratio of the segment at the peak midpoint, or of the nearer flanking segment for the 2\% of peaks between segments. Tumors without copy-number segments were assigned the training mean. The ridge penalty $\alpha$ was chosen from 0.01, 0.1, 1, 10, and 100 by squared error on validation peaks (1 for held-out patients and 0.1 for held-out cancer types), and the penalty of the 20 PCs in the same way from 1, 10, 100, 1,000, and 10,000 (100 and 10). Penalties and kernel weights were chosen once per split, from the out-of-fold predictions for the held-out tumors at validation peaks, without any use of test peaks. $K_{\mathrm{meth}}$, $K_{\mathrm{rna}}$, $K_{\mathrm{cis}}$, and $K_{\mathrm{gene}}$ were each centered on the training tumors and scaled to a mean diagonal of 1. For the kernel models, the grids were $w_m \in \{0.3, 1, 3, 10\}$, $w_r \in \{0.3, 1, 3\}$, $\theta \in \{0, 0.03, 0.1, 0.3, 1\}$, and $w_g \in \{0.003, 0.01, 0.03, 0.1, 0.3, 1\}$. The weights $w_m$ and $w_r$ were chosen first, then $\theta$, then $w_g$, and the chosen $\theta$ was above zero for every model. For the full array model the chosen values were $w_m=0.3$, $w_r=1$, $\theta=0.1$, and $w_g=0.1$ for held-out patients, and 1, 1, 0.3, and 1 for held-out cancer types. Tumors without RNA-seq received a zero row in $K_{\mathrm{rna}}$ and the mean expression in $K_{\mathrm{gene}}$. The nearest gene was chosen among 16,214 expressed genes with a curated RefSeq TSS, and kernels on all genes with a TSS within 10\,kb to 1\,Mb of the peak gave a higher squared error on validation peaks for the model with copy number. For the reference models, the centering, rank, and weight of the kernel on the tumor's own accessibility were chosen on the same validation peaks. The chosen kernel has full rank and is centered across cancer types.
+
+\paragraph{Breakpoints.}
+Breakpoints are boundaries between adjacent segments of one tumor that are each at least 1\,Mb long and differ in log ratio by at least 0.2. Each segment also had to contain at least 100 array probes, the gap between the segments had to be at most 100\,kb, and peaks in the gap were excluded. Changes are relative to the peaks 0.2 to 1\,Mb from the breakpoint on the low-copy side. The control for each breakpoint is one other tumor of the same cancer type, drawn at random. The pseudocount is the prior count of 5 that Corces et al. added before the log transform. For each peak, $e$ is the mean over tumors of $1 - 2^{m-y}$, where $m$ is the minimum of the matrix. Intervals for the breakpoint and cancer-cell-fraction analyses resample tumors.
+
+\paragraph{Cancer-cell fraction of the ATAC-seq sample.}
+For each tumor, the mean deviation of accessibility at peaks of each integer copy number $C$ (ABSOLUTE calls) was fit by $\log_2(pC + 2(1-p))$ plus a constant. The fitted $p$ is the cancer-cell fraction that the ATAC-seq sample would need for its dosage response to match the tumor's copy-number profile. The fit used strong peaks ($e \geq 0.8$) on autosomes outside the test regions, and clonal ABSOLUTE segments with at most 8 copies. The deviation of a tumor at a peak was taken from the mean of the other tumors of its cancer type that were copy-neutral at that peak (array log ratio within 0.1 of zero), and divided by $e$, a linear correction that is accurate to within about 10\% for these strong peaks. Copy-number levels with at least 500 peaks were included in the fit, and $p$ was chosen from a grid from 0 to 1.5 to minimize the weighted squared error over levels. A value above 1 indicates a response stronger than expected for a pure sample. A tumor was fitted only if at least 10\% of the peaks in its fit differed from its most common copy number. Twelve fitted tumors showed no positive response ($p=0$). One tumor was the only fitted tumor of its cancer type, so 229 tumors entered the correlation with the ABSOLUTE purity. For the scores of the low-ratio tumors, predictions and observations were centered within the full tumor groups, and the correlation was taken about zero over the 35 low-ratio tumors in scored groups. The replicate ceiling of this subset was 0.795 (13 tumors), and a reliability lower by this amount accounts for about a quarter of the deficit.
+
+\paragraph{Multi-region data.}
+Heide et al.~\autocite{heide2022crc} profiled glands and small bulk samples from several regions of 30 colorectal cancers with ATAC-seq, and a subset of samples also has RNA-seq of the same tissue. For each sample, the deviation of each peak's count, or of each gene's expression, from its expectation in other patients was computed. Agreement between two samples is the covariance of these deviations across gene--promoter pairs between the two assays, relative to the covariance within one sample. The values are pooled over the 18 patients who have at least three samples with both assays, without removal of copy number, and the intervals resample patients.
+
+\paragraph{MethylSeqNet.}
+The released MethylSeqNet model was evaluated on 1,000 windows of its held-out test regions in six healthy cell types of the methylation atlas~\autocite{loyfer2023atlas}, with accessibility tracks from CATlas~\autocite{zhang2021catlas}. The methylation input was reduced to the CpG sites of the 450K array (1.1\% of the CpGs in the windows) or of the EPIC array (2.7\%), or to as many random CpG sites per window. The other CpG sites were removed from the input, so that the model interpolated between the retained sites. When they were marked as uncovered instead, the 450K positions gave 0.270, close to the score of 0.248 without methylation. The score is the correlation across 128\,bp bins after the mean over cell types is subtracted, averaged over cell types.
+
+\section{Additional results}
+\label{app:results}
+
+\paragraph{Controls on the kernel models.}
+When the kernel weights were chosen by cross-validation inside the training tumors (with the ridge penalty unchanged), the weights and score of the full array model were unchanged, and the methylation kernel scored 0.264 in place of 0.273. Scored against one library, the two reference models reached 0.492 and 0.643 with the merged input, and 0.483 and 0.619 with the input from the other library. A shared library therefore accounts for 0.009 and 0.024 of their scores. With a per-tumor effect of GC content and peak strength removed from the target, the scores of the refit methylation and RNA-seq kernels, with and without copy number, changed by at most 0.006, and the score of the reference model on other chromosomes fell by 0.031. On validation peaks, with the methylome reduced to its top 20, 50, and 100 PCs (weighted by variance), the methylation kernel scored 0.202, 0.226, and 0.245, against 0.266 with all PCs. With 25\%, 50\%, 75\%, and 100\% of the training tumors, the methylation kernel with copy number (without RNA-seq) scored 0.195, 0.274, 0.314, and 0.333 on validation peaks.
+
+\begin{figure}[!htb]
+  \centering
+  \includegraphics[width=0.75\textwidth]{methylseqnet_sparse.pdf}
+  \caption{MethylSeqNet with its methylation input reduced to array positions. Mean $r$ over six cell types across 128\,bp bins, before (blue) and after (orange) the mean over cell types is subtracted. ``Imputed from sequence'': the model's own prediction of methylation from sequence as the input. ``Other cell type'': dense methylation of a different cell type. Error bars: 95\% intervals.}
+  \label{fig:msn}
+\end{figure}
+
+\begin{table}[!htb]
+  \centering
+  \resizebox{\textwidth}{!}{\input{table_models}}
+  \caption{Median within-type $r$ on autosomal test peaks, with 95\% intervals in parentheses. The last two columns score only tumor groups of at least four or at least five tumors (held-out patients). The two networks with only tumors held out were trained for held-out patients.}
+  \label{tab:models}
+\end{table}
+
+\end{document}

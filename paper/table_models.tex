@@ -1,0 +1,26 @@
+\begin{tabular}{lcccc}
+\hline
+Model & Held-out & Held-out & Held-out patients, & Held-out patients, \\
+ & patients & cancer types & groups of 4 or more & groups of 5 or more \\
+ & & & (36 groups, 193 tumors) & (21 groups, 133 tumors) \\
+\hline
+\multicolumn{5}{l}{\textit{Reference values from the ATAC-seq sample itself}} \\
+Replicate ceiling & 0.876 (0.866 to 0.888) & 0.878 (0.862 to 0.891) & -- & -- \\
+Own accessibility + own peaks within 10 kb & 0.702 (0.691 to 0.713) & 0.649 (0.627 to 0.661) & -- & -- \\
+Own accessibility, other chromosomes & 0.543 (0.527 to 0.559) & 0.415 (0.399 to 0.431) & -- & -- \\
+\multicolumn{5}{l}{\textit{Per-peak models on the arrays}} \\
+Full array model (+ nearest gene) & 0.390 (0.359 to 0.417) & 0.297 (0.256 to 0.329) & -- & -- \\
+Methylation + RNA-seq kernels + copy number & 0.375 (0.343 to 0.402) & 0.275 (0.236 to 0.308) & 0.362 (0.319 to 0.401) & 0.343 (0.283 to 0.388) \\
+Ridge, nearest probes + 20 PCs + copy number & 0.318 (0.290 to 0.346) & 0.249 (0.213 to 0.281) & 0.313 (0.274 to 0.350) & 0.294 (0.238 to 0.342) \\
+Methylation + RNA-seq kernels & 0.298 (0.269 to 0.321) & 0.178 (0.152 to 0.200) & 0.288 (0.251 to 0.320) & 0.265 (0.217 to 0.306) \\
+Methylation kernel & 0.273 (0.245 to 0.297) & 0.161 (0.135 to 0.183) & 0.262 (0.226 to 0.292) & 0.237 (0.193 to 0.278) \\
+Copy number alone & 0.245 (0.221 to 0.270) & 0.239 (0.204 to 0.269) & 0.234 (0.200 to 0.266) & 0.224 (0.180 to 0.266) \\
+Ridge, nearest probes + 20 PCs & 0.190 (0.165 to 0.212) & 0.110 (0.096 to 0.125) & 0.194 (0.163 to 0.223) & 0.174 (0.141 to 0.204) \\
+Ridge, nearest probes & 0.080 (0.068 to 0.099) & 0.058 (0.050 to 0.075) & 0.076 (0.065 to 0.098) & 0.072 (0.064 to 0.090) \\
+\multicolumn{5}{l}{\textit{Sequence network}} \\
+Sequence network & 0.146 (0.130 to 0.167) & 0.102 (0.085 to 0.124) & 0.140 (0.118 to 0.167) & 0.118 (0.095 to 0.148) \\
+Sequence network + copy number & 0.292 (0.266 to 0.319) & 0.253 (0.217 to 0.289) & 0.283 (0.247 to 0.316) & 0.259 (0.209 to 0.300) \\
+Sequence network, only tumors held out & 0.151 (0.134 to 0.173) & -- & -- & -- \\
+Sequence network + copy number, only tumors held out & 0.294 (0.268 to 0.321) & -- & -- & -- \\
+\hline
+\end{tabular}

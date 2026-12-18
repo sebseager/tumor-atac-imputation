@@ -1,0 +1,50 @@
+genes in the RNA table 20501 | expressed in at least 10% of the 321 tumors with RNA-seq: 19331 | of those with a RefSeq TSS: 16214 (28202 TSS)
+nearest gene                     test peaks with at least one gene 1.000 | median genes 1, largest 1 | validation peaks 1.000
+genes with a TSS within 10 kb    test peaks with at least one gene 0.295 | median genes 1, largest 5 | validation peaks 0.247
+genes with a TSS within 50 kb    test peaks with at least one gene 0.614 | median genes 2, largest 12 | validation peaks 0.564
+genes with a TSS within 100 kb   test peaks with at least one gene 0.757 | median genes 2, largest 22 | validation peaks 0.719
+genes with a TSS within 500 kb   test peaks with at least one gene 0.956 | median genes 8, largest 45 | validation peaks 0.953
+genes with a TSS within 1 Mb     test peaks with at least one gene 0.989 | median genes 15, largest 79 | validation peaks 0.995
+validation | Kmr   + nearest gene                     lowest MSE 0.34007 at weight 0.3 | r 0.3426   (base 0.2998, MSE 0.35003)
+validation | Kmr   + genes with a TSS within 10 kb    lowest MSE 0.34532 at weight 0.3 | r 0.3197   (base 0.2998, MSE 0.35003)
+validation | Kmr   + genes with a TSS within 50 kb    lowest MSE 0.34154 at weight 0.3 | r 0.3364   (base 0.2998, MSE 0.35003)
+validation | Kmr   + genes with a TSS within 100 kb   lowest MSE 0.33988 at weight 0.3 | r 0.3451   (base 0.2998, MSE 0.35003)
+validation | Kmr   + genes with a TSS within 500 kb   lowest MSE 0.33788 at weight 0.3 | r 0.3593   (base 0.2998, MSE 0.35003)
+validation | Kmr   + genes with a TSS within 1 Mb     lowest MSE 0.33860 at weight 0.3 | r 0.3569   (base 0.2998, MSE 0.35003)
+validation | Kmr: picked genes with a TSS within 500 kb, weight 0.3 | no cis kernel 0.2878 -> with expression 0.3569 | cis kernel 0.2998 -> with expression 0.3593 | gene labels permuted (weight 0.003, edge of the grid) 0.3000  [107 s]
+validation | Kmrcn + nearest gene                     lowest MSE 0.33196 at weight 0.1 | r 0.3797   (base 0.3626, MSE 0.33762)
+validation | Kmrcn + genes with a TSS within 10 kb    lowest MSE 0.33474 at weight 0.1 | r 0.3713   (base 0.3626, MSE 0.33762)
+validation | Kmrcn + genes with a TSS within 50 kb    lowest MSE 0.33300 at weight 0.1 | r 0.3770   (base 0.3626, MSE 0.33762)
+validation | Kmrcn + genes with a TSS within 100 kb   lowest MSE 0.33244 at weight 0.1 | r 0.3785   (base 0.3626, MSE 0.33762)
+validation | Kmrcn + genes with a TSS within 500 kb   lowest MSE 0.33322 at weight 0.1 | r 0.3774   (base 0.3626, MSE 0.33762)
+validation | Kmrcn + genes with a TSS within 1 Mb     lowest MSE 0.33437 at weight 0.1 | r 0.3737   (base 0.3626, MSE 0.33762)
+validation | Kmrcn: picked nearest gene, weight 0.1 | no cis kernel 0.3559 -> with expression 0.3765 | cis kernel 0.3626 -> with expression 0.3797 | gene labels permuted (weight 0.003, edge of the grid) 0.3625  [200 s]
+
+Kmr: solver check against the saved predictions: largest absolute difference 2.38e-07
+test | Kmr   | all peaks                            peaks  36224 | base 0.2980 | with expression 0.3646 (0.3326 to 0.3909) | difference +0.0666 (+0.0566 to +0.0767) | permuted -0.0000 (-0.0002 to +0.0002) | copy number removed: 0.2626 -> 0.2791, difference +0.0165 (+0.0120 to +0.0212)
+test | Kmr   | promoter (peak annotation)           peaks   3841 | base 0.3677 | with expression 0.4753 (0.4399 to 0.5077) | difference +0.1076 (+0.0914 to +0.1274) | permuted +0.0000 (-0.0005 to +0.0007) | copy number removed: 0.2928 -> 0.3160, difference +0.0232 (+0.0127 to +0.0303)
+test | Kmr   | TSS within 1 kb                      peaks   3355 | base 0.3707 | with expression 0.5019 (0.4664 to 0.5342) | difference +0.1312 (+0.1090 to +0.1508) | permuted +0.0000 (-0.0004 to +0.0008) | copy number removed: 0.2862 -> 0.3145, difference +0.0283 (+0.0175 to +0.0402)
+test | Kmr   | TSS 1 to 10 kb (promoter-proximal)   peaks   7349 | base 0.3065 | with expression 0.3945 (0.3601 to 0.4246) | difference +0.0880 (+0.0732 to +0.1012) | permuted -0.0000 (-0.0004 to +0.0004) | copy number removed: 0.2691 -> 0.2947, difference +0.0256 (+0.0188 to +0.0320)
+test | Kmr   | TSS 10 to 100 kb                     peaks  16709 | base 0.2994 | with expression 0.3603 (0.3290 to 0.3859) | difference +0.0609 (+0.0519 to +0.0715) | permuted -0.0000 (-0.0003 to +0.0003) | copy number removed: 0.2689 -> 0.2835, difference +0.0146 (+0.0102 to +0.0192)
+test | Kmr   | TSS beyond 100 kb                    peaks   8811 | base 0.2554 | with expression 0.2864 (0.2591 to 0.3084) | difference +0.0309 (+0.0269 to +0.0392) | permuted -0.0003 (-0.0006 to +0.0005) | copy number removed: 0.2357 -> 0.2428, difference +0.0071 (+0.0050 to +0.0138)
+test | Kmr   | nearest probe: inside peak           peaks   6648 | base 0.3858 | with expression 0.4862 (0.4509 to 0.5156) | difference +0.1004 (+0.0817 to +0.1123) | permuted -0.0004 (-0.0004 to +0.0005) | copy number removed: 0.3312 -> 0.3510, difference +0.0197 (+0.0123 to +0.0272)
+test | Kmr   | nearest probe: <1 kb                 peaks   6717 | base 0.3210 | with expression 0.3980 (0.3629 to 0.4251) | difference +0.0770 (+0.0628 to +0.0871) | permuted -0.0004 (-0.0004 to +0.0005) | copy number removed: 0.2842 -> 0.3065, difference +0.0223 (+0.0153 to +0.0264)
+test | Kmr   | nearest probe: 1-4 kb                peaks   6943 | base 0.2880 | with expression 0.3520 (0.3217 to 0.3778) | difference +0.0640 (+0.0541 to +0.0748) | permuted -0.0000 (-0.0005 to +0.0005) | copy number removed: 0.2551 -> 0.2738, difference +0.0187 (+0.0134 to +0.0234)
+test | Kmr   | nearest probe: none within 4 kb      peaks  15916 | base 0.2575 | with expression 0.3111 (0.2798 to 0.3319) | difference +0.0536 (+0.0453 to +0.0619) | permuted -0.0002 (-0.0004 to +0.0003) | copy number removed: 0.2330 -> 0.2458, difference +0.0128 (+0.0099 to +0.0182)
+test | Kmr   | with a gene in the picked form       peaks  34637 | base 0.3019 | with expression 0.3707 (0.3385 to 0.3971) | difference +0.0688 (+0.0585 to +0.0793) | permuted -0.0000 (-0.0002 to +0.0003) | copy number removed: 0.2653 -> 0.2826, difference +0.0172 (+0.0125 to +0.0220)
+test | Kmr   | without a gene in the picked form    peaks   1587 | base 0.2049 | with expression 0.2049 (0.1777 to 0.2301) | difference +0.0000 (+0.0000 to +0.0000) | permuted +0.0000 (+0.0000 to +0.0000) | copy number removed: 0.1971 -> 0.1971, difference +0.0000 (+0.0000 to +0.0000)
+
+Kmrcn: solver check against the saved predictions: largest absolute difference 2.38e-07
+test | Kmrcn | all peaks                            peaks  36224 | base 0.3746 | with expression 0.3900 (0.3587 to 0.4168) | difference +0.0154 (+0.0134 to +0.0174) | permuted -0.0002 (-0.0004 to +0.0001) | copy number removed: 0.2587 -> 0.2801, difference +0.0214 (+0.0186 to +0.0244)
+test | Kmrcn | promoter (peak annotation)           peaks   3841 | base 0.4901 | with expression 0.5129 (0.4770 to 0.5442) | difference +0.0228 (+0.0187 to +0.0275) | permuted +0.0003 (-0.0008 to +0.0006) | copy number removed: 0.2961 -> 0.3301, difference +0.0340 (+0.0257 to +0.0372)
+test | Kmrcn | TSS within 1 kb                      peaks   3355 | base 0.5151 | with expression 0.5457 (0.5091 to 0.5795) | difference +0.0306 (+0.0256 to +0.0351) | permuted -0.0001 (-0.0008 to +0.0006) | copy number removed: 0.2912 -> 0.3335, difference +0.0423 (+0.0347 to +0.0499)
+test | Kmrcn | TSS 1 to 10 kb (promoter-proximal)   peaks   7349 | base 0.3968 | with expression 0.4207 (0.3840 to 0.4494) | difference +0.0239 (+0.0197 to +0.0263) | permuted +0.0003 (-0.0008 to +0.0003) | copy number removed: 0.2676 -> 0.2995, difference +0.0319 (+0.0284 to +0.0381)
+test | Kmrcn | TSS 10 to 100 kb                     peaks  16709 | base 0.3681 | with expression 0.3830 (0.3515 to 0.4093) | difference +0.0149 (+0.0117 to +0.0159) | permuted -0.0002 (-0.0005 to +0.0002) | copy number removed: 0.2642 -> 0.2833, difference +0.0191 (+0.0163 to +0.0221)
+test | Kmrcn | TSS beyond 100 kb                    peaks   8811 | base 0.3162 | with expression 0.3213 (0.2939 to 0.3461) | difference +0.0051 (+0.0042 to +0.0093) | permuted -0.0004 (-0.0008 to +0.0004) | copy number removed: 0.2282 -> 0.2364, difference +0.0083 (+0.0062 to +0.0125)
+test | Kmrcn | nearest probe: inside peak           peaks   6648 | base 0.4987 | with expression 0.5171 (0.4831 to 0.5494) | difference +0.0184 (+0.0170 to +0.0235) | permuted -0.0006 (-0.0006 to +0.0004) | copy number removed: 0.3329 -> 0.3609, difference +0.0280 (+0.0236 to +0.0333)
+test | Kmrcn | nearest probe: <1 kb                 peaks   6717 | base 0.4026 | with expression 0.4223 (0.3860 to 0.4496) | difference +0.0197 (+0.0156 to +0.0219) | permuted -0.0003 (-0.0008 to +0.0004) | copy number removed: 0.2810 -> 0.3091, difference +0.0281 (+0.0227 to +0.0315)
+test | Kmrcn | nearest probe: 1-4 kb                peaks   6943 | base 0.3594 | with expression 0.3758 (0.3444 to 0.4007) | difference +0.0163 (+0.0136 to +0.0189) | permuted +0.0003 (-0.0008 to +0.0004) | copy number removed: 0.2493 -> 0.2747, difference +0.0254 (+0.0196 to +0.0270)
+test | Kmrcn | nearest probe: none within 4 kb      peaks  15916 | base 0.3272 | with expression 0.3382 (0.3075 to 0.3610) | difference +0.0110 (+0.0097 to +0.0139) | permuted -0.0002 (-0.0006 to +0.0003) | copy number removed: 0.2268 -> 0.2416, difference +0.0148 (+0.0135 to +0.0192)
+test | Kmrcn | with a gene in the picked form       peaks  36224 | base 0.3746 | with expression 0.3900 (0.3587 to 0.4168) | difference +0.0154 (+0.0134 to +0.0174) | permuted -0.0002 (-0.0004 to +0.0001) | copy number removed: 0.2587 -> 0.2801, difference +0.0214 (+0.0186 to +0.0244)
+done  [287 s]
+exit 0

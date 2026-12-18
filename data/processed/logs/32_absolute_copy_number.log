@@ -1,0 +1,14 @@
+peaks 562709 | midpoints lifted to the same chromosome in hg19: 561246 | left out: 1463
+tumors with ABSOLUTE segments: 318 of 332 | segments: 72925
+build: every segment end lies within its hg19 chromosome; segments run past the end of the hg38 chromosome on 14 chromosomes (chr1, chr2, chr4, chr6, chr8, chr9, ...)
+autosomal peaks inside a segment, median over the tumors with calls: 0.994 | of those, in a subclonal segment: 0.135
+share of peak-by-tumor entries by integer copy number: {1: 0.075, 2: 0.591, 3: 0.172, 4: 0.111, 5: 0.026, 6: 0.013, 7: 0.011}
+columns, all segments with at least 50 peaks (61252 in 317 tumors), observed array log ratio against rebuilt: r = 0.927, slope 0.969, median absolute difference 0.036
+columns, all segments with at least 50 peaks (61252 in 317 tumors), observed array log ratio against rebuilt_pure: r = 0.852, slope 0.555, median absolute difference 0.075
+columns, clonal segments with at least 50 peaks (45657 in 317 tumors), observed array log ratio against rebuilt: r = 0.928, slope 1.014, median absolute difference 0.030
+columns, clonal segments with at least 50 peaks (45657 in 317 tumors), observed array log ratio against rebuilt_pure: r = 0.859, slope 0.582, median absolute difference 0.057
+columns, subclonal segments with at least 50 peaks (15595 in 286 tumors), observed array log ratio against rebuilt: r = 0.929, slope 0.877, median absolute difference 0.067
+columns, subclonal segments with at least 50 peaks (15595 in 286 tumors), observed array log ratio against rebuilt_pure: r = 0.839, slope 0.495, median absolute difference 0.144
+columns, per tumor (clonal segments, at least 5): median r 0.968, 5th percentile 0.769, tumors with r below 0.8: 19 of 307
+aliquot: tumors with an ABSOLUTE call 320 | same aliquot as the GDC copy-number file 314 | same vial and portion as the methylation array 317 | as the copy-number array of 30_tissue_portions.py 317
+   examples: [{'absolute': 'TCGA-DJ-A13X-01A-11D-A10T-01', 'gdc_file': 'TCGA-DJ-A13X-01A-11D-A10T-01', 'meth_portion': '01A-11'}, {'absolute': 'TCGA-AR-A0U0-01A-11D-A107-01', 'gdc_file': 'TCGA-AR-A0U0-01A-11D-A107-01', 'meth_portion': '01A-11'}, {'absolute': 'TCGA-77-A5G6-01A-11D-A27J-01', 'gdc_file': 'TCGA-77-A5G6-01A-11D-A27J-01', 'meth_portion': '01A-11'}]

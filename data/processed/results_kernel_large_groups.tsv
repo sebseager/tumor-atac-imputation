@@ -1,0 +1,244 @@
+min_group_size	groups	tumors	cancer_types	peak_set	model	minus_model	within_type_r	ci_lo	ci_hi
+2	85	309	19	all	CN		0.2331	0.2113	0.2563
+2	85	309	19	all	Km		0.2784	0.2526	0.3028
+2	85	309	19	all	Kmcn		0.3539	0.3255	0.3805
+2	85	309	19	all	Kmr		0.3004	0.2735	0.3253
+2	85	309	19	all	Kmrcn		0.3699	0.3401	0.3967
+2	85	309	19	all	M1		0.0756	0.0645	0.0957
+2	85	309	19	all	M1pc		0.1971	0.1740	0.2204
+2	85	309	19	all	M1pccn		0.3130	0.2859	0.3403
+2	85	309	19	all	M1acc		0.3699	0.3522	0.3883
+2	85	309	19	all	full		0.1442	0.1285	0.1647
+2	85	309	19	all	fullcn		0.2820	0.2577	0.3071
+2	85	309	19	all	Km	M1pc	0.0813	0.0666	0.0926
+2	85	309	19	all	Km	M1	0.2028	0.1731	0.2194
+2	85	309	19	all	Kmcn	M1pccn	0.0409	0.0306	0.0487
+2	85	309	19	all	Kmr	Km	0.0220	0.0136	0.0297
+2	85	309	19	all	Kmrcn	Kmcn	0.0160	0.0087	0.0225
+2	85	309	19	all	Kmrcn	M1pccn	0.0569	0.0437	0.0672
+2	85	309	19	all	Kmr	M1pc	0.1034	0.0857	0.1164
+2	85	309	19	all	Km	full	0.1342	0.1134	0.1479
+2	85	309	19	all	Kmcn	fullcn	0.0719	0.0590	0.0845
+2	85	309	19	all	Kmcn	CN	0.1209	0.1001	0.1407
+2	85	309	19	all	Km	CN	0.0453	0.0150	0.0733
+2	85	309	19	all	Kmr	CN	0.0674	0.0382	0.0948
+2	85	309	19	all	Kmcn	Km	0.0756	0.0640	0.0905
+2	85	309	19	all	Kmrcn	Kmr	0.0695	0.0598	0.0830
+2	85	309	19	all	Km	M1acc	-0.0915	-0.1170	-0.0684
+2	85	309	19	all	Kmr	M1acc	-0.0695	-0.0955	-0.0449
+2	85	309	19	autosomes	CN		0.2446	0.2226	0.2700
+2	85	309	19	autosomes	Km		0.2728	0.2456	0.2975
+2	85	309	19	autosomes	Kmcn		0.3576	0.3270	0.3850
+2	85	309	19	autosomes	Kmr		0.2980	0.2697	0.3241
+2	85	309	19	autosomes	Kmrcn		0.3746	0.3428	0.4018
+2	85	309	19	autosomes	M1		0.0799	0.0683	0.1000
+2	85	309	19	autosomes	M1pc		0.1896	0.1653	0.2125
+2	85	309	19	autosomes	M1pccn		0.3183	0.2895	0.3467
+2	85	309	19	autosomes	M1acc		0.3704	0.3531	0.3889
+2	85	309	19	autosomes	full		0.1458	0.1305	0.1673
+2	85	309	19	autosomes	fullcn		0.2918	0.2660	0.3175
+2	85	309	19	autosomes	Km	M1pc	0.0832	0.0679	0.0946
+2	85	309	19	autosomes	Km	M1	0.1929	0.1634	0.2101
+2	85	309	19	autosomes	Kmcn	M1pccn	0.0393	0.0286	0.0470
+2	85	309	19	autosomes	Kmr	Km	0.0252	0.0166	0.0329
+2	85	309	19	autosomes	Kmrcn	Kmcn	0.0171	0.0098	0.0233
+2	85	309	19	autosomes	Kmrcn	M1pccn	0.0564	0.0428	0.0668
+2	85	309	19	autosomes	Kmr	M1pc	0.1084	0.0902	0.1221
+2	85	309	19	autosomes	Km	full	0.1270	0.1045	0.1408
+2	85	309	19	autosomes	Kmcn	fullcn	0.0657	0.0516	0.0770
+2	85	309	19	autosomes	Kmcn	CN	0.1130	0.0908	0.1313
+2	85	309	19	autosomes	Km	CN	0.0282	-0.0034	0.0546
+2	85	309	19	autosomes	Kmr	CN	0.0534	0.0223	0.0794
+2	85	309	19	autosomes	Kmcn	Km	0.0848	0.0724	0.1006
+2	85	309	19	autosomes	Kmrcn	Kmr	0.0767	0.0657	0.0904
+2	85	309	19	autosomes	Km	M1acc	-0.0976	-0.1246	-0.0734
+2	85	309	19	autosomes	Kmr	M1acc	-0.0724	-0.0993	-0.0471
+2	85	309	19	autosomes, inside peak	CN		0.3166	0.2856	0.3504
+2	85	309	19	autosomes, inside peak	Km		0.3578	0.3302	0.3873
+2	85	309	19	autosomes, inside peak	Kmcn		0.4919	0.4567	0.5220
+2	85	309	19	autosomes, inside peak	Kmr		0.3858	0.3572	0.4157
+2	85	309	19	autosomes, inside peak	Kmrcn		0.4987	0.4629	0.5300
+2	85	309	19	autosomes, inside peak	M1		0.2538	0.2262	0.2826
+2	85	309	19	autosomes, inside peak	M1pc		0.2965	0.2727	0.3235
+2	85	309	19	autosomes, inside peak	M1pccn		0.4708	0.4343	0.5032
+2	85	309	19	autosomes, inside peak	M1acc		0.4266	0.4095	0.4496
+2	85	309	19	autosomes, inside peak	full		0.2384	0.2132	0.2587
+2	85	309	19	autosomes, inside peak	fullcn		0.4298	0.3965	0.4607
+2	85	309	19	autosomes, inside peak	Km	M1pc	0.0613	0.0467	0.0738
+2	85	309	19	autosomes, inside peak	Km	M1	0.1040	0.0820	0.1248
+2	85	309	19	autosomes, inside peak	Kmcn	M1pccn	0.0211	0.0130	0.0278
+2	85	309	19	autosomes, inside peak	Kmr	Km	0.0280	0.0171	0.0387
+2	85	309	19	autosomes, inside peak	Kmrcn	Kmcn	0.0068	0.0011	0.0138
+2	85	309	19	autosomes, inside peak	Kmrcn	M1pccn	0.0279	0.0180	0.0374
+2	85	309	19	autosomes, inside peak	Kmr	M1pc	0.0893	0.0729	0.1049
+2	85	309	19	autosomes, inside peak	Km	full	0.1194	0.0973	0.1450
+2	85	309	19	autosomes, inside peak	Kmcn	fullcn	0.0621	0.0482	0.0735
+2	85	309	19	autosomes, inside peak	Kmcn	CN	0.1753	0.1489	0.1944
+2	85	309	19	autosomes, inside peak	Km	CN	0.0411	0.0055	0.0743
+2	85	309	19	autosomes, inside peak	Kmr	CN	0.0692	0.0334	0.1026
+2	85	309	19	autosomes, inside peak	Kmcn	Km	0.1342	0.1140	0.1521
+2	85	309	19	autosomes, inside peak	Kmrcn	Kmr	0.1129	0.0939	0.1303
+2	85	309	19	autosomes, inside peak	Km	M1acc	-0.0688	-0.1008	-0.0433
+2	85	309	19	autosomes, inside peak	Kmr	M1acc	-0.0408	-0.0725	-0.0127
+4	36	193	9	all	CN		0.2223	0.1900	0.2532
+4	36	193	9	all	Km		0.2686	0.2333	0.2996
+4	36	193	9	all	Kmcn		0.3448	0.3067	0.3793
+4	36	193	9	all	Kmr		0.2915	0.2553	0.3223
+4	36	193	9	all	Kmrcn		0.3592	0.3182	0.3963
+4	36	193	9	all	M1		0.0721	0.0619	0.0947
+4	36	193	9	all	M1pc		0.2034	0.1730	0.2323
+4	36	193	9	all	M1pccn		0.3106	0.2739	0.3453
+4	36	193	9	all	M1acc		0.3800	0.3612	0.3998
+4	36	193	9	all	full		0.1380	0.1151	0.1637
+4	36	193	9	all	fullcn		0.2734	0.2387	0.3047
+4	36	193	9	all	Km	M1pc	0.0651	0.0487	0.0787
+4	36	193	9	all	Km	M1	0.1964	0.1602	0.2171
+4	36	193	9	all	Kmcn	M1pccn	0.0342	0.0221	0.0428
+4	36	193	9	all	Kmr	Km	0.0230	0.0120	0.0332
+4	36	193	9	all	Kmrcn	Kmcn	0.0144	0.0070	0.0214
+4	36	193	9	all	Kmrcn	M1pccn	0.0486	0.0335	0.0592
+4	36	193	9	all	Kmr	M1pc	0.0881	0.0680	0.1041
+4	36	193	9	all	Km	full	0.1305	0.1058	0.1481
+4	36	193	9	all	Kmcn	fullcn	0.0714	0.0555	0.0865
+4	36	193	9	all	Kmcn	CN	0.1225	0.0927	0.1492
+4	36	193	9	all	Km	CN	0.0463	0.0071	0.0835
+4	36	193	9	all	Kmr	CN	0.0693	0.0329	0.1024
+4	36	193	9	all	Kmcn	Km	0.0763	0.0590	0.0931
+4	36	193	9	all	Kmrcn	Kmr	0.0677	0.0532	0.0831
+4	36	193	9	all	Km	M1acc	-0.1114	-0.1468	-0.0789
+4	36	193	9	all	Kmr	M1acc	-0.0885	-0.1237	-0.0559
+4	36	193	9	autosomes	CN		0.2336	0.1996	0.2663
+4	36	193	9	autosomes	Km		0.2620	0.2262	0.2924
+4	36	193	9	autosomes	Kmcn		0.3463	0.3059	0.3843
+4	36	193	9	autosomes	Kmr		0.2879	0.2513	0.3196
+4	36	193	9	autosomes	Kmrcn		0.3621	0.3191	0.4005
+4	36	193	9	autosomes	M1		0.0757	0.0653	0.0983
+4	36	193	9	autosomes	M1pc		0.1940	0.1632	0.2232
+4	36	193	9	autosomes	M1pccn		0.3132	0.2739	0.3505
+4	36	193	9	autosomes	M1acc		0.3807	0.3610	0.4009
+4	36	193	9	autosomes	full		0.1401	0.1183	0.1672
+4	36	193	9	autosomes	fullcn		0.2832	0.2473	0.3160
+4	36	193	9	autosomes	Km	M1pc	0.0680	0.0502	0.0814
+4	36	193	9	autosomes	Km	M1	0.1862	0.1497	0.2061
+4	36	193	9	autosomes	Kmcn	M1pccn	0.0330	0.0209	0.0421
+4	36	193	9	autosomes	Kmr	Km	0.0260	0.0152	0.0364
+4	36	193	9	autosomes	Kmrcn	Kmcn	0.0158	0.0079	0.0221
+4	36	193	9	autosomes	Kmrcn	M1pccn	0.0489	0.0332	0.0598
+4	36	193	9	autosomes	Kmr	M1pc	0.0939	0.0717	0.1110
+4	36	193	9	autosomes	Km	full	0.1218	0.0942	0.1404
+4	36	193	9	autosomes	Kmcn	fullcn	0.0631	0.0471	0.0774
+4	36	193	9	autosomes	Kmcn	CN	0.1126	0.0833	0.1374
+4	36	193	9	autosomes	Km	CN	0.0283	-0.0125	0.0654
+4	36	193	9	autosomes	Kmr	CN	0.0543	0.0172	0.0873
+4	36	193	9	autosomes	Kmcn	Km	0.0843	0.0654	0.1029
+4	36	193	9	autosomes	Kmrcn	Kmr	0.0742	0.0577	0.0908
+4	36	193	9	autosomes	Km	M1acc	-0.1187	-0.1564	-0.0856
+4	36	193	9	autosomes	Kmr	M1acc	-0.0927	-0.1303	-0.0594
+4	36	193	9	autosomes, inside peak	CN		0.3114	0.2635	0.3607
+4	36	193	9	autosomes, inside peak	Km		0.3464	0.3056	0.3843
+4	36	193	9	autosomes, inside peak	Kmcn		0.4763	0.4292	0.5221
+4	36	193	9	autosomes, inside peak	Kmr		0.3767	0.3386	0.4143
+4	36	193	9	autosomes, inside peak	Kmrcn		0.4837	0.4358	0.5297
+4	36	193	9	autosomes, inside peak	M1		0.2461	0.2185	0.2833
+4	36	193	9	autosomes, inside peak	M1pc		0.2956	0.2645	0.3292
+4	36	193	9	autosomes, inside peak	M1pccn		0.4622	0.4148	0.5072
+4	36	193	9	autosomes, inside peak	M1acc		0.4328	0.4132	0.4592
+4	36	193	9	autosomes, inside peak	full		0.2242	0.1956	0.2609
+4	36	193	9	autosomes, inside peak	fullcn		0.4200	0.3747	0.4628
+4	36	193	9	autosomes, inside peak	Km	M1pc	0.0508	0.0331	0.0635
+4	36	193	9	autosomes, inside peak	Km	M1	0.1003	0.0701	0.1225
+4	36	193	9	autosomes, inside peak	Kmcn	M1pccn	0.0141	0.0065	0.0235
+4	36	193	9	autosomes, inside peak	Kmr	Km	0.0303	0.0171	0.0451
+4	36	193	9	autosomes, inside peak	Kmrcn	Kmcn	0.0074	-0.0006	0.0144
+4	36	193	9	autosomes, inside peak	Kmrcn	M1pccn	0.0215	0.0124	0.0320
+4	36	193	9	autosomes, inside peak	Kmr	M1pc	0.0811	0.0600	0.0986
+4	36	193	9	autosomes, inside peak	Km	full	0.1222	0.0891	0.1473
+4	36	193	9	autosomes, inside peak	Kmcn	fullcn	0.0563	0.0406	0.0731
+4	36	193	9	autosomes, inside peak	Kmcn	CN	0.1649	0.1349	0.1942
+4	36	193	9	autosomes, inside peak	Km	CN	0.0351	-0.0111	0.0815
+4	36	193	9	autosomes, inside peak	Kmr	CN	0.0653	0.0234	0.1098
+4	36	193	9	autosomes, inside peak	Kmcn	Km	0.1299	0.1021	0.1580
+4	36	193	9	autosomes, inside peak	Kmrcn	Kmr	0.1071	0.0817	0.1306
+4	36	193	9	autosomes, inside peak	Km	M1acc	-0.0864	-0.1310	-0.0500
+4	36	193	9	autosomes, inside peak	Kmr	M1acc	-0.0562	-0.0973	-0.0178
+5	21	133	6	all	CN		0.2099	0.1679	0.2481
+5	21	133	6	all	Km		0.2405	0.1970	0.2801
+5	21	133	6	all	Kmcn		0.3183	0.2664	0.3612
+5	21	133	6	all	Kmr		0.2668	0.2200	0.3088
+5	21	133	6	all	Kmrcn		0.3360	0.2808	0.3808
+5	21	133	6	all	M1		0.0688	0.0612	0.0865
+5	21	133	6	all	M1pc		0.1792	0.1460	0.2090
+5	21	133	6	all	M1pccn		0.2869	0.2345	0.3324
+5	21	133	6	all	M1acc		0.3606	0.3422	0.3827
+5	21	133	6	all	full		0.1147	0.0924	0.1428
+5	21	133	6	all	fullcn		0.2465	0.1997	0.2855
+5	21	133	6	all	Km	M1pc	0.0612	0.0417	0.0783
+5	21	133	6	all	Km	M1	0.1716	0.1290	0.2003
+5	21	133	6	all	Kmcn	M1pccn	0.0314	0.0154	0.0448
+5	21	133	6	all	Kmr	Km	0.0263	0.0170	0.0361
+5	21	133	6	all	Kmrcn	Kmcn	0.0177	0.0101	0.0233
+5	21	133	6	all	Kmrcn	M1pccn	0.0491	0.0300	0.0621
+5	21	133	6	all	Kmr	M1pc	0.0875	0.0671	0.1048
+5	21	133	6	all	Km	full	0.1257	0.1001	0.1452
+5	21	133	6	all	Kmcn	fullcn	0.0718	0.0546	0.0864
+5	21	133	6	all	Kmcn	CN	0.1084	0.0747	0.1402
+5	21	133	6	all	Km	CN	0.0306	-0.0161	0.0758
+5	21	133	6	all	Kmr	CN	0.0569	0.0103	0.1030
+5	21	133	6	all	Kmcn	Km	0.0778	0.0536	0.1019
+5	21	133	6	all	Kmrcn	Kmr	0.0692	0.0462	0.0886
+5	21	133	6	all	Km	M1acc	-0.1201	-0.1695	-0.0778
+5	21	133	6	all	Kmr	M1acc	-0.0938	-0.1458	-0.0532
+5	21	133	6	autosomes	CN		0.2242	0.1797	0.2659
+5	21	133	6	autosomes	Km		0.2371	0.1926	0.2775
+5	21	133	6	autosomes	Kmcn		0.3244	0.2665	0.3696
+5	21	133	6	autosomes	Kmr		0.2652	0.2168	0.3061
+5	21	133	6	autosomes	Kmrcn		0.3427	0.2835	0.3878
+5	21	133	6	autosomes	M1		0.0720	0.0642	0.0902
+5	21	133	6	autosomes	M1pc		0.1744	0.1407	0.2043
+5	21	133	6	autosomes	M1pccn		0.2944	0.2382	0.3424
+5	21	133	6	autosomes	M1acc		0.3610	0.3427	0.3853
+5	21	133	6	autosomes	full		0.1181	0.0948	0.1479
+5	21	133	6	autosomes	fullcn		0.2589	0.2091	0.3005
+5	21	133	6	autosomes	Km	M1pc	0.0627	0.0418	0.0807
+5	21	133	6	autosomes	Km	M1	0.1651	0.1234	0.1940
+5	21	133	6	autosomes	Kmcn	M1pccn	0.0301	0.0139	0.0436
+5	21	133	6	autosomes	Kmr	Km	0.0281	0.0184	0.0380
+5	21	133	6	autosomes	Kmrcn	Kmcn	0.0182	0.0103	0.0237
+5	21	133	6	autosomes	Kmrcn	M1pccn	0.0483	0.0280	0.0616
+5	21	133	6	autosomes	Kmr	M1pc	0.0907	0.0682	0.1090
+5	21	133	6	autosomes	Km	full	0.1190	0.0899	0.1409
+5	21	133	6	autosomes	Kmcn	fullcn	0.0656	0.0479	0.0785
+5	21	133	6	autosomes	Kmcn	CN	0.1003	0.0679	0.1292
+5	21	133	6	autosomes	Km	CN	0.0129	-0.0339	0.0572
+5	21	133	6	autosomes	Kmr	CN	0.0410	-0.0062	0.0854
+5	21	133	6	autosomes	Kmcn	Km	0.0874	0.0605	0.1130
+5	21	133	6	autosomes	Kmrcn	Kmr	0.0775	0.0521	0.0984
+5	21	133	6	autosomes	Km	M1acc	-0.1239	-0.1752	-0.0814
+5	21	133	6	autosomes	Kmr	M1acc	-0.0958	-0.1485	-0.0527
+5	21	133	6	autosomes, inside peak	CN		0.3096	0.2470	0.3665
+5	21	133	6	autosomes, inside peak	Km		0.3267	0.2757	0.3725
+5	21	133	6	autosomes, inside peak	Kmcn		0.4645	0.3986	0.5214
+5	21	133	6	autosomes, inside peak	Kmr		0.3633	0.3084	0.4077
+5	21	133	6	autosomes, inside peak	Kmrcn		0.4773	0.4082	0.5311
+5	21	133	6	autosomes, inside peak	M1		0.2412	0.2088	0.2784
+5	21	133	6	autosomes, inside peak	M1pc		0.2823	0.2453	0.3170
+5	21	133	6	autosomes, inside peak	M1pccn		0.4554	0.3859	0.5109
+5	21	133	6	autosomes, inside peak	M1acc		0.4138	0.3953	0.4469
+5	21	133	6	autosomes, inside peak	full		0.2022	0.1727	0.2434
+5	21	133	6	autosomes, inside peak	fullcn		0.4061	0.3354	0.4580
+5	21	133	6	autosomes, inside peak	Km	M1pc	0.0445	0.0235	0.0613
+5	21	133	6	autosomes, inside peak	Km	M1	0.0856	0.0515	0.1168
+5	21	133	6	autosomes, inside peak	Kmcn	M1pccn	0.0091	0.0013	0.0228
+5	21	133	6	autosomes, inside peak	Kmr	Km	0.0365	0.0210	0.0509
+5	21	133	6	autosomes, inside peak	Kmrcn	Kmcn	0.0128	0.0024	0.0178
+5	21	133	6	autosomes, inside peak	Kmrcn	M1pccn	0.0219	0.0103	0.0352
+5	21	133	6	autosomes, inside peak	Kmr	M1pc	0.0810	0.0555	0.1009
+5	21	133	6	autosomes, inside peak	Km	full	0.1245	0.0807	0.1555
+5	21	133	6	autosomes, inside peak	Kmcn	fullcn	0.0583	0.0406	0.0797
+5	21	133	6	autosomes, inside peak	Kmcn	CN	0.1548	0.1182	0.1884
+5	21	133	6	autosomes, inside peak	Km	CN	0.0171	-0.0369	0.0750
+5	21	133	6	autosomes, inside peak	Kmr	CN	0.0536	0.0006	0.1089
+5	21	133	6	autosomes, inside peak	Kmcn	Km	0.1377	0.1042	0.1736
+5	21	133	6	autosomes, inside peak	Kmrcn	Kmr	0.1140	0.0803	0.1442
+5	21	133	6	autosomes, inside peak	Km	M1acc	-0.0870	-0.1532	-0.0401
+5	21	133	6	autosomes, inside peak	Kmr	M1acc	-0.0505	-0.1196	-0.0042

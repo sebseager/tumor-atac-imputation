@@ -1,0 +1,113 @@
+autosomal peaks: 65483 | samples parsed: 1211 | carcinoma glands and bulks: 1016 | with at least 50000 reads: 951 | patients: 30
+C516 samples 8, regions 2 | ratio raw 0.49, local 0.51, local_pur 0.63
+C518 samples 42, regions 4 | ratio raw 0.56, local 0.56, local_pur 0.45
+C519 samples 30, regions 4 | ratio raw 0.19, local 0.18, local_pur 0.18
+C522 samples 36, regions 4 | ratio raw 0.36, local 0.34, local_pur 0.41
+C524 samples 38, regions 4 | ratio raw 0.33, local 0.24, local_pur 0.30
+C525 samples 33, regions 4 | ratio raw 0.52, local 0.47, local_pur 0.48
+C527 samples 15, regions 4 | ratio raw 0.18, local 0.18, local_pur 0.15
+C528 samples 26, regions 4 | ratio raw 0.64, local 0.66, local_pur 0.63
+C530 samples 34, regions 4 | ratio raw 0.37, local 0.26, local_pur 0.22
+C531 samples 27, regions 4 | ratio raw 0.39, local 0.34, local_pur 0.42
+C532 samples 23, regions 4 | ratio raw 0.39, local 0.35, local_pur 0.35
+C536 samples 34, regions 4 | ratio raw 0.23, local 0.23, local_pur 0.26
+C537 samples 42, regions 4 | ratio raw 0.42, local 0.35, local_pur 0.30
+C538 samples 24, regions 4 | ratio raw 0.70, local 0.64, local_pur 0.62
+C539 samples 31, regions 4 | ratio raw 0.30, local 0.25, local_pur 0.23
+C542 samples 37, regions 4 | ratio raw 0.69, local 0.65, local_pur 0.69
+C543 samples 32, regions 4 | ratio raw 0.41, local 0.38, local_pur 0.28
+C544 samples 39, regions 4 | ratio raw 0.45, local 0.38, local_pur 0.41
+C547 samples 38, regions 4 | ratio raw 0.52, local 0.48, local_pur 0.17
+C548 samples 41, regions 4 | ratio raw 0.39, local 0.36, local_pur 0.42
+C549 samples 37, regions 4 | ratio raw 0.87, local 0.87, local_pur 0.82
+C550 samples 30, regions 4 | ratio raw 0.49, local 0.48, local_pur 0.48
+C551 samples 36, regions 4 | ratio raw 0.85, local 0.80, local_pur 0.79
+C552 samples 27, regions 4 | ratio raw 0.17, local 0.11, local_pur 0.22
+C554 samples 39, regions 4 | ratio raw 0.40, local 0.40, local_pur 0.38
+C555 samples 35, regions 4 | ratio raw 0.22, local 0.19, local_pur 0.26
+C559 samples 25, regions 3 | ratio raw 0.50, local 0.45, local_pur 0.49
+C560 samples 34, regions 4 | ratio raw 0.27, local 0.24, local_pur 0.25
+C561 samples 22, regions 4 | ratio raw 0.79, local 0.73, local_pur 0.73
+C562 samples 36, regions 4 | ratio raw 0.40, local 0.34, local_pur 0.36
+
+reference, pairs from different patients (local): mean covariance -0.00172 | median same-region covariance 0.07984
+
+analysis     level           measure  n_patients  value    lo    hi  patients_at_least_0.8  patients_at_most_0.5   min   max
+ regions       raw             ratio          30  0.408 0.379 0.497                      2                    20 0.168 0.867
+ regions       raw ratio_glands_only          30  0.391 0.353 0.456                      2                    21 0.126 0.852
+ regions     local             ratio          30  0.369 0.335 0.469                      2                    22 0.112 0.869
+ regions     local ratio_glands_only          30  0.377 0.312 0.420                      2                    23 0.125 0.850
+ regions local_pur             ratio          30  0.394 0.287 0.462                      1                    23 0.150 0.818
+ regions local_pur ratio_glands_only          30  0.389 0.285 0.437                      0                    23 0.116 0.799
+genes in the expression table with a TSS: 18689 | gene-peak pairs within 1 kb: 10457
+carcinoma samples with both assays: 211 | patients with at least 3: 18 | per patient: {'C516': 1, 'C518': 7, 'C519': 1, 'C524': 7, 'C528': 2, 'C530': 2, 'C531': 4, 'C532': 3, 'C536': 2, 'C537': 7, 'C538': 10, 'C539': 2, 'C542': 13, 'C543': 7, 'C544': 22, 'C547': 2, 'C548': 3, 'C549': 11, 'C550': 12, 'C551': 30, 'C552': 14, 'C554': 16, 'C555': 1, 'C559': 18, 'C560': 9, 'C561': 4, 'C562': 1}
+real C518 same gland pairs 7
+real C524 same gland pairs 7
+real C531 same gland pairs 4
+real C532 same gland pairs 3
+real C537 same gland pairs 7
+real C538 same gland pairs 10
+real C542 same gland pairs 13
+real C543 same gland pairs 7
+real C544 same gland pairs 22
+real C548 same gland pairs 3
+real C549 same gland pairs 11
+real C550 same gland pairs 12
+real C551 same gland pairs 30
+real C552 same gland pairs 14
+real C554 same gland pairs 16
+real C559 same gland pairs 18
+real C560 same gland pairs 9
+real C561 same gland pairs 4
+genes shuffled C518 same gland pairs 7
+genes shuffled C524 same gland pairs 7
+genes shuffled C531 same gland pairs 4
+genes shuffled C532 same gland pairs 3
+genes shuffled C537 same gland pairs 7
+genes shuffled C538 same gland pairs 10
+genes shuffled C542 same gland pairs 13
+genes shuffled C543 same gland pairs 7
+genes shuffled C544 same gland pairs 22
+genes shuffled C548 same gland pairs 3
+genes shuffled C549 same gland pairs 11
+genes shuffled C550 same gland pairs 12
+genes shuffled C551 same gland pairs 30
+genes shuffled C552 same gland pairs 14
+genes shuffled C554 same gland pairs 16
+genes shuffled C559 same gland pairs 18
+genes shuffled C560 same gland pairs 9
+genes shuffled C561 same gland pairs 4
+
+                   analysis     level                                                 measure  n_patients   value      lo     hi
+          cross-assay, real       raw                        same_gland, median over patients          18  0.0207  0.0125 0.0326
+          cross-assay, real       raw                       same_region, median over patients          18  0.0192  0.0090 0.0309
+          cross-assay, real       raw                      other_region, median over patients          18  0.0159  0.0075 0.0217
+          cross-assay, real       raw                 ratio_same_region, median over patients          18  0.9489  0.8346 1.0122
+          cross-assay, real       raw                ratio_other_region, median over patients          18  0.6211  0.4559 0.8717
+          cross-assay, real     local                        same_gland, median over patients          18  0.0075  0.0011 0.0109
+          cross-assay, real     local                       same_region, median over patients          18  0.0061 -0.0005 0.0104
+          cross-assay, real     local                      other_region, median over patients          18  0.0028  0.0002 0.0079
+          cross-assay, real     local                 ratio_same_region, median over patients          18  0.8684  0.5095 1.0482
+          cross-assay, real     local                ratio_other_region, median over patients          18  0.4289  0.3553 0.9492
+          cross-assay, real local_pur                        same_gland, median over patients          18  0.0072  0.0006 0.0090
+          cross-assay, real local_pur                       same_region, median over patients          18  0.0051 -0.0002 0.0085
+          cross-assay, real local_pur                      other_region, median over patients          18  0.0029  0.0005 0.0056
+          cross-assay, real local_pur                 ratio_same_region, median over patients          18  0.8535  0.4078 0.9556
+          cross-assay, real local_pur                ratio_other_region, median over patients          18  0.4080  0.3251 0.8952
+cross-assay, genes shuffled       raw                        same_gland, median over patients          18  0.0010 -0.0006 0.0032
+cross-assay, genes shuffled       raw                       same_region, median over patients          18  0.0009 -0.0007 0.0017
+cross-assay, genes shuffled       raw                      other_region, median over patients          18  0.0002 -0.0006 0.0013
+cross-assay, genes shuffled     local                        same_gland, median over patients          18  0.0014 -0.0007 0.0028
+cross-assay, genes shuffled     local                       same_region, median over patients          18  0.0004 -0.0001 0.0011
+cross-assay, genes shuffled     local                      other_region, median over patients          18 -0.0000 -0.0008 0.0006
+cross-assay, genes shuffled local_pur                        same_gland, median over patients          18  0.0011 -0.0003 0.0034
+cross-assay, genes shuffled local_pur                       same_region, median over patients          18  0.0004 -0.0001 0.0013
+cross-assay, genes shuffled local_pur                      other_region, median over patients          18 -0.0000 -0.0007 0.0006
+          cross-assay, real       raw  ratio_same_region, pooled over patients (sum over sum)          18  0.9105  0.8028 0.9910
+          cross-assay, real       raw ratio_other_region, pooled over patients (sum over sum)          18  0.6497  0.5721 0.7676
+          cross-assay, real     local  ratio_same_region, pooled over patients (sum over sum)          18  0.7553  0.4666 1.0482
+          cross-assay, real     local ratio_other_region, pooled over patients (sum over sum)          18  0.5119  0.2777 0.8064
+          cross-assay, real local_pur  ratio_same_region, pooled over patients (sum over sum)          18  0.7324  0.4807 1.0078
+          cross-assay, real local_pur ratio_other_region, pooled over patients (sum over sum)          18  0.4120  0.1593 0.6258
+
+reference, ATAC-seq against other patients' expression (raw): median -0.00176

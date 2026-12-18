@@ -1,0 +1,32 @@
+% Figure 1: the prediction task, the two families of models, and the score. \input from main.tex (needs tikz with positioning, arrows.meta, fit).
+\begin{tikzpicture}[font=\small, >=Stealth, node distance=3mm and 9mm,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=8mm},
+  inp/.style={box, fill=black!4, text width=44mm},
+  mod/.style={box, fill=blue!10, text width=66mm},
+  tgt/.style={box, fill=orange!18, text width=46mm},
+  ref/.style={box, fill=black!12, text width=46mm},
+  grp/.style={draw, dashed, rounded corners=3pt, inner sep=2.2mm}]
+  % inputs measured on the array portion
+  \node[inp] (meth) {450K methylation array\\393,915 probes};
+  \node[inp, below=of meth] (rna) {RNA-seq\\17,428 genes};
+  \node[inp, below=of rna] (cn) {Copy-number array\\log ratio at the peak};
+  \node[inp, below=of cn] (cov) {Cancer type, purity};
+  \node[grp, fit=(meth)(rna)(cn)(cov), label={[font=\small\bfseries]above:Tissue portion A of tumor $t$}] (A) {};
+  % models
+  \node[mod, right=14mm of meth.north east, anchor=north west] (net) {\textbf{Sequence network}\\frozen Enformer embedding of peak $p$,\\modulated by a tumor vector\\and the probes within 4\,kb};
+  \node[mod, below=5mm of net] (ker) {\textbf{Per-peak kernel ridge}\\similarity between tumors over the whole\\methylome and transcriptome, plus local\\copy number and nearest-gene expression};
+  % target and references on the ATAC portion
+  \node[tgt, right=14mm of net.north east, anchor=north west] (y) {\textbf{ATAC-seq}\\accessibility $y(p,t)$\\at 562,709 peaks};
+  \node[ref, below=5mm of y] (own) {Reference: the tumor's own\\accessibility at other peaks};
+  \node[ref, below=3mm of own] (rep) {Ceiling: two technical\\replicates of one sample};
+  \node[grp, fit=(y)(own)(rep), label={[font=\small\bfseries]above:Tissue portion B of tumor $t$}] (B) {};
+  % arrows
+  \draw[->] (A.east |- net.west) -- (net.west);
+  \draw[->] (A.east |- ker.west) -- (ker.west);
+  \draw[->] (net.east) -- node[above, font=\scriptsize] {predict} (net.east -| B.west);
+  \draw[->] (ker.east) -- node[above, font=\scriptsize] {predict} (ker.east -| B.west);
+  % score
+  \node[fit=(A)(ker)(B), inner sep=0pt] (all) {};
+  \node[box, fill=white, text width=196mm, below=5mm of all.south, anchor=north] (score)
+    {\textbf{Score.} For each held-out peak, predicted and observed accessibility are centered within cancer type, and Pearson's $r$ is taken across held-out tumors. The median over peaks is the within-type $r$.};
+\end{tikzpicture}

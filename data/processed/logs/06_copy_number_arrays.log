@@ -1,0 +1,6 @@
+masked segment files for cohort tumors: 336 | tumors covered: 329 of 332
+tumors with copy number: 329 of 332 | without: ['TCGA-PK-A5H8-01', 'TCGA-PJ-A8JU-01', 'TCGA-BG-A0MH-01']
+peaks x tumors still NaN among tumors with a file: 0.00000
+fraction of peaks inside a segment, per tumor: median 0.9822, min 0.9774
+segments per tumor: median 177, max 956
+Segment_Mean over peaks x tumors: median 0.009, 5th to 95th percentile -0.424 to 0.445

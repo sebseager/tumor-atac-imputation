@@ -1,0 +1,95 @@
+normalization form: surface, prior count 0 | validation peaks: sd of the subtracted function 0.119, sd of the within-type deviation 0.582
+solver check, Kmr: largest absolute difference from the saved predictions 2.38e-07
+solver check, Otw: largest absolute difference from the saved predictions 0.00e+00
+solver check, Oreg10kb: largest absolute difference from the saved predictions 8.34e-07
+
+== rescored: saved predictions against the raw and the normalized truth (test peaks, autosomes) ==
+rescored   | M1pc                                                       | raw truth                                    r 0.1896 (0.1651 to 0.2117)
+rescored   | M1pc                                                       | normalized truth                             r 0.1786 (0.1550 to 0.1995) | minus raw -0.0111 (-0.0165 to -0.0060)
+rescored   | Km                                                         | raw truth                                    r 0.2728 (0.2446 to 0.2970)
+rescored   | Km                                                         | normalized truth                             r 0.2655 (0.2374 to 0.2888) | minus raw -0.0072 (-0.0110 to -0.0030)
+rescored   | Kmr                                                        | raw truth                                    r 0.2980 (0.2694 to 0.3209)
+rescored   | Kmr                                                        | normalized truth                             r 0.2912 (0.2631 to 0.3134) | minus raw -0.0068 (-0.0114 to -0.0035)
+rescored   | M1pccn                                                     | raw truth                                    r 0.3183 (0.2896 to 0.3461)
+rescored   | M1pccn                                                     | normalized truth                             r 0.3177 (0.2878 to 0.3455) | minus raw -0.0005 (-0.0048 to +0.0030)
+rescored   | Kmrcn                                                      | raw truth                                    r 0.3746 (0.3433 to 0.4020)
+rescored   | Kmrcn                                                      | normalized truth                             r 0.3727 (0.3410 to 0.4001) | minus raw -0.0019 (-0.0054 to +0.0021)
+rescored   | M1acc                                                      | raw truth                                    r 0.3704 (0.3516 to 0.3890)
+rescored   | M1acc                                                      | normalized truth                             r 0.3269 (0.3059 to 0.3421) | minus raw -0.0435 (-0.0546 to -0.0370)
+rescored   | M1acc                                                      | normalized truth, prediction also normalized r 0.3333 (0.3128 to 0.3490) | minus raw -0.0371 (-0.0475 to -0.0310)
+rescored   | Otw                                                        | raw truth                                    r 0.5435 (0.5275 to 0.5586)
+rescored   | Otw                                                        | normalized truth                             r 0.4866 (0.4696 to 0.5019) | minus raw -0.0570 (-0.0650 to -0.0504)
+rescored   | Otw                                                        | normalized truth, prediction also normalized r 0.5127 (0.4965 to 0.5288) | minus raw -0.0308 (-0.0360 to -0.0255)
+rescored   | Otwcn                                                      | raw truth                                    r 0.5830 (0.5691 to 0.5946)
+rescored   | Otwcn                                                      | normalized truth                             r 0.5293 (0.5138 to 0.5425) | minus raw -0.0537 (-0.0621 to -0.0468)
+rescored   | Otwcn                                                      | normalized truth, prediction also normalized r 0.5557 (0.5416 to 0.5680) | minus raw -0.0274 (-0.0323 to -0.0225)
+rescored   | Oreg10kb                                                   | raw truth                                    r 0.7019 (0.6907 to 0.7126)
+rescored   | Oreg10kb                                                   | normalized truth                             r 0.6612 (0.6485 to 0.6722) | minus raw -0.0407 (-0.0471 to -0.0352)
+rescored   | Oreg10kb                                                   | normalized truth, prediction also normalized r 0.6859 (0.6742 to 0.6968) | minus raw -0.0161 (-0.0196 to -0.0130)
+rescored   | Oreg10kbcn                                                 | raw truth                                    r 0.7014 (0.6900 to 0.7121)
+rescored   | Oreg10kbcn                                                 | normalized truth                             r 0.6607 (0.6477 to 0.6727) | minus raw -0.0407 (-0.0471 to -0.0349)
+rescored   | Oreg10kbcn                                                 | normalized truth, prediction also normalized r 0.6855 (0.6729 to 0.6964) | minus raw -0.0160 (-0.0199 to -0.0130)
+[42 s]
+
+== validation peaks: models fit to the raw and to the normalized target ==
+Kmr    fit raw, scored raw                  r 0.2998  MSE 0.35003
+Kmr    fit raw, scored normalized           r 0.2937  MSE 0.33787
+Kmr    fit normalized, scored normalized    r 0.3033  MSE 0.33605
+Kmr    normalized target, error over (w_meth, w_rna): lowest 0.33605 at 0.3, 1 | at the weights of 20_kernel_ridge.py: 0.33605
+Kmrcn  fit raw, scored raw                  r 0.3626  MSE 0.33762
+Kmrcn  fit raw, scored normalized           r 0.3618  MSE 0.32541
+Kmrcn  fit normalized, scored normalized    r 0.3686  MSE 0.32354
+Kmrcn  normalized target, error over (w_meth, w_rna): lowest 0.32354 at 0.3, 1 | at the weights of 20_kernel_ridge.py: 0.32354
+bound, no copy number, input and target raw : r 0.5524 | weight 3000 | MSE by weight {3: np.float64(0.27039), 10: np.float64(0.26448), 30: np.float64(0.26188), 100: np.float64(0.25859), 300: np.float64(0.25558), 1000: np.float64(0.2537), 3000: np.float64(0.25329), 10000: np.float64(0.2533), 30000: np.float64(0.25334)}
+bound, no copy number, input and target norm: r 0.5257 | weight 3000 | MSE by weight {3: np.float64(0.26866), 10: np.float64(0.26305), 30: np.float64(0.26064), 100: np.float64(0.25764), 300: np.float64(0.25494), 1000: np.float64(0.25329), 3000: np.float64(0.25294), 10000: np.float64(0.25296), 30000: np.float64(0.25299)}
+bound, with copy number, input and target raw : r 0.5786 | weight 30 | MSE by weight {3: np.float64(0.25731), 10: np.float64(0.25252), 30: np.float64(0.25243), 100: np.float64(0.25333), 300: np.float64(0.25328), 1000: np.float64(0.25293), 3000: np.float64(0.25302), 10000: np.float64(0.25322), 30000: np.float64(0.25331)}
+bound, with copy number, input and target norm: r 0.5600 | weight 10 | MSE by weight {3: np.float64(0.25554), 10: np.float64(0.25105), 30: np.float64(0.25118), 100: np.float64(0.25239), 300: np.float64(0.25265), 1000: np.float64(0.25252), 3000: np.float64(0.25268), 10000: np.float64(0.25288), 30000: np.float64(0.25297)}
+regional bound, input and target raw : r 0.6953 | theta 300 | MSE by theta {30: np.float64(0.2027), 100: np.float64(0.19096), 300: np.float64(0.18799), 1000: np.float64(0.18825), 3000: np.float64(0.18907)}
+regional bound, input and target norm: r 0.6807 | theta 300 | MSE by theta {30: np.float64(0.20255), 100: np.float64(0.19088), 300: np.float64(0.18792), 1000: np.float64(0.18819), 3000: np.float64(0.189)}
+[168 s]
+
+== retrained: fit to the normalized target, test peaks (autosomes) ==
+retrained  | Kmr                                                        | fit normalized, scored normalized            r 0.3015 (0.2737 to 0.3242) | minus raw +0.0035 (-0.0016 to +0.0079)
+retrained  | Otw                                                        | fit normalized, scored normalized            r 0.5125 (0.4961 to 0.5284) | minus raw -0.0310 (-0.0355 to -0.0259)  [weight 3000]
+retrained  | Oreg10kb                                                   | fit normalized, scored normalized            r 0.6862 (0.6742 to 0.6968) | minus raw -0.0157 (-0.0192 to -0.0130)
+retrained  | Kmrcn                                                      | fit normalized, scored normalized            r 0.3803 (0.3487 to 0.4073) | minus raw +0.0056 (+0.0020 to +0.0102)
+retrained  | Otwcn                                                      | fit normalized, scored normalized            r 0.5688 (0.5545 to 0.5811) | minus raw -0.0142 (-0.0194 to -0.0083)  [weight 10]
+retrained  | Otwcn, weight 30 (superseded)                              | fit normalized, scored normalized            r 0.5591 (0.5451 to 0.5715) | minus raw -0.0239 (-0.0281 to -0.0195)  [superseded: first test score of this model, with weight 30 at the lower edge of the first weight grid; the grid was widened and the pick became 10]
+[257 s]
+
+== ceiling: the two libraries of a tumor, raw and normalized (test peaks, autosomes) ==
+ceiling, raw                                                        r12 0.6225 | ceiling 0.8760 (0.8656 to 0.8880)
+ceiling, each library normalized by its own function                r12 0.6131 | ceiling 0.8719 (0.8611 to 0.8839)
+ceiling, each library normalized by the function of the merged tumor r12 0.6107 | ceiling 0.8708 (0.8598 to 0.8830)
+
+== covariates: blocks of numbers from the same ATAC-seq sample, given to the array model ==
+peaks per calling cancer type: {'ACC': np.int64(23585), 'BLCA': np.int64(21976), 'BRCA': np.int64(41697), 'CESC': np.int64(11448), 'CHOL': np.int64(10020), 'COAD': np.int64(20683), 'ESCA': np.int64(10942), 'GBM': np.int64(13177), 'HNSC': np.int64(14225), 'KIRC': np.int64(12800), 'KIRP': np.int64(20736), 'LGG': np.int64(20250), 'LIHC': np.int64(29789), 'LUAD': np.int64(19717), 'LUSC': np.int64(17828), 'MESO': np.int64(19748), 'PCPG': np.int64(25882), 'PRAD': np.int64(25455), 'SKCM': np.int64(31152), 'STAD': np.int64(14564), 'TGCT': np.int64(21013), 'THCA': np.int64(26294), 'UCEC': np.int64(17283)}
+arrays (Kmr), validation: r 0.2998  MSE 0.35003
+arrays + 20 GC and strength decile summaries                        validation r 0.4030 | weight 0.3 | MSE 0.32490
+arrays + 2 slopes (GC, strength)                                    validation r 0.3555 | weight 0.1 | MSE 0.33666
+arrays + 20 landmark peaks of the tumor (other chromosomes)         validation r 0.3374 | weight 0.01 | MSE 0.34052
+arrays + 23 summaries by the cancer type that called the peak       validation r 0.4137 | weight 0.01 | MSE 0.31678
+arrays + 20 summaries over random peak sets                         validation r 0.3544 | weight 0.03 | MSE 0.33761
+arrays + 23 summaries by calling cancer type, from the normalized matrix validation r 0.3932 | weight 0.01 | MSE 0.32329
+covariates | arrays + 20 GC and strength decile summaries               | raw truth                                    r 0.4092 (0.3918 to 0.4273) | minus raw +0.1112 (+0.0977 to +0.1293)  [weight 0.3]
+covariates | arrays + 2 slopes (GC, strength)                           | raw truth                                    r 0.3601 (0.3354 to 0.3810) | minus raw +0.0621 (+0.0529 to +0.0732)  [weight 0.1]
+covariates | arrays + 20 landmark peaks of the tumor (other chromosomes) | raw truth                                    r 0.3392 (0.3183 to 0.3579) | minus raw +0.0412 (+0.0297 to +0.0538)  [weight 0.01]
+covariates | arrays + 23 summaries by the cancer type that called the peak | raw truth                                    r 0.4114 (0.3912 to 0.4300) | minus raw +0.1134 (+0.0987 to +0.1305)  [weight 0.01]
+covariates | arrays + 20 summaries over random peak sets                | raw truth                                    r 0.3558 (0.3333 to 0.3761) | minus raw +0.0578 (+0.0450 to +0.0725)  [weight 0.03]
+covariates | arrays + 23 summaries by calling cancer type, from the normalized matrix | raw truth                                    r 0.3861 (0.3657 to 0.4036) | minus raw +0.0882 (+0.0741 to +0.1037)  [weight 0.01]
+
+== covariates: each block regressed out of prediction and truth (test peaks) ==
+size: 20 GC and strength decile summaries                        columns 20 | share of the within-type variance of test-peak accessibility 0.2443 (tumors shuffled within group 0.0968)
+removed: 20 GC and strength decile summaries                        arrays 0.2291 | bound 0.4012 | gap 0.1721   (nothing removed: 0.2980, 0.5435, gap 0.2455)
+size: 2 slopes (GC, strength)                                    columns 2 | share of the within-type variance of test-peak accessibility 0.0598 (tumors shuffled within group 0.0093)
+removed: 2 slopes (GC, strength)                                    arrays 0.2868 | bound 0.5014 | gap 0.2146   (nothing removed: 0.2980, 0.5435, gap 0.2455)
+size: 20 landmark peaks of the tumor (other chromosomes)         columns 20 | share of the within-type variance of test-peak accessibility 0.1769 (tumors shuffled within group 0.0964)
+removed: 20 landmark peaks of the tumor (other chromosomes)         arrays 0.2596 | bound 0.4806 | gap 0.2210   (nothing removed: 0.2980, 0.5435, gap 0.2455)
+size: 23 summaries by the cancer type that called the peak       columns 23 | share of the within-type variance of test-peak accessibility 0.3171 (tumors shuffled within group 0.1258)
+removed: 23 summaries by the cancer type that called the peak       arrays 0.1592 | bound 0.3399 | gap 0.1808   (nothing removed: 0.2980, 0.5435, gap 0.2455)
+size: 20 summaries over random peak sets                         columns 20 | share of the within-type variance of test-peak accessibility 0.2053 (tumors shuffled within group 0.0997)
+removed: 20 summaries over random peak sets                         arrays 0.2286 | bound 0.4576 | gap 0.2290   (nothing removed: 0.2980, 0.5435, gap 0.2455)
+size: 23 summaries by calling cancer type, from the normalized matrix columns 23 | share of the within-type variance of test-peak accessibility 0.2950 (tumors shuffled within group 0.1246)
+removed: 23 summaries by calling cancer type, from the normalized matrix arrays 0.1665 | bound 0.3714 | gap 0.2049   (nothing removed: 0.2980, 0.5435, gap 0.2455)
+done  [460 s]
+exit 0

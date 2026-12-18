@@ -1,0 +1,53 @@
+fitted tumors 230 | fraction at most 0.1: 19 | no positive response (fraction 0): 12
+subgroups of the low-fraction samples: {'like its cancer type, immune-rich': 7, 'unlike its cancer type': 6, 'like its cancer type, not immune-rich': 6}
+
+the low-fraction samples:
+       sample15 cancer_type                 low_fraction_subgroup tissue_source_site  atac_batch  atac_fraction  purity_array  fit_r2  breakpoints  breakpoint_response  amplified_peaks  amplification_response  type_identity  atac_immune  atac_stromal  tss_enrichment  frip
+TCGA-A2-A0T6-01        BRCA                unlike its cancer type                 A2           7           0.02          0.55    0.10            5                -0.19                0                     NaN           0.00         0.43          1.04            8.19  0.23
+TCGA-A2-A0YG-01        BRCA like its cancer type, not immune-rich                 A2           9           0.00          0.60    0.00           54                 0.02             1297                    0.11           1.14        -0.00          0.38           11.76  0.34
+TCGA-A2-A0YK-01        BRCA like its cancer type, not immune-rich                 A2          13           0.00          0.40    0.00            6                -0.35                6                     NaN           0.89        -0.15          0.61            7.49  0.22
+TCGA-AO-A03N-01        BRCA     like its cancer type, immune-rich                 AO          22           0.05          0.63    0.72           29                 0.24              580                    0.31           1.16         1.27          0.16           11.38  0.36
+TCGA-BH-A0HP-01        BRCA like its cancer type, not immune-rich                 BH          18           0.10          0.50    0.79           17                 0.23                0                     NaN           0.92        -0.04          1.40            8.31  0.30
+TCGA-A6-A567-01        COAD     like its cancer type, immune-rich                 A6          23           0.06          0.73    0.92            6                 0.24                0                     NaN           1.02         0.17          0.19           13.57  0.43
+TCGA-A6-A56B-01        COAD like its cancer type, not immune-rich                 A6          21           0.00          0.72   -0.00           31                 0.18             7713                   -0.15           0.99        -0.18         -0.45           12.45  0.52
+TCGA-AY-A8YK-01        COAD like its cancer type, not immune-rich                 AY          22           0.00          0.57   -0.00           20                 0.09                0                     NaN           0.99        -0.15         -0.24            8.98  0.42
+TCGA-LG-A9QC-01        LIHC     like its cancer type, immune-rich                 LG          31           0.00          0.80   -0.00            4                  NaN               40                   -0.66           0.90         0.67         -0.16            7.06  0.21
+TCGA-93-A4JO-01        LUAD     like its cancer type, immune-rich                 93          40           0.00          0.20   -0.00            3                  NaN                2                     NaN           0.87         1.78          0.02            8.24  0.27
+TCGA-63-A5MR-01        LUSC                unlike its cancer type                 63          38           0.00          0.32   -0.00            5                -0.26              312                    0.02          -0.11         1.97          0.51            8.09  0.24
+TCGA-85-A50M-01        LUSC                unlike its cancer type                 85          28           0.00          0.19   -0.00           42                 0.04                1                     NaN          -0.08         0.92          0.08            6.34  0.20
+TCGA-O2-A52N-01        LUSC                unlike its cancer type                 O2          30           0.00          0.46    0.00           60                -0.06              306                    0.02           0.08         1.52         -0.11            5.25  0.17
+TCGA-LK-A4O6-01        MESO                unlike its cancer type                 LK          39           0.05          0.31    0.42            3                  NaN                3                     NaN           0.17         0.38         -0.33            4.75  0.17
+TCGA-KC-A4BV-01        PRAD     like its cancer type, immune-rich                 KC          30           0.00          0.66    0.00           60                 0.02                0                     NaN           0.58         0.88         -0.02            5.25  0.24
+TCGA-YL-A8SB-01        PRAD like its cancer type, not immune-rich                 YL          31           0.00          0.47   -0.00           10                 0.14                1                     NaN           1.14        -0.97         -0.24            8.59  0.34
+TCGA-EB-A3XF-01        SKCM                unlike its cancer type                 EB          40           0.03          0.78    0.04           12                -0.42               13                     NaN           0.36        -0.37          1.64            3.98  0.16
+TCGA-BR-A4IY-01        STAD     like its cancer type, immune-rich                 BR          37           0.00          0.36   -0.00           50                 0.15                0                     NaN           1.17         0.55         -0.51           10.36  0.39
+TCGA-VQ-A94O-01        STAD     like its cancer type, immune-rich                 VQ          31           0.09          0.63    0.82           16                 0.26            10813                    0.21           1.19         0.88         -0.23            9.14  0.40
+   like its cancer type, immune-rich        n = 7 | medians: breakpoint response +0.24, amplification response +0.21, type identity +1.02, ATAC-seq immune score +0.88, array purity 0.63
+   like its cancer type, not immune-rich    n = 6 | medians: breakpoint response +0.11, amplification response -0.02, type identity +0.99, ATAC-seq immune score -0.15, array purity 0.53
+   unlike its cancer type                   n = 6 | medians: breakpoint response -0.19, amplification response +0.02, type identity +0.04, ATAC-seq immune score +0.68, array purity 0.39
+
+evidence by group (median; tumors with a value):
+   breakpoint_response              fraction at most 0.1: +0.06 (n = 16) | other, ratio below 0.6: +0.58 (n = 13) | ratio 0.6 to 1.2: +0.81 (n = 103) | ratio above 1.2: +1.16 (n = 42)
+   amplification_response           fraction at most 0.1: +0.02 (n = 7) | other, ratio below 0.6: +1.02 (n = 7) | ratio 0.6 to 1.2: +1.02 (n = 64) | ratio above 1.2: +1.38 (n = 23)
+   type_identity                    fraction at most 0.1: +0.90 (n = 19) | other, ratio below 0.6: +1.03 (n = 21) | ratio 0.6 to 1.2: +1.03 (n = 132) | ratio above 1.2: +1.02 (n = 58)
+   atac_immune                      fraction at most 0.1: +0.43 (n = 19) | other, ratio below 0.6: +0.22 (n = 21) | ratio 0.6 to 1.2: -0.20 (n = 132) | ratio above 1.2: +0.24 (n = 58)
+   atac_stromal                     fraction at most 0.1: +0.02 (n = 19) | other, ratio below 0.6: +0.11 (n = 21) | ratio 0.6 to 1.2: -0.06 (n = 132) | ratio above 1.2: -0.04 (n = 58)
+   leukocyte_fraction_methylation   fraction at most 0.1: +0.14 (n = 19) | other, ratio below 0.6: +0.11 (n = 21) | ratio 0.6 to 1.2: +0.12 (n = 132) | ratio above 1.2: +0.31 (n = 58)
+   rna_immune                       fraction at most 0.1: -0.02 (n = 19) | other, ratio below 0.6: -0.31 (n = 20) | ratio 0.6 to 1.2: -0.23 (n = 124) | ratio above 1.2: +0.50 (n = 57)
+   purity_array                     fraction at most 0.1: +0.55 (n = 19) | other, ratio below 0.6: +0.74 (n = 21) | ratio 0.6 to 1.2: +0.73 (n = 132) | ratio above 1.2: +0.45 (n = 58)
+   tss_enrichment                   fraction at most 0.1: +8.24 (n = 19) | other, ratio below 0.6: +10.59 (n = 21) | ratio 0.6 to 1.2: +8.95 (n = 132) | ratio above 1.2: +7.67 (n = 58)
+   frip                             fraction at most 0.1: +0.27 (n = 19) | other, ratio below 0.6: +0.38 (n = 21) | ratio 0.6 to 1.2: +0.36 (n = 132) | ratio above 1.2: +0.30 (n = 58)
+   log10_reads                      fraction at most 0.1: +7.75 (n = 19) | other, ratio below 0.6: +7.79 (n = 21) | ratio 0.6 to 1.2: +7.76 (n = 132) | ratio above 1.2: +7.74 (n = 58)
+
+within-cancer-type r of the ATAC-seq fraction with each measurement (fitted tumors):
+   breakpoint_response        +0.64 (+0.55 to +0.72), n = 168
+   breakpoint_response        +0.64 (+0.55 to +0.72), n = 168  (measurement clipped to -1..3)
+   amplification_response     +0.63 (+0.48 to +0.76), n = 96
+   amplification_response     +0.63 (+0.48 to +0.76), n = 96  (measurement clipped to -1..3)
+   type_identity              +0.13 (-0.03 to +0.27), n = 229
+   type_identity              +0.13 (-0.03 to +0.27), n = 229  (measurement clipped to -1..3)
+
+where the low-fraction samples sit (low / fitted):
+   cancer_type: 19 low samples in 9 of 20 categories | permutation p = 0.305 | BRCA: 5/41, COAD: 3/18, LUSC: 3/15, STAD: 2/16, PRAD: 2/7, LUAD: 1/16, LIHC: 1/14, MESO: 1/5, SKCM: 1/3
+   tissue_source_site: 19 low samples in 16 of 109 categories | permutation p = 0.687 (labels permuted within cancer type) | A2: 3/16, A6: 2/3, 85: 1/6, 63: 1/1, 93: 1/3, AO: 1/6, AY: 1/3, BH: 1/7, BR: 1/7, EB: 1/2, KC: 1/1, LG: 1/1, LK: 1/3, O2: 1/1, VQ: 1/4, YL: 1/2
+   atac_batch: 19 low samples in 14 of 42 categories | permutation p = 0.415 (labels permuted within cancer type) | 31: 3/7, 22: 2/10, 30: 2/7, 40: 2/6, 9: 1/3, 7: 1/6, 21: 1/9, 18: 1/6, 13: 1/10, 28: 1/4, 23: 1/12, 37: 1/6, 38: 1/5, 39: 1/3

@@ -1,0 +1,38 @@
+peaks	model	local_copy_number	metric	value	ci_lo	ci_hi	note
+validation	no kernel	no	within_type_r	0.0527	NaN	NaN	MSE 0.68432
+validation	tumor-wide, across cancer types	no	within_type_r	0.4131	NaN	NaN	weight 10000, MSE 0.49133
+validation	tumor-wide, within cancer type	no	within_type_r	0.4097	NaN	NaN	weight 10, MSE 0.50172
+validation	regional, within 10 kb	no	within_type_r	0.6344	NaN	NaN	theta 3000 (edge of the grid), MSE 0.31921
+validation	no kernel	yes	within_type_r	0.1978	NaN	NaN	MSE 0.66624
+validation	tumor-wide, across cancer types	yes	within_type_r	0.4527	NaN	NaN	weight 100, MSE 0.48444
+validation	tumor-wide, within cancer type	yes	within_type_r	0.4538	NaN	NaN	weight 10, MSE 0.48615
+validation	regional, within 10 kb	yes	within_type_r	0.6312	NaN	NaN	theta 100, MSE 0.32607
+test	no kernel (probes)	no	within_type_r	0.0577	0.0496	0.0752	
+test	no kernel (probes)	no	within_type_cn_r	0.0498	0.0430	0.0656	
+test	tumor-wide bound	no	within_type_r	0.4146	0.3986	0.4315	across cancer types, weight 10000
+test	tumor-wide bound	no	within_type_cn_r	0.4198	0.4040	0.4378	across cancer types, weight 10000
+test	regional bound, within 10 kb	no	within_type_r	0.6489	0.6273	0.6614	theta 3000
+test	regional bound, within 10 kb	no	within_type_cn_r	0.6189	0.6004	0.6316	theta 3000
+test	no kernel (probes + copy number)	yes	within_type_r	0.2380	0.2055	0.2714	
+test	no kernel (probes + copy number)	yes	within_type_cn_r	0.0107	0.0073	0.0313	
+test	tumor-wide bound	yes	within_type_r	0.4823	0.4606	0.5001	across cancer types, weight 100
+test	tumor-wide bound	yes	within_type_cn_r	0.4233	0.4069	0.4414	across cancer types, weight 100
+test	regional bound, within 10 kb	yes	within_type_r	0.6475	0.6260	0.6612	theta 100
+test	regional bound, within 10 kb	yes	within_type_cn_r	0.6117	0.5935	0.6255	theta 100
+test	M1pc	no	within_type_r	0.1098	0.0961	0.1254	reference
+test	M1pc	no	within_type_cn_r	0.1071	0.0939	0.1231	reference
+test	Km	no	within_type_r	0.1605	0.1348	0.1832	reference
+test	Km	no	within_type_cn_r	0.1380	0.1186	0.1568	reference
+test	Kmr	no	within_type_r	0.1780	0.1516	0.2004	reference
+test	Kmr	no	within_type_cn_r	0.1475	0.1270	0.1661	reference
+test	M1pccn	yes	within_type_r	0.2486	0.2133	0.2812	reference
+test	M1pccn	yes	within_type_cn_r	0.0903	0.0817	0.1074	reference
+test	Kmcn	yes	within_type_r	0.2661	0.2248	0.3019	reference
+test	Kmcn	yes	within_type_cn_r	0.1257	0.1088	0.1465	reference
+test	Kmrcn	yes	within_type_r	0.2750	0.2361	0.3085	reference
+test	Kmrcn	yes	within_type_cn_r	0.1364	0.1190	0.1564	reference
+test	M1acc	no	within_type_r	0.2871	0.2699	0.3028	reference
+test	M1acc	no	within_type_cn_r	0.2882	0.2711	0.3053	reference
+test	tumor-wide bound minus Kmr	no	within_type_r, paired difference	0.2366	0.2094	0.2701	
+test	tumor-wide bound minus Kmrcn	yes	within_type_r, paired difference	0.2073	0.1789	0.2404	
+test	tumor-wide bound minus M1acc	no	within_type_r, paired difference	0.1276	0.1188	0.1390	

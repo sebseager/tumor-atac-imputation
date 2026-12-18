@@ -1,0 +1,48 @@
+split fold | peaks train/valid/test 470264 34332 40426 | embeddings rotated  [8 s]
+sequence-predicted level for all peaks  [35 s]
+Lemb: lambda 1e+07 (validation MSE 0.6764; type-centered error would pick 1e+07) | test within-type r, autosomes 0.136, no probe within 4 kb 0.132  [42 s]
+Lsimple: lambda 1e+08 (validation MSE 0.8076; type-centered error would pick 1e+07) | test within-type r, autosomes 0.041, no probe within 4 kb 0.032  [46 s]
+Lopen: lambda 1e+08 (validation MSE 0.8081; type-centered error would pick 1e+08) | test within-type r, autosomes 0.019, no probe within 4 kb 0.014  [49 s]
+Lobs: lambda 1e+07 (validation MSE 0.8067; type-centered error would pick 1e+08) | test within-type r, autosomes 0.017, no probe within 4 kb 0.012  [54 s]
+Ltype: lambda 1e+07 (validation MSE 0.6856; type-centered error would pick 1e+07) | test within-type r, autosomes 0.035, no probe within 4 kb 0.029  [61 s]
+Lemb5: lambda 1e+07 (validation MSE 0.6816; type-centered error would pick 1e+07) | test within-type r, autosomes 0.094, no probe within 4 kb 0.086  [66 s]
+Lemb10: lambda 1e+07 (validation MSE 0.6781; type-centered error would pick 1e+07) | test within-type r, autosomes 0.121, no probe within 4 kb 0.115  [74 s]
+Lemb50: lambda 1e+08 (validation MSE 0.6752; type-centered error would pick 1e+08) | test within-type r, autosomes 0.159, no probe within 4 kb 0.151  [79 s]
+Lemb100: lambda 1e+08 (validation MSE 0.6746; type-centered error would pick 1e+08) | test within-type r, autosomes 0.155, no probe within 4 kb 0.150  [85 s]
+Lemb200: lambda 1e+08 (validation MSE 0.6751; type-centered error would pick 1e+08) | test within-type r, autosomes 0.149, no probe within 4 kb 0.143  [91 s]
+Lrna: lambda 1e+07 (validation MSE 0.6764; type-centered error would pick 1e+08) | test within-type r, autosomes 0.123, no probe within 4 kb 0.120  [97 s]
+Lcomp: lambda 1e+07 (validation MSE 0.6845; type-centered error would pick 1e+08) | test within-type r, autosomes 0.041, no probe within 4 kb 0.033  [103 s]
+Lperm (control): test within-type r, autosomes -0.004, no probe within 4 kb -0.007
+
+validation MSE by lambda (chosen = lowest):
+ lambda   1.000000e+04  1.000000e+05  1.000000e+06  1.000000e+07  1.000000e+08  1.000000e+09  1.000000e+10
+variant                                                                                                  
+Lcomp          0.6852        0.6852        0.6849        0.6845        0.6889        0.7181        0.7739
+Lemb           0.6792        0.6790        0.6781        0.6764        0.6782        0.7014        0.7596
+Lemb10         0.6796        0.6794        0.6789        0.6781        0.6810        0.7045        0.7613
+Lemb100        0.6931        0.6911        0.6860        0.6780        0.6746        0.6966        0.7567
+Lemb200        0.8674        0.8204        0.7509        0.6937        0.6751        0.6956        0.7559
+Lemb5          0.6827        0.6826        0.6822        0.6816        0.6850        0.7100        0.7656
+Lemb50         0.6836        0.6829        0.6805        0.6761        0.6752        0.6978        0.7574
+Lobs           0.8073        0.8073        0.8071        0.8067        0.8069        0.8085        0.8094
+Lopen          0.8084        0.8084        0.8083        0.8081        0.8081        0.8089        0.8094
+Lrna           0.6802        0.6798        0.6787        0.6764        0.6777        0.7005        0.7591
+Lsimple        0.8094        0.8093        0.8088        0.8079        0.8076        0.8087        0.8094
+Ltype          0.6863        0.6862        0.6860        0.6856        0.6903        0.7202        0.7759
+
+test within-type r on autosomes by lambda (sensitivity, not used to choose):
+ lambda   1.000000e+04  1.000000e+05  1.000000e+06  1.000000e+07  1.000000e+08  1.000000e+09  1.000000e+10
+variant                                                                                                  
+Lcomp           0.040         0.040         0.040         0.041         0.042         0.043         0.038
+Lemb            0.132         0.133         0.134         0.136         0.136         0.125         0.103
+Lemb10          0.119         0.119         0.120         0.121         0.121         0.114         0.095
+Lemb100         0.136         0.138         0.142         0.148         0.155         0.150         0.129
+Lemb200         0.091         0.097         0.111         0.132         0.149         0.148         0.128
+Lemb5           0.091         0.092         0.093         0.094         0.095         0.091         0.081
+Lemb50          0.146         0.147         0.150         0.155         0.159         0.153         0.133
+Lobs            0.017         0.017         0.018         0.017         0.018         0.018         0.018
+Lopen           0.019         0.019         0.019         0.019         0.019         0.020         0.020
+Lrna            0.118         0.118         0.120         0.123         0.126         0.122         0.106
+Lsimple         0.042         0.042         0.043         0.043         0.041         0.038         0.037
+Ltype           0.035         0.035         0.034         0.035         0.034         0.030         0.026
+total runtime 104 s

@@ -1,0 +1,181 @@
+part	quantity	expectation	observed_over_expected	ci_lo	ci_hi	note
+slopes	all autosomal peaks	linear	0.8631	0.8179	0.9095	
+slopes	all autosomal peaks	exact	0.8530	0.8101	0.8963	
+slopes	1% of peaks falling most with array purity	linear	0.6285	0.5864	0.6721	
+slopes	1% of peaks falling most with array purity	exact	0.6315	0.5899	0.6747	
+slopes	1% of peaks rising most with array purity	linear	0.9745	0.9230	1.0342	
+slopes	1% of peaks rising most with array purity	exact	0.9479	0.9009	1.0030	
+slopes	weakest 5% of peaks (mean accessibility)	linear	0.8484	0.7705	0.9371	
+slopes	weakest 5% of peaks (mean accessibility)	exact	0.8120	0.7453	0.8826	
+slopes	bin 11 of 20 by mean accessibility	linear	0.8566	0.8104	0.9028	
+slopes	bin 11 of 20 by mean accessibility	exact	0.8468	0.8037	0.8919	
+slopes	strongest 5% of peaks	linear	0.9486	0.9050	0.9966	
+slopes	strongest 5% of peaks	exact	0.9492	0.9057	0.9973	
+slopes	expected slope per peak, autosomal test peaks, median	linear	0.7145			
+slopes	expected slope per peak, autosomal test peaks, median	exact	0.7168			
+breakpoints	all peaks, all tumors: all	linear	0.7908	0.7101	0.8828	[4841 breakpoints in 270 tumors]
+breakpoints	all peaks, all tumors: all	exact	0.8128	0.7362	0.8948	[4841 breakpoints in 270 tumors]
+breakpoints	all peaks, all tumors: gain	linear	1.0571	0.8710	1.2449	[1016 breakpoints in 184 tumors]
+breakpoints	all peaks, all tumors: gain	exact	0.9642	0.8074	1.1199	[1016 breakpoints in 184 tumors]
+breakpoints	all peaks, all tumors: loss	linear	0.6362	0.5241	0.7535	[1306 breakpoints in 210 tumors]
+breakpoints	all peaks, all tumors: loss	exact	0.6777	0.5529	0.7995	[1306 breakpoints in 210 tumors]
+breakpoints	all peaks, all tumors: gains minus losses	linear	0.4209	0.2134	0.6211	
+breakpoints	all peaks, all tumors: gains minus losses	exact	0.2865	0.0985	0.4671	
+breakpoints	all peaks, fitted tumors: all	linear	0.8246	0.7380	0.9194	[4159 breakpoints in 206 tumors]
+breakpoints	all peaks, fitted tumors: all	exact	0.8452	0.7632	0.9318	[4159 breakpoints in 206 tumors]
+breakpoints	all peaks, fitted tumors: gain	linear	1.0704	0.8641	1.2753	[853 breakpoints in 145 tumors]
+breakpoints	all peaks, fitted tumors: gain	exact	0.9729	0.8007	1.1378	[853 breakpoints in 145 tumors]
+breakpoints	all peaks, fitted tumors: loss	linear	0.6559	0.5249	0.7878	[960 breakpoints in 157 tumors]
+breakpoints	all peaks, fitted tumors: loss	exact	0.7018	0.5617	0.8359	[960 breakpoints in 157 tumors]
+breakpoints	all peaks, fitted tumors: gains minus losses	linear	0.4146	0.1841	0.6325	
+breakpoints	all peaks, fitted tumors: gains minus losses	exact	0.2712	0.0607	0.4893	
+breakpoints	all peaks, fitted tumors: all	own fraction	0.9588	0.8871	1.0331	
+breakpoints	all peaks, fitted tumors: gain	own fraction	0.9865	0.8354	1.1276	
+breakpoints	all peaks, fitted tumors: loss	own fraction	0.8200	0.7418	0.8937	
+breakpoints	all peaks, fitted tumors: gains minus losses	own fraction	0.1665	0.0074	0.3196	
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: all	linear	0.4616	0.2919	0.6419	[878 breakpoints in 61 tumors]
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: all	exact	0.4940	0.3066	0.6666	[878 breakpoints in 61 tumors]
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: gain	linear	0.5749	0.2340	0.8927	[177 breakpoints in 40 tumors]
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: gain	exact	0.5246	0.2187	0.8023	[177 breakpoints in 40 tumors]
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: loss	linear	0.2194	0.0824	0.4805	[236 breakpoints in 44 tumors]
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: loss	exact	0.2270	0.0855	0.4897	[236 breakpoints in 44 tumors]
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: gains minus losses	linear	0.3555	-0.0504	0.6645	
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: gains minus losses	exact	0.2976	-0.0743	0.5767	
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: all	own fraction	1.2605	0.9635	1.6511	
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: gain	own fraction	1.1846	0.8289	1.4636	
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: loss	own fraction	0.8434	0.4053	1.2515	
+breakpoints	all peaks, ATAC-seq fraction below 0.7 of array purity: gains minus losses	own fraction	0.3413	-0.1857	0.8198	
+breakpoints	all peaks, fractions within 0.7 to 1.3: all	linear	0.9065	0.8051	1.0265	[2487 breakpoints in 137 tumors]
+breakpoints	all peaks, fractions within 0.7 to 1.3: all	exact	0.9260	0.8379	1.0313	[2487 breakpoints in 137 tumors]
+breakpoints	all peaks, fractions within 0.7 to 1.3: gain	linear	1.1038	0.8355	1.3700	[470 breakpoints in 91 tumors]
+breakpoints	all peaks, fractions within 0.7 to 1.3: gain	exact	1.0155	0.7848	1.2423	[470 breakpoints in 91 tumors]
+breakpoints	all peaks, fractions within 0.7 to 1.3: loss	linear	0.7470	0.6607	0.8401	[511 breakpoints in 101 tumors]
+breakpoints	all peaks, fractions within 0.7 to 1.3: loss	exact	0.8159	0.7307	0.8951	[511 breakpoints in 101 tumors]
+breakpoints	all peaks, fractions within 0.7 to 1.3: gains minus losses	linear	0.3569	0.0842	0.6149	
+breakpoints	all peaks, fractions within 0.7 to 1.3: gains minus losses	exact	0.1995	-0.0387	0.4158	
+breakpoints	all peaks, fractions within 0.7 to 1.3: all	own fraction	0.9621	0.8822	1.0484	
+breakpoints	all peaks, fractions within 0.7 to 1.3: gain	own fraction	1.0073	0.7895	1.2229	
+breakpoints	all peaks, fractions within 0.7 to 1.3: loss	own fraction	0.8610	0.7746	0.9450	
+breakpoints	all peaks, fractions within 0.7 to 1.3: gains minus losses	own fraction	0.1463	-0.0748	0.3642	
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: all	linear	1.1314	0.9762	1.3006	[794 breakpoints in 54 tumors]
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: all	exact	1.0871	0.9500	1.2307	[794 breakpoints in 54 tumors]
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: gain	linear	1.3090	1.0231	1.5256	[206 breakpoints in 41 tumors]
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: gain	exact	1.1552	0.9392	1.3054	[206 breakpoints in 41 tumors]
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: loss	linear	1.0037	0.7694	1.2955	[213 breakpoints in 39 tumors]
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: loss	exact	1.0386	0.8028	1.3344	[213 breakpoints in 39 tumors]
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: gains minus losses	linear	0.3053	-0.0487	0.5903	
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: gains minus losses	exact	0.1165	-0.1864	0.3739	
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: all	own fraction	0.7928	0.6890	0.8941	
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: gain	own fraction	0.9080	0.7065	1.0566	
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: loss	own fraction	0.6994	0.5542	0.8667	
+breakpoints	all peaks, ATAC-seq fraction above 1.3 of array purity: gains minus losses	own fraction	0.2086	-0.0327	0.3923	
+breakpoints	strong peaks, all tumors: all	linear	0.8592	0.7735	0.9494	[3616 breakpoints in 264 tumors]
+breakpoints	strong peaks, all tumors: all	exact	0.8783	0.7951	0.9620	[3616 breakpoints in 264 tumors]
+breakpoints	strong peaks, all tumors: gain	linear	1.0786	0.9323	1.2051	[746 breakpoints in 168 tumors]
+breakpoints	strong peaks, all tumors: gain	exact	1.0426	0.9061	1.1601	[746 breakpoints in 168 tumors]
+breakpoints	strong peaks, all tumors: loss	linear	0.7450	0.6127	0.8803	[974 breakpoints in 193 tumors]
+breakpoints	strong peaks, all tumors: loss	exact	0.7612	0.6248	0.8996	[974 breakpoints in 193 tumors]
+breakpoints	strong peaks, all tumors: gains minus losses	linear	0.3335	0.1462	0.5194	
+breakpoints	strong peaks, all tumors: gains minus losses	exact	0.2814	0.0968	0.4615	
+breakpoints	strong peaks, fitted tumors: all	linear	0.9051	0.8174	0.9965	[3083 breakpoints in 203 tumors]
+breakpoints	strong peaks, fitted tumors: all	exact	0.9233	0.8380	1.0101	[3083 breakpoints in 203 tumors]
+breakpoints	strong peaks, fitted tumors: gain	linear	1.0797	0.9190	1.2195	[620 breakpoints in 135 tumors]
+breakpoints	strong peaks, fitted tumors: gain	exact	1.0418	0.8913	1.1739	[620 breakpoints in 135 tumors]
+breakpoints	strong peaks, fitted tumors: loss	linear	0.8109	0.6301	0.9668	[694 breakpoints in 144 tumors]
+breakpoints	strong peaks, fitted tumors: loss	exact	0.8281	0.6424	0.9889	[694 breakpoints in 144 tumors]
+breakpoints	strong peaks, fitted tumors: gains minus losses	linear	0.2688	0.0491	0.4908	
+breakpoints	strong peaks, fitted tumors: gains minus losses	exact	0.2136	-0.0028	0.4340	
+breakpoints	strong peaks, fitted tumors: all	own fraction	1.0669	0.9965	1.1508	
+breakpoints	strong peaks, fitted tumors: gain	own fraction	1.0812	0.9545	1.1897	
+breakpoints	strong peaks, fitted tumors: loss	own fraction	0.9343	0.8533	1.0169	
+breakpoints	strong peaks, fitted tumors: gains minus losses	own fraction	0.1468	0.0019	0.2797	
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: all	linear	0.5072	0.3143	0.6821	[649 breakpoints in 60 tumors]
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: all	exact	0.5346	0.3194	0.7073	[649 breakpoints in 60 tumors]
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: gain	linear	0.5753	0.1664	0.9198	[132 breakpoints in 38 tumors]
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: gain	exact	0.5534	0.1598	0.8825	[132 breakpoints in 38 tumors]
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: loss	linear	0.2828	0.0526	0.7085	[167 breakpoints in 40 tumors]
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: loss	exact	0.2885	0.0534	0.7249	[167 breakpoints in 40 tumors]
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: gains minus losses	linear	0.2925	-0.2800	0.6950	
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: gains minus losses	exact	0.2649	-0.2992	0.6479	
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: all	own fraction	1.4557	1.1482	1.8180	
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: gain	own fraction	1.2284	0.6592	1.4856	
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: loss	own fraction	1.0852	0.4213	1.7317	
+breakpoints	strong peaks, ATAC-seq fraction below 0.7 of array purity: gains minus losses	own fraction	0.1433	-0.7140	0.8741	
+breakpoints	strong peaks, fractions within 0.7 to 1.3: all	linear	0.9988	0.9001	1.1074	[1857 breakpoints in 137 tumors]
+breakpoints	strong peaks, fractions within 0.7 to 1.3: all	exact	1.0115	0.9178	1.1116	[1857 breakpoints in 137 tumors]
+breakpoints	strong peaks, fractions within 0.7 to 1.3: gain	linear	1.1764	0.9533	1.3430	[336 breakpoints in 81 tumors]
+breakpoints	strong peaks, fractions within 0.7 to 1.3: gain	exact	1.1383	0.9329	1.2938	[336 breakpoints in 81 tumors]
+breakpoints	strong peaks, fractions within 0.7 to 1.3: loss	linear	0.8984	0.7987	0.9933	[380 breakpoints in 90 tumors]
+breakpoints	strong peaks, fractions within 0.7 to 1.3: loss	exact	0.9197	0.8189	1.0185	[380 breakpoints in 90 tumors]
+breakpoints	strong peaks, fractions within 0.7 to 1.3: gains minus losses	linear	0.2780	0.0390	0.4599	
+breakpoints	strong peaks, fractions within 0.7 to 1.3: gains minus losses	exact	0.2186	-0.0031	0.3886	
+breakpoints	strong peaks, fractions within 0.7 to 1.3: all	own fraction	1.0581	0.9734	1.1480	
+breakpoints	strong peaks, fractions within 0.7 to 1.3: gain	own fraction	1.1375	0.9560	1.2777	
+breakpoints	strong peaks, fractions within 0.7 to 1.3: loss	own fraction	0.9445	0.8520	1.0321	
+breakpoints	strong peaks, fractions within 0.7 to 1.3: gains minus losses	own fraction	0.1930	-0.0120	0.3551	
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: all	linear	1.2513	1.1177	1.4155	[577 breakpoints in 50 tumors]
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: all	exact	1.2399	1.1073	1.4024	[577 breakpoints in 50 tumors]
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: gain	linear	1.2397	1.0521	1.4487	[152 breakpoints in 39 tumors]
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: gain	exact	1.1899	1.0098	1.3951	[152 breakpoints in 39 tumors]
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: loss	linear	1.2798	0.9962	1.6330	[147 breakpoints in 35 tumors]
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: loss	exact	1.2965	1.0134	1.6472	[147 breakpoints in 35 tumors]
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: gains minus losses	linear	-0.0401	-0.4236	0.2906	
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: gains minus losses	exact	-0.1066	-0.4824	0.2339	
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: all	own fraction	0.8905	0.8043	0.9764	
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: gain	own fraction	0.9191	0.7773	1.0784	
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: loss	own fraction	0.8678	0.7084	1.0568	
+breakpoints	strong peaks, ATAC-seq fraction above 1.3 of array purity: gains minus losses	own fraction	0.0513	-0.1878	0.2613	
+levels	strong peaks, all tumors: gains	linear	0.9275	0.8569	0.9989	[243 tumors]
+levels	strong peaks, all tumors: gains	exact	0.9088	0.8399	0.9785	[243 tumors]
+levels	strong peaks, all tumors: losses	linear	0.8425	0.7832	0.9070	[232 tumors]
+levels	strong peaks, all tumors: losses	exact	0.8651	0.8040	0.9310	[232 tumors]
+levels	strong peaks, ATAC-seq fraction below 0.7 of array purity (same chromosomes): gains	linear	0.4468	0.2982	0.5689	[52 tumors]
+levels	strong peaks, ATAC-seq fraction below 0.7 of array purity (same chromosomes): gains	exact	0.4386	0.2920	0.5589	[52 tumors]
+levels	strong peaks, ATAC-seq fraction below 0.7 of array purity (same chromosomes): losses	linear	0.3838	0.2440	0.4824	[47 tumors]
+levels	strong peaks, ATAC-seq fraction below 0.7 of array purity (same chromosomes): losses	exact	0.3931	0.2477	0.4950	[47 tumors]
+levels	strong peaks, fractions within 0.7 to 1.3 (same chromosomes): gains	linear	1.0223	0.9727	1.0737	[124 tumors]
+levels	strong peaks, fractions within 0.7 to 1.3 (same chromosomes): gains	exact	1.0015	0.9533	1.0520	[124 tumors]
+levels	strong peaks, fractions within 0.7 to 1.3 (same chromosomes): losses	linear	0.9209	0.8821	0.9624	[114 tumors]
+levels	strong peaks, fractions within 0.7 to 1.3 (same chromosomes): losses	exact	0.9452	0.9057	0.9871	[114 tumors]
+levels	strong peaks, ATAC-seq fraction above 1.3 of array purity (same chromosomes): gains	linear	1.3769	1.2575	1.5428	[36 tumors]
+levels	strong peaks, ATAC-seq fraction above 1.3 of array purity (same chromosomes): gains	exact	1.3398	1.2255	1.5094	[36 tumors]
+levels	strong peaks, ATAC-seq fraction above 1.3 of array purity (same chromosomes): losses	linear	1.6163	1.4876	1.7759	[35 tumors]
+levels	strong peaks, ATAC-seq fraction above 1.3 of array purity (same chromosomes): losses	exact	1.6468	1.5194	1.8070	[35 tumors]
+levels	strong peaks, ATAC-seq fraction below 0.7 of array purity (cross-fitted): gains	linear	0.4954	0.3715	0.6183	[61 tumors]
+levels	strong peaks, ATAC-seq fraction below 0.7 of array purity (cross-fitted): gains	exact	0.4862	0.3649	0.6062	[61 tumors]
+levels	strong peaks, ATAC-seq fraction below 0.7 of array purity (cross-fitted): losses	linear	0.4430	0.3124	0.5546	[57 tumors]
+levels	strong peaks, ATAC-seq fraction below 0.7 of array purity (cross-fitted): losses	exact	0.4540	0.3189	0.5702	[57 tumors]
+levels	strong peaks, fractions within 0.7 to 1.3 (cross-fitted): gains	linear	1.0358	0.9798	1.0905	[134 tumors]
+levels	strong peaks, fractions within 0.7 to 1.3 (cross-fitted): gains	exact	1.0148	0.9596	1.0678	[134 tumors]
+levels	strong peaks, fractions within 0.7 to 1.3 (cross-fitted): losses	linear	0.9157	0.8731	0.9624	[120 tumors]
+levels	strong peaks, fractions within 0.7 to 1.3 (cross-fitted): losses	exact	0.9401	0.8973	0.9871	[120 tumors]
+levels	strong peaks, ATAC-seq fraction above 1.3 of array purity (cross-fitted): gains	linear	1.3125	1.2102	1.4437	[46 tumors]
+levels	strong peaks, ATAC-seq fraction above 1.3 of array purity (cross-fitted): gains	exact	1.2806	1.1831	1.4106	[46 tumors]
+levels	strong peaks, ATAC-seq fraction above 1.3 of array purity (cross-fitted): losses	linear	1.4845	1.3269	1.6493	[47 tumors]
+levels	strong peaks, ATAC-seq fraction above 1.3 of array purity (cross-fitted): losses	exact	1.5127	1.3543	1.6785	[47 tumors]
+levels	middle peaks, fractions within 0.7 to 1.3 (cross-fitted): gains	linear	0.9634	0.8884	1.0489	[140 tumors]
+levels	middle peaks, fractions within 0.7 to 1.3 (cross-fitted): gains	exact	0.9037	0.8338	0.9848	[140 tumors]
+levels	middle peaks, fractions within 0.7 to 1.3 (cross-fitted): losses	linear	0.7712	0.7343	0.8094	[121 tumors]
+levels	middle peaks, fractions within 0.7 to 1.3 (cross-fitted): losses	exact	0.8302	0.7912	0.8713	[121 tumors]
+levels	weak peaks, fractions within 0.7 to 1.3 (cross-fitted): gains	linear	0.7707	0.6991	0.8494	[95 tumors]
+levels	weak peaks, fractions within 0.7 to 1.3 (cross-fitted): gains	exact	0.7066	0.6389	0.7794	[95 tumors]
+levels	weak peaks, fractions within 0.7 to 1.3 (cross-fitted): losses	linear	0.6718	0.5914	0.7547	[78 tumors]
+levels	weak peaks, fractions within 0.7 to 1.3 (cross-fitted): losses	exact	0.7429	0.6566	0.8308	[78 tumors]
+levels	strong peaks, falling with purity, fractions within 0.7 to 1.3: gains and losses	linear	0.9127	0.8727	0.9583	[145 tumors]
+levels	strong peaks, falling with purity, fractions within 0.7 to 1.3: gains and losses	exact	0.9177	0.8780	0.9617	[145 tumors]
+levels	strong peaks, middle third, fractions within 0.7 to 1.3: gains and losses	linear	1.0246	0.9812	1.0760	[145 tumors]
+levels	strong peaks, middle third, fractions within 0.7 to 1.3: gains and losses	exact	1.0290	0.9865	1.0787	[145 tumors]
+levels	strong peaks, rising with purity, fractions within 0.7 to 1.3: gains and losses	linear	1.0609	1.0154	1.1082	[144 tumors]
+levels	strong peaks, rising with purity, fractions within 0.7 to 1.3: gains and losses	exact	1.0615	1.0157	1.1110	[144 tumors]
+levels	middle peaks, falling with purity, fractions within 0.7 to 1.3: gains and losses	linear	0.7926	0.7431	0.8490	[149 tumors]
+levels	middle peaks, falling with purity, fractions within 0.7 to 1.3: gains and losses	exact	0.7989	0.7489	0.8543	[149 tumors]
+levels	middle peaks, middle third, fractions within 0.7 to 1.3: gains and losses	linear	0.8734	0.8233	0.9293	[149 tumors]
+levels	middle peaks, middle third, fractions within 0.7 to 1.3: gains and losses	exact	0.8724	0.8223	0.9299	[149 tumors]
+levels	middle peaks, rising with purity, fractions within 0.7 to 1.3: gains and losses	linear	0.9457	0.8949	1.0002	[150 tumors]
+levels	middle peaks, rising with purity, fractions within 0.7 to 1.3: gains and losses	exact	0.9400	0.8908	0.9940	[150 tumors]
+levels	weak peaks, falling with purity, fractions within 0.7 to 1.3: gains and losses	linear				[0 tumors]
+levels	weak peaks, falling with purity, fractions within 0.7 to 1.3: gains and losses	exact				[0 tumors]
+levels	weak peaks, middle third, fractions within 0.7 to 1.3: gains and losses	linear	0.6754	0.6063	0.7488	[89 tumors]
+levels	weak peaks, middle third, fractions within 0.7 to 1.3: gains and losses	exact	0.6821	0.6135	0.7508	[89 tumors]
+levels	weak peaks, rising with purity, fractions within 0.7 to 1.3: gains and losses	linear	0.7426	0.6834	0.8019	[127 tumors]
+levels	weak peaks, rising with purity, fractions within 0.7 to 1.3: gains and losses	exact	0.7416	0.6818	0.8032	[127 tumors]

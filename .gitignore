@@ -1,0 +1,47 @@
+# os
+.DS_Store
+
+# python
+.venv/
+__pycache__/
+
+# latex
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.run.xml
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.xdv
+paper/*.log
+paper/main.pdf
+
+# Data. Under data/, only the small result tables and the run logs are in git.
+# The raw downloads (data/raw/) and the large intermediates are rebuilt by the scripts in src/.
+data/*
+!data/processed/
+data/processed/*
+!data/processed/*.tsv
+data/processed/cn_peaks.tsv
+data/processed/peak_features.tsv
+data/processed/peak_genes.tsv
+data/processed/peak_probe_corr.tsv
+data/processed/peak_probe_distance.tsv
+!data/processed/logs/
+!data/processed/logs/*.log
+!data/processed/methylseqnet/
+data/processed/methylseqnet/*
+!data/processed/methylseqnet/sparse_results.tsv
+
+# third-party code and its separate environment (40_methylseqnet_setup.sh)
+envs/
+external/
+.tmp/
+
+# release archives (src/pack_release.sh, src/fetch_release.sh)
+release/

@@ -1,0 +1,55 @@
+kind	comparison	within_type_r	ci_lo	ci_hi	n_tumors
+reliability	ATAC-seq cancer fraction, odd against even chromosomes	0.8338	0.7729	0.8805	213
+reliability	ATAC-seq cancer fraction, odd against even chromosomes, without the no-response class	0.7782	0.6926	0.8372	202
+reliability	ATAC-seq cancer fraction, odd against even chromosomes, fraction above 0.1	0.7303	0.6253	0.8093	196
+code check	array log ratio through the same fit against ABSOLUTE purity (circular: not a reliability)	0.9088	0.8631	0.9448	229
+across samples	cancer fraction: ATAC-seq fit against ABSOLUTE purity	0.3622	0.2625	0.4470	229
+across samples	cancer fraction: ATAC-seq fit against ABSOLUTE purity, without the no-response class	0.3340	0.2321	0.4364	217
+across samples	cancer fraction: ATAC-seq fit against the array's own fit	0.4019	0.2724	0.5215	229
+variant	copy-neutral reference (main): against the main estimate	1.0000	1.0000	1.0000	229
+variant	copy-neutral reference (main): against ABSOLUTE purity	0.3622	0.2625	0.4470	229
+variant	copy-neutral reference, log ratio below 0.05: against the main estimate	0.9929	0.9884	0.9961	218
+variant	copy-neutral reference, log ratio below 0.05: against ABSOLUTE purity	0.3823	0.2910	0.4768	218
+variant	copy-neutral reference, log ratio below 0.2: against the main estimate	0.9959	0.9938	0.9975	229
+variant	copy-neutral reference, log ratio below 0.2: against ABSOLUTE purity	0.3546	0.2553	0.4426	229
+variant	copy-neutral reference, at least 3 neutral tumors: against the main estimate	0.9974	0.9946	0.9993	215
+variant	copy-neutral reference, at least 3 neutral tumors: against ABSOLUTE purity	0.3808	0.2875	0.4724	215
+variant	mean of the other tumors, add-back 0: against the main estimate	0.9574	0.9470	0.9661	226
+variant	mean of the other tumors, add-back 0: against ABSOLUTE purity	0.3960	0.2985	0.4873	226
+variant	mean of the other tumors, add-back 0.8: against the main estimate	0.9946	0.9925	0.9963	226
+variant	mean of the other tumors, add-back 0.8: against ABSOLUTE purity	0.3788	0.2891	0.4630	226
+variant	mean of the other tumors, add-back 1: against the main estimate	0.9922	0.9893	0.9945	226
+variant	mean of the other tumors, add-back 1: against ABSOLUTE purity	0.3710	0.2823	0.4544	226
+variant	expected slope >= 0.6: against the main estimate	0.9567	0.9352	0.9729	225
+variant	expected slope >= 0.6: against ABSOLUTE purity	0.3492	0.2484	0.4455	225
+variant	expected slope >= 0.9: against the main estimate	0.9711	0.9612	0.9784	229
+variant	expected slope >= 0.9: against ABSOLUTE purity	0.4109	0.3122	0.4928	229
+variant	peaks rising with array purity (top third): against the main estimate	0.9650	0.9489	0.9768	225
+variant	peaks rising with array purity (top third): against ABSOLUTE purity	0.2992	0.2008	0.3913	225
+variant	peaks falling with array purity (bottom third): against the main estimate	0.9565	0.9303	0.9757	223
+variant	peaks falling with array purity (bottom third): against ABSOLUTE purity	0.3301	0.2203	0.4325	223
+variant	ATAC-seq fraction from rising peaks against falling peaks	0.9058	0.8716	0.9355	219
+reliability	ATAC-seq immune score, two halves of the genes	0.8973	0.8721	0.9185	328
+reliability	ATAC-seq stromal score, two halves of the genes	0.7830	0.7119	0.8364	328
+same sample	array sample: leukocyte fraction (methylation) against immune score (RNA-seq)	0.8066	0.7624	0.8456	317
+same sample	array sample: purity against leukocyte fraction (methylation)	-0.7410	-0.8007	-0.6815	313
+same sample	array sample: purity against immune score (RNA-seq)	-0.5972	-0.6716	-0.5168	303
+same sample	array sample: purity against stromal score (RNA-seq)	-0.3279	-0.4339	-0.2213	303
+same sample	ATAC-seq sample: cancer fraction against immune score	-0.4728	-0.5636	-0.3667	229
+same sample	ATAC-seq sample: cancer fraction against stromal score	-0.2531	-0.3962	-0.0998	229
+across samples	immune: ATAC-seq score against leukocyte fraction (methylation)	0.5249	0.4301	0.6127	328
+across samples	immune: ATAC-seq score against RNA-seq score	0.5008	0.4114	0.5893	317
+across samples	stromal: ATAC-seq score against RNA-seq score	0.3152	0.2130	0.4232	317
+across, other trait	ATAC-seq cancer fraction against array leukocyte fraction	-0.1551	-0.2920	-0.0042	229
+across, other trait	ATAC-seq cancer fraction against array immune score (RNA-seq)	-0.1340	-0.2620	-0.0001	219
+across, other trait	ATAC-seq immune score against array purity	-0.4178	-0.5095	-0.3256	313
+across samples, by fraction agreement	fractions most alike: ATAC-seq immune score against leukocyte fraction (methylation)	0.6269	0.4752	0.7522	70
+across samples, by fraction agreement	fractions most alike: ATAC-seq immune score against immune score (RNA-seq)	0.6366	0.4930	0.7553	65
+across samples, by fraction agreement	middle: ATAC-seq immune score against leukocyte fraction (methylation)	0.6776	0.5145	0.7930	66
+across samples, by fraction agreement	middle: ATAC-seq immune score against immune score (RNA-seq)	0.6077	0.4321	0.7415	66
+across samples, by fraction agreement	fractions least alike: ATAC-seq immune score against leukocyte fraction (methylation)	0.2678	0.0286	0.4731	65
+across samples, by fraction agreement	fractions least alike: ATAC-seq immune score against immune score (RNA-seq)	0.1535	-0.1123	0.4099	62
+consistency	log ratio of cancer fractions (ATAC-seq / array) against immune difference (ATAC-seq - array)	-0.4027	-0.5300	-0.2611	229
+Spearman over all tumors	array sample: leukocyte fraction (methylation) against immune score (RNA-seq)	0.8336			321
+Spearman over all tumors	across samples: ATAC-seq immune score against leukocyte fraction (methylation)	0.6368			332
+Spearman over all tumors	across samples: ATAC-seq immune score against immune score (RNA-seq)	0.6416			321

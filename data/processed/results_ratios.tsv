@@ -1,0 +1,21 @@
+split	ratio	value	ci_lo	ci_hi
+fold	simple features / embedding	0.3003	0.1698	0.4306
+fold	simple features - 0.8 x embedding	-0.0682	-0.0875	-0.0495
+fold	predicted mean accessibility / embedding	0.1415	0.0508	0.2289
+fold	RNA-seq PCs / methylation PCs, shared linear model	0.9050	0.7914	1.0126
+fold	composition scores / methylation PCs, shared linear model	0.3000	0.1906	0.4158
+fold	methylation PCs / oracle, in r	0.5119	0.4559	0.5637
+fold	methylation PCs / oracle, in r squared	0.2621	0.2079	0.3177
+fold	gain from methylation PCs / gain from oracle	0.3777	0.3062	0.4281
+fold	gain from quality scores / gain from oracle	0.2368	0.2007	0.2757
+fold	gain from PCs and quality together / sum of the two gains	0.8230	0.7921	0.8500
+type_fold	simple features / embedding	0.3652	0.2486	0.5097
+type_fold	simple features - 0.8 x embedding	-0.0435	-0.0594	-0.0257
+type_fold	predicted mean accessibility / embedding	0.2309	0.1186	0.3113
+type_fold	RNA-seq PCs / methylation PCs, shared linear model	1.0287	0.9223	1.1669
+type_fold	composition scores / methylation PCs, shared linear model	0.2398	0.1579	0.3963
+type_fold	methylation PCs / oracle, in r	0.3826	0.3377	0.4346
+type_fold	methylation PCs / oracle, in r squared	0.1464	0.1140	0.1888
+type_fold	gain from methylation PCs / gain from oracle	0.2272	0.1693	0.2648
+type_fold	gain from quality scores / gain from oracle	0.2875	0.2566	0.3239
+type_fold	gain from PCs and quality together / sum of the two gains	0.7665	0.7364	0.8020

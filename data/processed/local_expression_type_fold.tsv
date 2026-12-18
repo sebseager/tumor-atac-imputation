@@ -1,0 +1,305 @@
+section	model	form	quantity	value	ci_lo	ci_hi	note
+scope		nearest gene	share of autosomal test peaks with at least one gene	1.00000	NaN	NaN	median genes per peak with any: 1; largest 1; validation peaks: 1.000
+scope		genes with a TSS within 10 kb	share of autosomal test peaks with at least one gene	0.29549	NaN	NaN	median genes per peak with any: 1; largest 5; validation peaks: 0.247
+scope		genes with a TSS within 50 kb	share of autosomal test peaks with at least one gene	0.61426	NaN	NaN	median genes per peak with any: 2; largest 12; validation peaks: 0.564
+scope		genes with a TSS within 100 kb	share of autosomal test peaks with at least one gene	0.75676	NaN	NaN	median genes per peak with any: 2; largest 22; validation peaks: 0.719
+scope		genes with a TSS within 500 kb	share of autosomal test peaks with at least one gene	0.95619	NaN	NaN	median genes per peak with any: 8; largest 45; validation peaks: 0.953
+scope		genes with a TSS within 1 Mb	share of autosomal test peaks with at least one gene	0.98879	NaN	NaN	median genes per peak with any: 15; largest 79; validation peaks: 0.995
+validation	Kmr	genes with a TSS within 500 kb	weight 0.003	0.17884	NaN	NaN	MSE 0.61134; base model r 0.1731, MSE 0.61358
+validation	Kmr	genes with a TSS within 500 kb	weight 0.01	0.19027	NaN	NaN	MSE 0.60737; base model r 0.1731, MSE 0.61358
+validation	Kmr	genes with a TSS within 500 kb	weight 0.03	0.21029	NaN	NaN	MSE 0.60076; base model r 0.1731, MSE 0.61358
+validation	Kmr	genes with a TSS within 500 kb	weight 0.1	0.23482	NaN	NaN	MSE 0.59296; base model r 0.1731, MSE 0.61358
+validation	Kmr	genes with a TSS within 500 kb	weight 0.3	0.24497	NaN	NaN	MSE 0.58954; base model r 0.1731, MSE 0.61358
+validation	Kmr	genes with a TSS within 500 kb	weight 1	0.24534	NaN	NaN	MSE 0.59066; base model r 0.1731, MSE 0.61358
+validation	Kmr	genes with a TSS within 500 kb	no cis kernel	0.15771	NaN	NaN	MSE 0.62194
+validation	Kmr	genes with a TSS within 500 kb	no cis kernel, with local expression	0.24397	NaN	NaN	MSE 0.59118
+validation	Kmr	genes with a TSS within 500 kb	cis kernel	0.17308	NaN	NaN	MSE 0.61358
+validation	Kmr	genes with a TSS within 500 kb	cis kernel, with local expression	0.24497	NaN	NaN	MSE 0.58954
+validation	Kmr	genes with a TSS within 500 kb | permuted	weight 0.003	0.17284	NaN	NaN	MSE 0.61360
+validation	Kmrcn	nearest gene	weight 0.003	0.25363	NaN	NaN	MSE 0.59568; base model r 0.2491, MSE 0.59953
+validation	Kmrcn	nearest gene	weight 0.01	0.26035	NaN	NaN	MSE 0.59040; base model r 0.2491, MSE 0.59953
+validation	Kmrcn	nearest gene	weight 0.03	0.26835	NaN	NaN	MSE 0.58464; base model r 0.2491, MSE 0.59953
+validation	Kmrcn	nearest gene	weight 0.1	0.27162	NaN	NaN	MSE 0.58085; base model r 0.2491, MSE 0.59953
+validation	Kmrcn	nearest gene	weight 0.3	0.27308	NaN	NaN	MSE 0.57967; base model r 0.2491, MSE 0.59953
+validation	Kmrcn	nearest gene	weight 1	0.27345	NaN	NaN	MSE 0.57930; base model r 0.2491, MSE 0.59953
+validation	Kmrcn	nearest gene	no cis kernel	0.24251	NaN	NaN	MSE 0.60756
+validation	Kmrcn	nearest gene	no cis kernel, with local expression	0.27311	NaN	NaN	MSE 0.58156
+validation	Kmrcn	nearest gene	cis kernel	0.24911	NaN	NaN	MSE 0.59953
+validation	Kmrcn	nearest gene	cis kernel, with local expression	0.27345	NaN	NaN	MSE 0.57930
+validation	Kmrcn	nearest gene | permuted	weight 0.003	0.24928	NaN	NaN	MSE 0.59958
+test	Kmr	Kmr	within_type_r | all peaks	0.17805	0.15162	0.20039	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | all peaks	0.25962	0.22082	0.29043	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | all peaks	0.17798	0.15166	0.20035	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | all peaks	0.08157	0.06686	0.09332	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | all peaks	-0.00006	-0.00023	0.00016	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | all peaks	0.08164	0.06691	0.09339	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | all peaks	0.14749	0.12702	0.16612	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | all peaks	0.17645	0.15280	0.19760	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | all peaks	0.14741	0.12694	0.16598	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | all peaks	0.02896	0.02257	0.03499	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | all peaks	-0.00009	-0.00028	0.00011	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | all peaks	0.02904	0.02254	0.03516	peaks 36224; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | promoter (peak annotation)	0.27880	0.24270	0.31056	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | promoter (peak annotation)	0.40792	0.35417	0.45061	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | promoter (peak annotation)	0.27878	0.24296	0.31066	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | promoter (peak annotation)	0.12912	0.10729	0.14649	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | promoter (peak annotation)	-0.00001	-0.00046	0.00063	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | promoter (peak annotation)	0.12913	0.10705	0.14642	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | promoter (peak annotation)	0.20588	0.18745	0.23196	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | promoter (peak annotation)	0.24286	0.21872	0.27195	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | promoter (peak annotation)	0.20595	0.18733	0.23204	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | promoter (peak annotation)	0.03698	0.02592	0.04638	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | promoter (peak annotation)	0.00007	-0.00053	0.00056	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | promoter (peak annotation)	0.03690	0.02600	0.04634	peaks 3841; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | TSS within 1 kb	0.30136	0.26364	0.33368	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | TSS within 1 kb	0.45100	0.39337	0.49217	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | TSS within 1 kb	0.30102	0.26376	0.33381	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | TSS within 1 kb	0.14964	0.12396	0.16546	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | TSS within 1 kb	-0.00034	-0.00039	0.00068	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | TSS within 1 kb	0.14998	0.12404	0.16531	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | TSS within 1 kb	0.21969	0.19920	0.24878	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | TSS within 1 kb	0.26400	0.23828	0.29662	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | TSS within 1 kb	0.22030	0.19923	0.24894	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | TSS within 1 kb	0.04431	0.03191	0.05775	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | TSS within 1 kb	0.00061	-0.00061	0.00056	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | TSS within 1 kb	0.04370	0.03190	0.05776	peaks 3355; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.20123	0.17157	0.22764	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.30651	0.25862	0.34393	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.20141	0.17137	0.22783	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.10528	0.08129	0.12121	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.00018	-0.00038	0.00037	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.10510	0.08132	0.12124	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.16575	0.14200	0.18826	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.20336	0.17728	0.22918	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.16539	0.14193	0.18829	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.03761	0.03045	0.04645	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	-0.00036	-0.00043	0.00028	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.03798	0.03054	0.04663	peaks 7349; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | TSS 10 to 100 kb	0.17196	0.14423	0.19293	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | TSS 10 to 100 kb	0.25231	0.21388	0.28141	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | TSS 10 to 100 kb	0.17207	0.14409	0.19289	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | TSS 10 to 100 kb	0.08036	0.06690	0.09179	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | TSS 10 to 100 kb	0.00012	-0.00029	0.00028	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | TSS 10 to 100 kb	0.08024	0.06690	0.09171	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | TSS 10 to 100 kb	0.14473	0.12239	0.16360	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | TSS 10 to 100 kb	0.17249	0.14824	0.19398	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | TSS 10 to 100 kb	0.14459	0.12222	0.16353	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | TSS 10 to 100 kb	0.02776	0.02193	0.03398	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | TSS 10 to 100 kb	-0.00014	-0.00033	0.00024	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | TSS 10 to 100 kb	0.02790	0.02204	0.03408	peaks 16709; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | TSS beyond 100 kb	0.12440	0.10794	0.14264	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | TSS beyond 100 kb	0.17008	0.14447	0.19092	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | TSS beyond 100 kb	0.12459	0.10793	0.14241	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | TSS beyond 100 kb	0.04567	0.03587	0.05054	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | TSS beyond 100 kb	0.00019	-0.00059	0.00039	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | TSS beyond 100 kb	0.04549	0.03590	0.05065	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | TSS beyond 100 kb	0.11007	0.09576	0.12644	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | TSS beyond 100 kb	0.12801	0.11055	0.14502	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | TSS beyond 100 kb	0.10969	0.09544	0.12640	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | TSS beyond 100 kb	0.01793	0.01301	0.02180	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | TSS beyond 100 kb	-0.00038	-0.00060	0.00029	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | TSS beyond 100 kb	0.01831	0.01321	0.02186	peaks 8811; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | nearest probe: inside peak	0.31057	0.27154	0.34279	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | nearest probe: inside peak	0.42510	0.36974	0.46275	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | nearest probe: inside peak	0.31121	0.27179	0.34289	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | nearest probe: inside peak	0.11453	0.09191	0.12492	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | nearest probe: inside peak	0.00064	-0.00033	0.00046	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | nearest probe: inside peak	0.11389	0.09189	0.12495	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | nearest probe: inside peak	0.25474	0.22647	0.28235	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | nearest probe: inside peak	0.28869	0.25588	0.31864	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | nearest probe: inside peak	0.25479	0.22636	0.28237	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | nearest probe: inside peak	0.03395	0.02391	0.04283	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | nearest probe: inside peak	0.00005	-0.00045	0.00041	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | nearest probe: inside peak	0.03390	0.02374	0.04321	peaks 6648; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | nearest probe: <1 kb	0.21644	0.18590	0.24282	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | nearest probe: <1 kb	0.30869	0.26120	0.34356	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | nearest probe: <1 kb	0.21620	0.18566	0.24327	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | nearest probe: <1 kb	0.09225	0.07322	0.10481	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | nearest probe: <1 kb	-0.00024	-0.00038	0.00043	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | nearest probe: <1 kb	0.09249	0.07331	0.10456	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | nearest probe: <1 kb	0.18084	0.15685	0.20535	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | nearest probe: <1 kb	0.21530	0.18531	0.24043	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | nearest probe: <1 kb	0.18085	0.15675	0.20551	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | nearest probe: <1 kb	0.03446	0.02467	0.03965	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | nearest probe: <1 kb	0.00002	-0.00050	0.00039	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | nearest probe: <1 kb	0.03444	0.02457	0.03955	peaks 6717; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | nearest probe: 1-4 kb	0.16117	0.13669	0.18324	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | nearest probe: 1-4 kb	0.24435	0.20734	0.27325	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | nearest probe: 1-4 kb	0.16180	0.13655	0.18309	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | nearest probe: 1-4 kb	0.08318	0.06725	0.09298	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | nearest probe: 1-4 kb	0.00063	-0.00050	0.00033	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | nearest probe: 1-4 kb	0.08255	0.06740	0.09315	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | nearest probe: 1-4 kb	0.13266	0.11374	0.15140	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | nearest probe: 1-4 kb	0.16263	0.14080	0.18454	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | nearest probe: 1-4 kb	0.13299	0.11364	0.15131	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | nearest probe: 1-4 kb	0.02997	0.02411	0.03682	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | nearest probe: 1-4 kb	0.00033	-0.00052	0.00031	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | nearest probe: 1-4 kb	0.02964	0.02421	0.03694	peaks 6943; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | nearest probe: none within 4 kb	0.12601	0.10581	0.14434	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | nearest probe: none within 4 kb	0.19690	0.16384	0.21998	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | nearest probe: none within 4 kb	0.12605	0.10558	0.14433	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | nearest probe: none within 4 kb	0.07089	0.05563	0.07892	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | nearest probe: none within 4 kb	0.00003	-0.00034	0.00027	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | nearest probe: none within 4 kb	0.07086	0.05573	0.07886	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | nearest probe: none within 4 kb	0.10742	0.08914	0.12302	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | nearest probe: none within 4 kb	0.13163	0.11223	0.14870	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | nearest probe: none within 4 kb	0.10724	0.08900	0.12298	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | nearest probe: none within 4 kb	0.02421	0.01968	0.02970	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | nearest probe: none within 4 kb	-0.00018	-0.00039	0.00024	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | nearest probe: none within 4 kb	0.02439	0.01981	0.02985	peaks 15916; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | with a gene in the picked form	0.18265	0.15568	0.20480	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | with a gene in the picked form	0.26643	0.22720	0.29789	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | with a gene in the picked form	0.18258	0.15561	0.20513	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | with a gene in the picked form	0.08378	0.06909	0.09661	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | with a gene in the picked form	-0.00007	-0.00025	0.00018	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | with a gene in the picked form	0.08385	0.06911	0.09671	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | with a gene in the picked form	0.15074	0.13023	0.16994	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | with a gene in the picked form	0.18078	0.15675	0.20268	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | with a gene in the picked form	0.15063	0.13012	0.16988	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | with a gene in the picked form	0.03005	0.02347	0.03641	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | with a gene in the picked form	-0.00011	-0.00028	0.00013	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | with a gene in the picked form	0.03016	0.02347	0.03660	peaks 34637; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_r | without a gene in the picked form	0.08960	0.07140	0.10717	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_r | without a gene in the picked form	0.08960	0.07140	0.10717	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_r | without a gene in the picked form	0.08960	0.07140	0.10717	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_r | without a gene in the picked form	0.00000	0.00000	0.00000	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_r | without a gene in the picked form	0.00000	0.00000	0.00000	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_r | without a gene in the picked form	0.00000	0.00000	0.00000	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr	within_type_cn_r | without a gene in the picked form	0.08081	0.06266	0.09528	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb	within_type_cn_r | without a gene in the picked form	0.08081	0.06266	0.09528	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted	within_type_cn_r | without a gene in the picked form	0.08081	0.06266	0.09528	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus Kmr	within_type_cn_r | without a gene in the picked form	0.00000	0.00000	0.00000	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb, gene labels permuted, minus Kmr	within_type_cn_r | without a gene in the picked form	0.00000	0.00000	0.00000	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmr	Kmr + genes with a TSS within 500 kb minus the same with gene labels permuted	within_type_cn_r | without a gene in the picked form	0.00000	0.00000	0.00000	peaks 1587; weight 0.3; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | all peaks	0.27495	0.23610	0.30847	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | all peaks	0.29715	0.25597	0.32942	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | all peaks	0.27481	0.23607	0.30827	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | all peaks	0.02220	0.01706	0.02610	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | all peaks	-0.00015	-0.00041	0.00008	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | all peaks	0.02234	0.01723	0.02628	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | all peaks	0.13643	0.11896	0.15635	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | all peaks	0.16796	0.14637	0.19108	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | all peaks	0.13638	0.11876	0.15616	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | all peaks	0.03152	0.02548	0.03699	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | all peaks	-0.00005	-0.00044	0.00014	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | all peaks	0.03157	0.02562	0.03716	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | promoter (peak annotation)	0.42550	0.36864	0.46952	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | promoter (peak annotation)	0.46022	0.40321	0.50434	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | promoter (peak annotation)	0.42549	0.36896	0.46978	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | promoter (peak annotation)	0.03471	0.02684	0.04277	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | promoter (peak annotation)	-0.00002	-0.00076	0.00072	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | promoter (peak annotation)	0.03473	0.02677	0.04288	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | promoter (peak annotation)	0.19867	0.18352	0.22752	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | promoter (peak annotation)	0.24499	0.21947	0.27199	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | promoter (peak annotation)	0.19897	0.18315	0.22730	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | promoter (peak annotation)	0.04632	0.03264	0.05054	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | promoter (peak annotation)	0.00030	-0.00081	0.00087	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | promoter (peak annotation)	0.04602	0.03278	0.05083	peaks 3841; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | TSS within 1 kb	0.46875	0.41184	0.51586	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | TSS within 1 kb	0.50773	0.45183	0.55399	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | TSS within 1 kb	0.46861	0.41166	0.51576	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | TSS within 1 kb	0.03898	0.03009	0.04996	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | TSS within 1 kb	-0.00014	-0.00066	0.00058	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | TSS within 1 kb	0.03912	0.03033	0.04985	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | TSS within 1 kb	0.21690	0.19625	0.24709	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | TSS within 1 kb	0.27023	0.24573	0.30433	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | TSS within 1 kb	0.21679	0.19657	0.24688	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | TSS within 1 kb	0.05333	0.04292	0.06674	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | TSS within 1 kb	-0.00011	-0.00103	0.00089	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | TSS within 1 kb	0.05344	0.04304	0.06679	peaks 3355; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.31236	0.26194	0.35129	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.34462	0.29366	0.38234	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.31196	0.26153	0.35116	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.03226	0.02595	0.03945	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | TSS 1 to 10 kb (promoter-proximal)	-0.00041	-0.00064	0.00033	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | TSS 1 to 10 kb (promoter-proximal)	0.03267	0.02605	0.03943	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.15654	0.13540	0.17913	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.20431	0.17773	0.23132	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.15631	0.13566	0.17884	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.04777	0.03885	0.05682	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	-0.00023	-0.00077	0.00041	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | TSS 1 to 10 kb (promoter-proximal)	0.04800	0.03879	0.05663	peaks 7349; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | TSS 10 to 100 kb	0.26402	0.22662	0.29580	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | TSS 10 to 100 kb	0.28490	0.24624	0.31634	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | TSS 10 to 100 kb	0.26397	0.22629	0.29561	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | TSS 10 to 100 kb	0.02088	0.01605	0.02499	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | TSS 10 to 100 kb	-0.00005	-0.00047	0.00020	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | TSS 10 to 100 kb	0.02093	0.01623	0.02510	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | TSS 10 to 100 kb	0.13300	0.11355	0.15324	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | TSS 10 to 100 kb	0.16285	0.14094	0.18639	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | TSS 10 to 100 kb	0.13270	0.11335	0.15351	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | TSS 10 to 100 kb	0.02985	0.02460	0.03617	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | TSS 10 to 100 kb	-0.00030	-0.00054	0.00034	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | TSS 10 to 100 kb	0.03015	0.02463	0.03621	peaks 16709; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | TSS beyond 100 kb	0.21497	0.18406	0.24214	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | TSS beyond 100 kb	0.22570	0.19321	0.25175	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | TSS beyond 100 kb	0.21494	0.18403	0.24186	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | TSS beyond 100 kb	0.01073	0.00625	0.01189	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | TSS beyond 100 kb	-0.00003	-0.00066	0.00038	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | TSS beyond 100 kb	0.01076	0.00641	0.01206	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | TSS beyond 100 kb	0.09858	0.08706	0.11420	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | TSS beyond 100 kb	0.11311	0.09934	0.13159	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | TSS beyond 100 kb	0.09800	0.08672	0.11399	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | TSS beyond 100 kb	0.01453	0.01162	0.01853	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | TSS beyond 100 kb	-0.00058	-0.00068	0.00046	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | TSS beyond 100 kb	0.01511	0.01173	0.01865	peaks 8811; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | nearest probe: inside peak	0.44264	0.38911	0.48134	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | nearest probe: inside peak	0.46937	0.41340	0.50817	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | nearest probe: inside peak	0.44250	0.38921	0.48115	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | nearest probe: inside peak	0.02673	0.02127	0.03456	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | nearest probe: inside peak	-0.00014	-0.00055	0.00041	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | nearest probe: inside peak	0.02687	0.02145	0.03459	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | nearest probe: inside peak	0.25067	0.22337	0.27807	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | nearest probe: inside peak	0.28997	0.25795	0.32163	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | nearest probe: inside peak	0.25109	0.22320	0.27796	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | nearest probe: inside peak	0.03931	0.03032	0.04883	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | nearest probe: inside peak	0.00042	-0.00070	0.00053	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | nearest probe: inside peak	0.03889	0.03029	0.04913	peaks 6648; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | nearest probe: <1 kb	0.31701	0.27109	0.35245	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | nearest probe: <1 kb	0.34367	0.29617	0.37861	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | nearest probe: <1 kb	0.31668	0.27099	0.35251	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | nearest probe: <1 kb	0.02665	0.02012	0.03325	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | nearest probe: <1 kb	-0.00033	-0.00065	0.00039	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | nearest probe: <1 kb	0.02698	0.02021	0.03316	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | nearest probe: <1 kb	0.17225	0.14975	0.19643	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | nearest probe: <1 kb	0.21175	0.18262	0.23841	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | nearest probe: <1 kb	0.17198	0.14925	0.19670	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | nearest probe: <1 kb	0.03950	0.03001	0.04619	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | nearest probe: <1 kb	-0.00027	-0.00069	0.00054	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | nearest probe: <1 kb	0.03977	0.03011	0.04637	peaks 6717; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | nearest probe: 1-4 kb	0.25709	0.21855	0.28731	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | nearest probe: 1-4 kb	0.28051	0.24057	0.30947	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | nearest probe: 1-4 kb	0.25723	0.21845	0.28703	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | nearest probe: 1-4 kb	0.02342	0.01855	0.02800	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | nearest probe: 1-4 kb	0.00014	-0.00075	0.00028	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | nearest probe: 1-4 kb	0.02328	0.01887	0.02818	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | nearest probe: 1-4 kb	0.12081	0.10404	0.14045	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | nearest probe: 1-4 kb	0.15584	0.13542	0.17854	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | nearest probe: 1-4 kb	0.12046	0.10389	0.14010	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | nearest probe: 1-4 kb	0.03503	0.02874	0.04067	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | nearest probe: 1-4 kb	-0.00035	-0.00081	0.00042	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | nearest probe: 1-4 kb	0.03537	0.02884	0.04083	peaks 6943; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | nearest probe: none within 4 kb	0.22252	0.18853	0.25026	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | nearest probe: none within 4 kb	0.23941	0.20230	0.26702	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | nearest probe: none within 4 kb	0.22235	0.18850	0.24995	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | nearest probe: none within 4 kb	0.01690	0.01246	0.01981	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | nearest probe: none within 4 kb	-0.00017	-0.00049	0.00023	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | nearest probe: none within 4 kb	0.01707	0.01243	0.01996	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | nearest probe: none within 4 kb	0.09462	0.08067	0.11052	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | nearest probe: none within 4 kb	0.11947	0.10225	0.13744	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | nearest probe: none within 4 kb	0.09464	0.08052	0.11047	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | nearest probe: none within 4 kb	0.02485	0.01966	0.02887	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | nearest probe: none within 4 kb	0.00002	-0.00050	0.00034	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | nearest probe: none within 4 kb	0.02483	0.01978	0.02895	peaks 15916; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_r | with a gene in the picked form	0.27495	0.23610	0.30847	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_r | with a gene in the picked form	0.29715	0.25597	0.32942	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_r | with a gene in the picked form	0.27481	0.23607	0.30827	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_r | with a gene in the picked form	0.02220	0.01706	0.02610	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_r | with a gene in the picked form	-0.00015	-0.00041	0.00008	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_r | with a gene in the picked form	0.02234	0.01723	0.02628	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn	within_type_cn_r | with a gene in the picked form	0.13643	0.11896	0.15635	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene	within_type_cn_r | with a gene in the picked form	0.16796	0.14637	0.19108	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted	within_type_cn_r | with a gene in the picked form	0.13638	0.11876	0.15616	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus Kmrcn	within_type_cn_r | with a gene in the picked form	0.03152	0.02548	0.03699	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene, gene labels permuted, minus Kmrcn	within_type_cn_r | with a gene in the picked form	-0.00005	-0.00044	0.00014	peaks 36224; weight 1; permuted weight 0.003
+test	Kmrcn	Kmrcn + nearest gene minus the same with gene labels permuted	within_type_cn_r | with a gene in the picked form	0.03157	0.02562	0.03716	peaks 36224; weight 1; permuted weight 0.003

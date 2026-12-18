@@ -1,0 +1,27 @@
+{'split': 'fold', 'fold': 3, 'epochs': 1, 'lr': 0.0003, 'batch': 128, 'n_pc': 20, 'seed': 0, 'train_on_test_peaks': True, 'max_steps': 0}
+peaks train/valid/test 510690/34332/40426 | tumors train/test 266/66
+parameters: 2010178 | steps: 3989
+  step 200/3989 train mse 0.8152  [59 s]
+  step 400/3989 train mse 0.7057  [68 s]
+  step 600/3989 train mse 0.6424  [73 s]
+  step 800/3989 train mse 0.6055  [81 s]
+  step 1000/3989 train mse 0.5803  [90 s]
+  step 1200/3989 train mse 0.5619  [95 s]
+  step 1400/3989 train mse 0.5473  [104 s]
+  step 1600/3989 train mse 0.5357  [112 s]
+  step 1800/3989 train mse 0.5257  [120 s]
+  step 2000/3989 train mse 0.5174  [125 s]
+  step 2200/3989 train mse 0.5101  [133 s]
+  step 2400/3989 train mse 0.5038  [140 s]
+  step 2600/3989 train mse 0.4983  [148 s]
+  step 2800/3989 train mse 0.4933  [153 s]
+  step 3000/3989 train mse 0.4889  [160 s]
+  step 3200/3989 train mse 0.4851  [168 s]
+  step 3400/3989 train mse 0.4815  [175 s]
+  step 3600/3989 train mse 0.4782  [180 s]
+  step 3800/3989 train mse 0.4751  [187 s]
+epoch 1: train mse 0.4726  [193 s]
+  validation peaks x training tumors (first 60): mse 0.5831 across_peak_r 0.806 across_peak_meansub_r 0.562 across_tumor_r 0.528 within_type_r 0.393 | copy-number slope: median 0.570, 5th to 95th percentile 0.389 to 0.883
+wrote data/processed/models/fold/fullcnseen.f3.pt
+wrote data/processed/preds/fold/fullcnseen.f3.npy
+total runtime 196 s | peak VRAM 2.9 GB

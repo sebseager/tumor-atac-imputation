@@ -1,0 +1,87 @@
+M1 penalty 1.0 | autosomal test peaks 36224 | validation peaks 5000
+tumors with two libraries: 313 | library 1 against merged, r over test peaks x those tumors: 0.982
+Enformer-train autosomal peaks in the tumor-wide kernel: 470264
+dual solver matches common.peak_ridge on 200 peaks
+validation | copy number no  | tumor-wide, across cancer types, rank 5                      r 0.2696  MSE 0.35417  penalty per component 10
+validation | copy number no  | tumor-wide, across cancer types, rank 10                     r 0.3664  MSE 0.32999  penalty per component 10
+validation | copy number no  | tumor-wide, across cancer types, rank 20                     r 0.4301  MSE 0.30850  penalty per component 10
+validation | copy number no  | tumor-wide, across cancer types, rank 50                     r 0.4812  MSE 0.29299  penalty per component 10
+validation | copy number no  | tumor-wide, across cancer types, rank 100                    r 0.5053  MSE 0.28683  penalty per component 10
+validation | copy number no  | tumor-wide, across cancer types, rank 200                    r 0.5145  MSE 0.28831  penalty per component 10
+validation | copy number no  | tumor-wide, across cancer types, rank full                   r 0.5524  MSE 0.25329  weight 3000
+validation | copy number no  | tumor-wide, within cancer type, rank 5                       r 0.3343  MSE 0.33882  penalty per component 1
+validation | copy number no  | tumor-wide, within cancer type, rank 10                      r 0.4052  MSE 0.31558  penalty per component 1
+validation | copy number no  | tumor-wide, within cancer type, rank 20                      r 0.4445  MSE 0.30152  penalty per component 1
+validation | copy number no  | tumor-wide, within cancer type, rank 50                      r 0.4898  MSE 0.28588  penalty per component 10
+validation | copy number no  | tumor-wide, within cancer type, rank 100                     r 0.5153  MSE 0.27655  penalty per component 10
+validation | copy number no  | tumor-wide, within cancer type, rank 200                     r 0.5286  MSE 0.27105  penalty per component 10
+validation | copy number no  | tumor-wide, within cancer type, rank full                    r 0.5396  MSE 0.26728  weight 10
+validation | copy number no  | landmarks, across cancer types, K = 100                      r 0.3511  MSE 0.33811  weight 0.3
+validation | copy number no  | landmarks, across cancer types, K = 1000                     r 0.4746  MSE 0.29374  weight 3
+validation | copy number no  | landmarks, across cancer types, K = 10000                    r 0.5352  MSE 0.26120  weight 3000
+validation | copy number no  | landmarks, within cancer type, K = 100                       r 0.3475  MSE 0.33874  weight 0.3
+validation | copy number no  | landmarks, within cancer type, K = 1000                      r 0.4780  MSE 0.29251  weight 1
+validation | copy number no  | landmarks, within cancer type, K = 10000                     r 0.5276  MSE 0.27185  weight 3
+validation | copy number no  | + neighbors within    10 kb: r 0.6953  MSE by theta {0: 0.25329, 0.3: 0.2516, 1: 0.24797, 3: 0.23943, 10: 0.22141, 30: 0.2027, 100: 0.19096, 300: 0.18799, 1000: 0.18825, 3000: 0.18907}
+validation | copy number no  | + neighbors within   100 kb: r 0.7076  MSE by theta {0: 0.18799, 0.3: 0.18792, 1: 0.18778, 3: 0.1874, 10: 0.18631, 30: 0.1844, 100: 0.18215, 300: 0.182, 1000: 0.18641, 3000: 0.19565}
+validation | copy number no  | + neighbors within  1000 kb: r 0.7087  MSE by theta {0: 0.182, 0.3: 0.182, 1: 0.18199, 3: 0.18196, 10: 0.18188, 30: 0.18169, 100: 0.18134, 300: 0.1813, 1000: 0.18375, 3000: 0.1936}
+copy number no: tumor-wide bound = ('across cancer types', 'full', 'all'), thetas (300, 300, 300)  [324 s]
+validation | copy number yes | tumor-wide, across cancer types, rank 5                      r 0.3534  MSE 0.33885  penalty per component 10
+validation | copy number yes | tumor-wide, across cancer types, rank 10                     r 0.4306  MSE 0.31516  penalty per component 10
+validation | copy number yes | tumor-wide, across cancer types, rank 20                     r 0.4891  MSE 0.29364  penalty per component 10
+validation | copy number yes | tumor-wide, across cancer types, rank 50                     r 0.5337  MSE 0.27820  penalty per component 10
+validation | copy number yes | tumor-wide, across cancer types, rank 100                    r 0.5517  MSE 0.27295  penalty per component 10
+validation | copy number yes | tumor-wide, across cancer types, rank 200                    r 0.5490  MSE 0.27802  penalty per component 10
+validation | copy number yes | tumor-wide, across cancer types, rank full                   r 0.5786  MSE 0.25243  weight 30
+validation | copy number yes | tumor-wide, within cancer type, rank 5                       r 0.4055  MSE 0.32356  penalty per component 0.1
+validation | copy number yes | tumor-wide, within cancer type, rank 10                      r 0.4654  MSE 0.30062  penalty per component 0.1
+validation | copy number yes | tumor-wide, within cancer type, rank 20                      r 0.5006  MSE 0.28690  penalty per component 1
+validation | copy number yes | tumor-wide, within cancer type, rank 50                      r 0.5393  MSE 0.27160  penalty per component 10
+validation | copy number yes | tumor-wide, within cancer type, rank 100                     r 0.5595  MSE 0.26334  penalty per component 10
+validation | copy number yes | tumor-wide, within cancer type, rank 200                     r 0.5584  MSE 0.26247  penalty per component 10
+validation | copy number yes | tumor-wide, within cancer type, rank full                    r 0.5799  MSE 0.25557  weight 3
+validation | copy number yes | landmarks, across cancer types, K = 100                      r 0.4179  MSE 0.32294  weight 0.3
+validation | copy number yes | landmarks, across cancer types, K = 1000                     r 0.5211  MSE 0.27958  weight 3
+validation | copy number yes | landmarks, across cancer types, K = 10000                    r 0.5720  MSE 0.25694  weight 10
+validation | copy number yes | landmarks, within cancer type, K = 100                       r 0.4127  MSE 0.32334  weight 0.3
+validation | copy number yes | landmarks, within cancer type, K = 1000                      r 0.5255  MSE 0.27848  weight 1
+validation | copy number yes | landmarks, within cancer type, K = 10000                     r 0.5708  MSE 0.25904  weight 3
+validation | copy number yes | + neighbors within    10 kb: r 0.6949  MSE by theta {0: 0.25243, 0.3: 0.21038, 1: 0.19803, 3: 0.19449, 10: 0.19462, 30: 0.19554, 100: 0.19621, 300: 0.19647, 1000: 0.19657, 3000: 0.1966}
+validation | copy number yes | + neighbors within   100 kb: r 0.7052  MSE by theta {0: 0.19449, 0.3: 0.19154, 1: 0.18937, 3: 0.18892, 10: 0.19282, 30: 0.20196, 100: 0.21621, 300: 0.22874, 1000: 0.23852, 3000: 0.24375}
+validation | copy number yes | + neighbors within  1000 kb: r 0.7062  MSE by theta {0: 0.18892, 0.3: 0.18866, 1: 0.18833, 3: 0.18817, 10: 0.19001, 30: 0.1984, 100: 0.22312, 300: 0.26301, 1000: 0.31989, 3000: 0.37572}
+copy number yes: tumor-wide bound = ('across cancer types', 'full', 'all'), thetas (3, 3, 3)  [653 s]
+test | copy number no  | no kernel (probes)                                   r 0.080 (0.068 to 0.099) | copy number removed 0.071 | concordant 0.132, copy number removed 0.119 | repeatable share 0.053 || against library 2: 0.074  [959 s]
+test | copy number no  | tumor-wide, across cancer types, rank 5              r 0.262 (0.243 to 0.282) | copy number removed 0.257 | concordant 0.271, copy number removed 0.261 | repeatable share 0.151 || against library 2: 0.239, input from library 1: 0.239, repeatable share 0.151  [964 s]
+test | copy number no  | tumor-wide, across cancer types, rank 10             r 0.357 (0.339 to 0.377) | copy number removed 0.356 | concordant 0.371, copy number removed 0.368 | repeatable share 0.221 || against library 2: 0.323, input from library 1: 0.319, repeatable share 0.219  [969 s]
+test | copy number no  | tumor-wide, across cancer types, rank 20             r 0.427 (0.408 to 0.444) | copy number removed 0.431 | concordant 0.426, copy number removed 0.429 | repeatable share 0.288 || against library 2: 0.385, input from library 1: 0.380, repeatable share 0.283  [975 s]
+test | copy number no  | tumor-wide, across cancer types, rank 50             r 0.477 (0.462 to 0.492) | copy number removed 0.479 | concordant 0.476, copy number removed 0.476 | repeatable share 0.347 || against library 2: 0.432, input from library 1: 0.425, repeatable share 0.340  [980 s]
+test | copy number no  | tumor-wide, across cancer types, rank 100            r 0.502 (0.486 to 0.515) | copy number removed 0.500 | concordant 0.495, copy number removed 0.492 | repeatable share 0.374 || against library 2: 0.455, input from library 1: 0.445, repeatable share 0.364  [984 s]
+test | copy number no  | tumor-wide, across cancer types, rank 200            r 0.509 (0.493 to 0.522) | copy number removed 0.506 | concordant 0.503, copy number removed 0.498 | repeatable share 0.381 || against library 2: 0.463, input from library 1: 0.454, repeatable share 0.370  [989 s]
+test | copy number no  | tumor-wide, across cancer types, rank full           r 0.544 (0.527 to 0.559) | copy number removed 0.542 | concordant 0.519, copy number removed 0.516 | repeatable share 0.420 || against library 2: 0.491, input from library 1: 0.483, repeatable share 0.411  [995 s]
+test | copy number no  | landmarks, across cancer types, K = 100              r 0.349 (0.328 to 0.368) | copy number removed 0.348 | concordant 0.343, copy number removed 0.345 | repeatable share 0.199 || against library 2: 0.317, input from library 1: 0.291, repeatable share 0.177  [1000 s]
+test | copy number no  | landmarks, across cancer types, K = 1000             r 0.471 (0.453 to 0.486) | copy number removed 0.468 | concordant 0.457, copy number removed 0.455 | repeatable share 0.336 || against library 2: 0.428, input from library 1: 0.405, repeatable share 0.306  [1006 s]
+test | copy number no  | landmarks, across cancer types, K = 10000            r 0.528 (0.511 to 0.543) | copy number removed 0.526 | concordant 0.502, copy number removed 0.499 | repeatable share 0.395 || against library 2: 0.477, input from library 1: 0.466, repeatable share 0.386  [1011 s]
+test | copy number no  | regional, within 10 kb                               r 0.702 (0.691 to 0.713) | copy number removed 0.674 | concordant 0.720, copy number removed 0.673 | repeatable share 0.675 || against library 2: 0.642, input from library 1: 0.619, repeatable share 0.633  [1016 s]
+test | copy number no  | regional, within 100 kb                              r 0.715 (0.704 to 0.726) | copy number removed 0.685 | concordant 0.736, copy number removed 0.685 | repeatable share 0.698 || against library 2: 0.655, input from library 1: 0.636, repeatable share 0.660  [1021 s]
+test | copy number no  | regional, within 1000 kb                             r 0.716 (0.706 to 0.727) | copy number removed 0.687 | concordant 0.737, copy number removed 0.686 | repeatable share 0.701 || against library 2: 0.657, input from library 1: 0.637, repeatable share 0.665  [1026 s]
+test | copy number yes | no kernel (probes + copy number)                     r 0.263 (0.242 to 0.289) | copy number removed 0.036 | concordant 0.367, copy number removed 0.068 | repeatable share 0.133 || against library 2: 0.241  [1330 s]
+test | copy number yes | tumor-wide, across cancer types, rank 5              r 0.373 (0.347 to 0.397) | copy number removed 0.245 | concordant 0.437, copy number removed 0.237 | repeatable share 0.228 || against library 2: 0.341, input from library 1: 0.341, repeatable share 0.229  [1336 s]
+test | copy number yes | tumor-wide, across cancer types, rank 10             r 0.448 (0.426 to 0.466) | copy number removed 0.353 | concordant 0.503, copy number removed 0.359 | repeatable share 0.295 || against library 2: 0.406, input from library 1: 0.403, repeatable share 0.294  [1341 s]
+test | copy number yes | tumor-wide, across cancer types, rank 20             r 0.506 (0.486 to 0.522) | copy number removed 0.431 | concordant 0.545, copy number removed 0.424 | repeatable share 0.365 || against library 2: 0.458, input from library 1: 0.453, repeatable share 0.360  [1346 s]
+test | copy number yes | tumor-wide, across cancer types, rank 50             r 0.548 (0.531 to 0.561) | copy number removed 0.485 | concordant 0.577, copy number removed 0.476 | repeatable share 0.420 || against library 2: 0.497, input from library 1: 0.491, repeatable share 0.413  [1351 s]
+test | copy number yes | tumor-wide, across cancer types, rank 100            r 0.564 (0.548 to 0.576) | copy number removed 0.506 | concordant 0.587, copy number removed 0.496 | repeatable share 0.441 || against library 2: 0.512, input from library 1: 0.506, repeatable share 0.433  [1356 s]
+test | copy number yes | tumor-wide, across cancer types, rank 200            r 0.556 (0.542 to 0.569) | copy number removed 0.511 | concordant 0.573, copy number removed 0.502 | repeatable share 0.431 || against library 2: 0.506, input from library 1: 0.504, repeatable share 0.424  [1360 s]
+test | copy number yes | tumor-wide, across cancer types, rank full           r 0.583 (0.569 to 0.595) | copy number removed 0.543 | concordant 0.589, copy number removed 0.526 | repeatable share 0.468 || against library 2: 0.529, input from library 1: 0.522, repeatable share 0.456  [1365 s]
+test | copy number yes | landmarks, across cancer types, K = 100              r 0.436 (0.416 to 0.456) | copy number removed 0.344 | concordant 0.482, copy number removed 0.332 | repeatable share 0.275 || against library 2: 0.396, input from library 1: 0.375, repeatable share 0.255  [1371 s]
+test | copy number yes | landmarks, across cancer types, K = 1000             r 0.537 (0.520 to 0.551) | copy number removed 0.475 | concordant 0.556, copy number removed 0.458 | repeatable share 0.405 || against library 2: 0.488, input from library 1: 0.468, repeatable share 0.378  [1376 s]
+test | copy number yes | landmarks, across cancer types, K = 10000            r 0.582 (0.567 to 0.594) | copy number removed 0.531 | concordant 0.598, copy number removed 0.516 | repeatable share 0.467 || against library 2: 0.528, input from library 1: 0.519, repeatable share 0.452  [1381 s]
+test | copy number yes | regional, within 10 kb                               r 0.701 (0.690 to 0.712) | copy number removed 0.670 | concordant 0.725, copy number removed 0.672 | repeatable share 0.676 || against library 2: 0.643, input from library 1: 0.620, repeatable share 0.635  [1385 s]
+test | copy number yes | regional, within 100 kb                              r 0.712 (0.701 to 0.723) | copy number removed 0.681 | concordant 0.737, copy number removed 0.684 | repeatable share 0.696 || against library 2: 0.653, input from library 1: 0.633, repeatable share 0.658  [1391 s]
+test | copy number yes | regional, within 1000 kb                             r 0.713 (0.703 to 0.725) | copy number removed 0.683 | concordant 0.738, copy number removed 0.685 | repeatable share 0.698 || against library 2: 0.654, input from library 1: 0.635, repeatable share 0.661  [1397 s]
+test | copy number no  | M1pc                                                 r 0.190 (0.165 to 0.212) | copy number removed 0.180 | concordant 0.265, copy number removed 0.238 | repeatable share 0.097 || against library 2: 0.177  [1402 s]
+test | copy number no  | M1pcqc                                               r 0.227 (0.204 to 0.249) | copy number removed 0.220 | concordant 0.300, copy number removed 0.284 | repeatable share 0.112 || against library 2: 0.208  [1406 s]
+test | copy number no  | Km                                                   r 0.273 (0.245 to 0.297) | copy number removed 0.244 | concordant 0.333, copy number removed 0.294 | repeatable share 0.145 || against library 2: 0.258  [1409 s]
+test | copy number no  | Kmr                                                  r 0.298 (0.269 to 0.321) | copy number removed 0.263 | concordant 0.378, copy number removed 0.329 | repeatable share 0.169 || against library 2: 0.279  [1413 s]
+test | copy number yes | M1pccn                                               r 0.318 (0.290 to 0.346) | copy number removed 0.164 | concordant 0.427, copy number removed 0.217 | repeatable share 0.176 || against library 2: 0.294  [1415 s]
+test | copy number yes | Kmrcn                                                r 0.375 (0.343 to 0.402) | copy number removed 0.259 | concordant 0.483, copy number removed 0.324 | repeatable share 0.230 || against library 2: 0.349  [1419 s]
+test | copy number no  | M1acc                                                r 0.370 (0.352 to 0.389) | copy number removed 0.369 | concordant 0.385, copy number removed 0.373 | repeatable share 0.251 || against library 2: 0.339  [1423 s]

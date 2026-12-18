@@ -1,0 +1,17 @@
+aliquots in file: 11069 | cohort tumors with RNA-seq: 321 of 332
+cohort tumors with more than one aliquot: 0
+genes: 20501 | NaN share among tumors with data: 0.0102
+missing tumors: ['TCGA-76-6656-01', 'TCGA-OX-A56R-01', 'TCGA-06-A7TL-01', 'TCGA-06-A6S1-01', 'TCGA-PJ-A8JU-01', 'TCGA-06-A7TK-01', 'TCGA-44-A47F-01', 'TCGA-RR-A6KB-01', 'TCGA-4W-AA9S-01', 'TCGA-81-5910-01', 'TCGA-06-A5U0-01']
+gene    MKI67   PTPRC  COL1A1    PCNA
+count  321.00  321.00  321.00  321.00
+mean     9.86    8.72   14.03   10.94
+std      2.23    1.74    2.82    0.96
+min      4.41    3.72    4.47    8.71
+25%      8.12    7.62   12.25   10.13
+50%     10.13    8.74   14.32   10.85
+75%     11.77    9.86   16.04   11.64
+max     14.23   12.93   20.65   13.63
+transcripts: 105019 | symbols: 30002
+symbols in RNA table: 17244 of 30002
+symbols in RNA table with nonzero variance over the 321 tumors: 16949
+promoter peaks with a usable gene TSS within 1 kb: 24833 of 45782 promoter peaks | autosomal test peaks among them: 2060

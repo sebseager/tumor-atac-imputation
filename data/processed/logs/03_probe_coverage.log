@@ -1,0 +1,55 @@
+probes in manifest: 486427  with hg38 coordinate: 485569
+probes in meth.parquet: 396065  of those in manifest: 396065
+probes used (in meth.parquet and with hg38 coordinate): 396058
+peak chromosomes without any probe: []
+
+peaks per class: {'distal': 516927, 'promoter': 45782}
+
+counts:
+ bin       inside peak  <1 kb  1-4 kb  none within 4 kb
+class                                                 
+distal          60880  85637   99479            270931
+promoter        27842   9432    3397              5111
+
+fractions by class:
+ bin       inside peak   <1 kb  1-4 kb  none within 4 kb
+class                                                  
+distal         0.1178  0.1657  0.1924            0.5241
+promoter       0.6081  0.2060  0.0742            0.1116
+
+all peaks:
+ bin
+inside peak         0.1577
+<1 kb               0.1689
+1-4 kb              0.1828
+none within 4 kb    0.4906
+
+fractions by raw annotation:
+ bin         inside peak   <1 kb  1-4 kb  none within 4 kb
+annotation                                               
+3' UTR           0.3005  0.3396  0.1988            0.1611
+5' UTR           0.6526  0.1898  0.0695            0.0880
+Distal           0.0822  0.1239  0.1644            0.6294
+Exon             0.3227  0.2316  0.1781            0.2676
+Intron           0.1135  0.1811  0.2130            0.4925
+Promoter         0.6081  0.2060  0.0742            0.1116
+
+median n probes within 4 kb by class: {'distal': 0.0, 'promoter': 10.0}
+peaks with a probe within 4 kb: 286667
+done 50000
+done 100000
+done 150000
+done 200000
+done 250000
+done 286667
+peaks with < 50 non-NaN tumors (no r): 0
+peaks with n>=50 but undefined r (zero variance): 0
+                          n  median_pearson  median_spearman
+class    bin                                                
+distal   1-4 kb       99479         -0.0466          -0.0375
+         <1 kb        85637         -0.1769          -0.1423
+         inside peak  60880         -0.3374          -0.2684
+promoter 1-4 kb        3397         -0.0915          -0.0779
+         <1 kb         9432         -0.1931          -0.1737
+         inside peak  27842         -0.2313          -0.1966
+overall median pearson -0.1581 spearman -0.1311

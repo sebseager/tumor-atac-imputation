@@ -1,0 +1,26 @@
+{'variant': 'noseq', 'split': 'fold', 'fold': 0, 'inner': False, 'epochs': 1, 'lr': 0.0003, 'batch': 128, 'n_pc': 20, 'seed': 0}
+peaks train/valid/test 470264/34332/40426 | tumors train/valid/test 265/0/67
+parameters: 2010177 | steps: 3673
+  step 200/3673 train mse 1.2580  [17 s]
+  step 400/3673 train mse 1.1679  [28 s]
+  step 600/3673 train mse 1.1326  [41 s]
+  step 800/3673 train mse 1.1160  [52 s]
+  step 1000/3673 train mse 1.1038  [65 s]
+  step 1200/3673 train mse 1.0973  [76 s]
+  step 1400/3673 train mse 1.0906  [89 s]
+  step 1600/3673 train mse 1.0868  [101 s]
+  step 1800/3673 train mse 1.0836  [108 s]
+  step 2000/3673 train mse 1.0805  [119 s]
+  step 2200/3673 train mse 1.0763  [132 s]
+  step 2400/3673 train mse 1.0737  [143 s]
+  step 2600/3673 train mse 1.0709  [156 s]
+  step 2800/3673 train mse 1.0696  [167 s]
+  step 3000/3673 train mse 1.0685  [180 s]
+  step 3200/3673 train mse 1.0657  [192 s]
+  step 3400/3673 train mse 1.0642  [204 s]
+  step 3600/3673 train mse 1.0628  [217 s]
+epoch 1: train mse 1.0623  [221 s]
+  validation peaks x training tumors (first 60): mse 1.1075 across_peak_r 0.563 across_peak_meansub_r 0.187 across_tumor_r 0.084 within_type_r 0.072
+wrote data/processed/models/fold/noseq.f0.pt
+wrote data/processed/preds/fold/noseq.f0.npy
+total runtime 223 s | peak VRAM 2.9 GB
